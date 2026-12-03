@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
-import { getInterests, requireAdmin } from "@/lib/data";
+import { fetchAllPages, getInterests, requireAdmin } from "@/lib/data";
 import { fillCoordinates } from "@/lib/geo";
 import { normalizeUrlKey, parseBatch } from "@/lib/import-parse";
 import { str } from "@/lib/forms";
@@ -44,10 +44,17 @@ export async function importBatch(_prev: ImportState, fd: FormData): Promise<Imp
   if (!parsed.ok) return { error: parsed.error, json, batch, mode };
 
   const supabase = await createClient();
-  const { data: existing, error: exErr } = await supabase.from("opportunities").select("title,organization,source_url,program_start_date,application_deadline");
-  if (exErr) return { error: `Could not check for duplicates: ${exErr.message}`, json, batch, mode };
-  const known = new Set((existing ?? []).filter((r) => r.source_url).map((r) =>
-    programKey(r.title, r.organization, r.source_url, r.program_start_date ?? r.application_deadline)));
+  // Every page: a single request stops at 1,000 rows, which let duplicates of older records through.
+  type KeyRow = { title: string; organization: string; source_url: string | null; program_start_date: string | null; application_deadline: string | null };
+  let existing: KeyRow[];
+  try {
+    existing = await fetchAllPages<KeyRow>((from, to) => supabase.from("opportunities")
+      .select("title,organization,source_url,program_start_date,application_deadline").order("id").range(from, to), "existing listings");
+  } catch (e) {
+    return { error: `Could not check for duplicates: ${(e as Error).message}`, json, batch, mode };
+  }
+  const known = new Set(existing.filter((r) => r.source_url).map((r) =>
+    programKey(r.title, r.organization, r.source_url!, r.program_start_date ?? r.application_deadline)));
   const seenInBatch = new Set<string>();
 
   const results: ImportRowResult[] = [];

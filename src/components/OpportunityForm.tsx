@@ -142,7 +142,14 @@ export function OpportunityForm({
       <Section title="Dates">
         <div className="grid gap-5 sm:grid-cols-2">
           <F name="application_open_date" text="Applications open" type="date" />
-          <F name="application_deadline" text="Application deadline" type="date" help="Last day to apply. Blank = rolling/unlisted." />
+          <F name="application_deadline" text="Application deadline" type="date" help="Last day to apply. Leave blank only for documented rolling admission." />
+          <div>
+            <label htmlFor="rolling_admission" className={label}>Rolling admission?</label>
+            <select id="rolling_admission" name="rolling_admission" defaultValue={s("rolling_admission")} className={input}>
+              <option value="">No (a dated deadline is required to verify)</option>
+              <option value="yes">Yes — the official page says applications are accepted on an ongoing basis (needs rolling evidence)</option>
+            </select>
+          </div>
           <F name="program_start_date" text="Program start" type="date" />
           <F name="program_end_date" text="Program end" type="date" />
         </div>

@@ -116,6 +116,10 @@ export interface Opportunity {
 
   applicationOpenDate: string | null;
   applicationDeadline: string | null;
+  /** Documented rolling admission (evidence.rolling). Never inferred from a missing deadline. */
+  rollingAdmission?: boolean;
+  /** Last HTTP status of the official application link (404/410 = broken; 403 often means bot-blocked, not broken). */
+  applicationUrlStatus?: number | null;
   programStartDate: string | null;
   programEndDate: string | null;
 
@@ -153,7 +157,17 @@ export interface MatchReasons {
   dataQuality: MatchReason[];
 }
 
-export type DeadlineState = "open" | "passed" | "none" | "not_yet_open";
+export type DeadlineState = "open" | "passed" | "none" | "not_yet_open" | "rolling";
+
+/**
+ * Can a student act on this listing now? Separate from eligibility (status).
+ *  open        dated deadline today or later and applications are open
+ *  rolling     documented rolling admission
+ *  upcoming    an announced window that has not opened yet
+ *  closed      deadline passed or program ended
+ *  unconfirmed no current deadline or rolling evidence, or the official link is broken
+ */
+export type ApplicationWindow = "open" | "rolling" | "upcoming" | "closed" | "unconfirmed";
 
 export interface MatchResult {
   opportunityId: string;
@@ -161,6 +175,7 @@ export interface MatchResult {
   matchReasons: MatchReasons;
   daysUntilDeadline: number | null;
   deadlineState: DeadlineState;
+  window: ApplicationWindow;
   interestOverlap: string[];
   preferenceConflicts: number;
   preferenceUncertainties: number;

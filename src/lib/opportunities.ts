@@ -45,6 +45,8 @@ export interface OpportunityRow {
   cost_description: string | null;
   application_open_date: string | null;
   application_deadline: string | null;
+  rolling_admission?: boolean | null;
+  application_url_status?: number | null;
   program_start_date: string | null;
   program_end_date: string | null;
   verification_status: "unverified" | "verified";
@@ -102,6 +104,8 @@ export function rowToOpportunity(r: OpportunityRow): Opportunity {
     costDescription: r.cost_description,
     applicationOpenDate: r.application_open_date,
     applicationDeadline: r.application_deadline,
+    rollingAdmission: r.rolling_admission === true,
+    applicationUrlStatus: r.application_url_status ?? null,
     programStartDate: r.program_start_date,
     programEndDate: r.program_end_date,
     verificationStatus: r.verification_status,
@@ -146,4 +150,38 @@ export function safeHttpUrl(u: string | null | undefined): string | null {
   } catch {
     return null;
   }
+}
+
+/**
+ * PostgREST filter: application deadline and program end are both unset or on/after `today`. These are exactly the
+ * listings the engine does not mark closed by date ("deadline_passed" / "program_ended"). One nested `or` parameter.
+ */
+export function openWindowFilter(today: string): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) throw new Error(`Invalid date: ${today}`);
+  return `and(or(application_deadline.is.null,application_deadline.gte.${today}),or(program_end_date.is.null,program_end_date.gte.${today}))`;
+}
+
+
+/**
+ * Student-facing timing label from the stored window fields (public pages have no match result).
+ * Never implies a listing is open without a current deadline or documented rolling admission.
+ */
+export function windowLabel(
+  w: { application_deadline: string | null; application_open_date?: string | null; rolling_admission?: boolean | null },
+  today: string,
+  format: (date: string) => string,
+): { kind: "open" | "rolling" | "upcoming" | "closed" | "unconfirmed"; text: string } {
+  if (w.application_deadline && w.application_deadline < today) return { kind: "closed", text: `Closed ${format(w.application_deadline)}` };
+  if (w.application_open_date && w.application_open_date > today) {
+    return { kind: "upcoming", text: `Opens ${format(w.application_open_date)}${w.application_deadline ? ` · due ${format(w.application_deadline)}` : ""}` };
+  }
+  if (w.application_deadline) return { kind: "open", text: `Apply by ${format(w.application_deadline)}` };
+  if (w.rolling_admission) return { kind: "rolling", text: "Rolling admission" };
+  return { kind: "unconfirmed", text: "Application window not confirmed" };
+}
+
+/** Complement of openWindowFilter: application deadline or program end already passed. */
+export function closedWindowFilter(today: string): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) throw new Error(`Invalid date: ${today}`);
+  return `application_deadline.lt.${today},program_end_date.lt.${today}`;
 }

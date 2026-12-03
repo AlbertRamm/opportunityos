@@ -3,6 +3,8 @@ import { cache } from "react";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { rowToOpportunity, type OpportunityRow } from "@/lib/opportunities";
+import * as queries from "@/lib/catalog-queries";
+import { OPPORTUNITY_COLUMNS } from "@/lib/catalog-queries";
 import { resolveInterests, type Interest } from "@/lib/interests";
 import { REVERIFY_AFTER_DAYS } from "@/lib/config";
 import { todayET } from "@/lib/dates";
@@ -125,19 +127,28 @@ export function labelMap(interests: Interest[]): Record<string, string> {
 
 // ----------------------------------------------------------- opportunities
 
-/** Student-visible opportunities (RLS: verified + not archived). */
-export async function listLiveOpportunities(): Promise<Opportunity[]> {
-  const supabase = await createClient();
-  const { data, error } = await supabase.from("opportunities").select("*").eq("is_sample", false).limit(1000);
-  if (error) throw new Error(`Could not load opportunities: ${error.message}`);
-  return (data as OpportunityRow[]).map(rowToOpportunity);
+export { fetchAllPages, OPPORTUNITY_COLUMNS, PAGE_SIZE } from "@/lib/catalog-queries";
+
+/** Open-window listings visible to this user (see catalog-queries). */
+export async function listOpenOpportunities(today: string = todayET()): Promise<Opportunity[]> {
+  return queries.listOpenOpportunities(await createClient(), today);
+}
+
+/** Most recently closed listings, for the dashboard's "Closed" filter only. */
+export async function listRecentlyClosedOpportunities(today: string = todayET(), limit = 200): Promise<Opportunity[]> {
+  return queries.listRecentlyClosedOpportunities(await createClient(), today, limit);
+}
+
+/** The saved page needs only what the student saved, open or closed. */
+export async function listOpportunitiesByIds(ids: string[]): Promise<Opportunity[]> {
+  return queries.listOpportunitiesByIds(await createClient(), ids);
 }
 
 export async function getOpportunity(id: string): Promise<Opportunity | null> {
   if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
   const supabase = await createClient();
-  const { data } = await supabase.from("opportunities").select("*").eq("id", id).eq("is_sample", false).maybeSingle();
-  return data ? rowToOpportunity(data as OpportunityRow) : null;
+  const { data } = await supabase.from("opportunities").select(OPPORTUNITY_COLUMNS).eq("id", id).eq("is_sample", false).maybeSingle();
+  return data ? rowToOpportunity(data as unknown as OpportunityRow) : null;
 }
 
 export interface Matched {

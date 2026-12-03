@@ -4,7 +4,7 @@ import { Header } from "@/components/Header";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { StatusSelect } from "@/components/StatusSelect";
 import { button, card } from "@/components/ui";
-import { getInterests, listLiveOpportunities, listStudentOpportunities, matchAll, requireStudent } from "@/lib/data";
+import { getInterests, listOpportunitiesByIds, listStudentOpportunities, matchAll, requireStudent } from "@/lib/data";
 import { compareMatches } from "@/lib/matching/engine";
 import { APPLY_SOON_DAYS } from "@/lib/config";
 import { RemoveUnavailableSavedButton } from "@/components/RemoveUnavailableSavedButton";
@@ -23,10 +23,12 @@ export default async function Saved({ searchParams }: PageProps<"/saved">) {
   const sp = await searchParams;
   const tab = typeof sp.tab === "string" && TABS.some(([k]) => k === sp.tab) ? sp.tab : "all";
   const { profile } = await requireStudent();
-  const [opps, interests, mine] = await Promise.all([listLiveOpportunities(), getInterests(), listStudentOpportunities()]);
+  const [interests, mine] = await Promise.all([getInterests(), listStudentOpportunities()]);
+  const savedRows = mine.filter((r) => r.saved_at);
+  // Only the saved listings are loaded and matched; anything not returned is archived or unverified.
+  const opps = await listOpportunitiesByIds(savedRows.map((r) => r.opportunity_id));
   const byId = new Map(matchAll(profile, opps, interests).map((m) => [m.opportunity.id, m]));
 
-  const savedRows = mine.filter((r) => r.saved_at);
   const unavailable = savedRows.filter((r) => !byId.has(r.opportunity_id));
   const items = savedRows
     .filter((r) => byId.has(r.opportunity_id))

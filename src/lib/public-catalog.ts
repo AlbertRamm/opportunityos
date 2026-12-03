@@ -20,6 +20,8 @@ export interface PublicCatalogListing {
   min_grade: number | null;
   max_grade: number | null;
   application_deadline: string | null;
+  application_open_date: string | null;
+  rolling_admission: boolean;
   application_url: string;
   source_url: string;
   last_verified_at: string;
@@ -43,7 +45,7 @@ function publicCatalogQuery() {
   const supabase = createAnonClient();
   return supabase
     .from("public_opportunities")
-    .select("id,title,organization,description,opportunity_type,interests,location_name,work_mode,compensation_description,cost_status,cost_min,cost_max,cost_description,allowed_schools,schedule_period,min_grade,max_grade,application_deadline,application_url,source_url,last_verified_at");
+    .select("id,title,organization,description,opportunity_type,interests,location_name,work_mode,compensation_description,cost_status,cost_min,cost_max,cost_description,allowed_schools,schedule_period,min_grade,max_grade,application_open_date,application_deadline,rolling_admission,application_url,source_url,last_verified_at");
 }
 
 function assertCatalogAvailable(error: { message: string } | null) {

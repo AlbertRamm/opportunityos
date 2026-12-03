@@ -1,0 +1,148 @@
+[
+ {
+  "title": "Musical Theater Songwriting Challenge 2026-2027",
+  "organization": "National Endowment for the Arts with the National Alliance for Musical Theatre",
+  "description": "Write an original song that could be part of a musical. Every student who submits a first draft gets feedback from professional songwriters; winners go to New York City in June 2027 for mentorship and a concert.",
+  "opportunity_type": "competition",
+  "interests": [
+   "arts_design"
+  ],
+  "source_url": "https://www.arts.gov/initiatives/musical-theater-songwriting-challenge",
+  "application_url": "https://namt.org/challenge/",
+  "work_mode": "remote",
+  "residency_scope": "confirmed_open",
+  "unstructured_requirements": [
+   "Must be a high school student"
+  ],
+  "application_deadline": "2027-01-25",
+  "evidence": {
+   "current_cycle": {
+    "quote": "The Musical Theater Songwriting Challenge Is Back for 2027",
+    "url": "https://www.arts.gov/initiatives/musical-theater-songwriting-challenge"
+   },
+   "application_deadline": {
+    "quote": "Submissions are open for the 2026-2027 Musical Theater Songwriting Challenge and will close on Monday, January 25, 2027 at 11:59pm PT",
+    "url": "https://namt.org/challenge/"
+   },
+   "eligibility": {
+    "quote": "an opportunity for high school students to develop and showcase songs that could be a part of a musical",
+    "url": "https://www.arts.gov/initiatives/musical-theater-songwriting-challenge"
+   },
+   "residency": {
+    "quote": "The Musical Theater Songwriting Challenge is open to high school students from all 50 states, Washington D.C., and U.S. territories.",
+    "url": "https://www.arts.gov/news/press-releases/2026/submissions-open-2026-2027-musical-theater-songwriting-challenge"
+   },
+   "location": {
+    "quote": "free online workshops will take place throughout the fall",
+    "url": "https://www.arts.gov/news/press-releases/2026/submissions-open-2026-2027-musical-theater-songwriting-challenge"
+   },
+   "cost": {
+    "quote": "All programs are free and open to all high school students in the U.S. to participate.",
+    "url": "https://namt.org/challenge/"
+   },
+   "grade": {
+    "quote": "All programs are free and open to all high school students in the U.S. to participate.",
+    "url": "https://namt.org/challenge/"
+   }
+  },
+  "_review": "PILOT 2026-12-02, REVIEWED. Submissions are made on namt.org/challenge (linked from the NEA page): \"Submissions are open for the 2026-2027 Musical Theater Songwriting Challenge and will close on Monday, January 25, 2027 at 11:59pm PT.\" Free; open to all U.S. high school students; no school or teacher sponsor is required by either page. Ready to import as a draft and verify.",
+  "cost_status": "free",
+  "min_grade": 9,
+  "max_grade": 12
+ },
+ {
+  "title": "GEMS (Gains in the Education of Mathematics and Science) at WRAIR, Summer 2027",
+  "organization": "Walter Reed Army Institute of Research (Army Educational Outreach Program)",
+  "description": "A one-week, hands-on summer STEM camp in a working Army research lab in Silver Spring for rising 7th through 12th graders, with sessions grouped by grade.",
+  "opportunity_type": "summer_program",
+  "interests": [
+   "biology_medicine",
+   "chemistry"
+  ],
+  "source_url": "https://armystem.us/gems/sites/silver-spring",
+  "application_url": "https://armystem.us/gems/sites/silver-spring",
+  "location_name": "Walter Reed Army Institute of Research",
+  "location_city": "Silver Spring",
+  "location_state": "MD",
+  "location_zip": "20910",
+  "work_mode": "in_person",
+  "schedule_period": "summer",
+  "unstructured_requirements": [
+   "Students can apply to only one location and one session (week)"
+  ],
+  "application_deadline": "2027-04-30",
+  "evidence": {
+   "current_cycle": {
+    "quote": "Applications for 2027 GEMS will open soon and remain open until April 30, 2027.",
+    "url": "https://armystem.us/gems/sites/silver-spring"
+   },
+   "application_deadline": {
+    "quote": "Applications for 2027 GEMS will open soon and remain open until April 30, 2027.",
+    "url": "https://armystem.us/gems/sites/silver-spring"
+   },
+   "eligibility": {
+    "quote": "Students can only apply to one location and for only one session (week).",
+    "url": "https://armystem.us/gems/sites/silver-spring"
+   },
+   "location": {
+    "quote": "WRAIR: 503 Robert Grant Ave, Silver Spring, MD 20910",
+    "url": "https://armystem.us/gems/sites/silver-spring"
+   },
+   "schedule": {
+    "quote": "GEMS is an U.S. Army-sponsored, summer STEM day camp for rising 4 th to 12 th grade students.",
+    "url": "https://armystem.us/gems/sites/silver-spring"
+   },
+   "cost": {
+    "quote": "Cost Free",
+    "url": "https://armystem.us/gems/sites/silver-spring"
+   }
+  },
+  "_review": "PILOT 2026-12-02, REVIEWED. Upcoming window: \"Applications for 2027 GEMS will open soon and remain open until April 30, 2027.\" Cost: \"Cost Free\". The site lists \"Education Level 7–12\" but camps are for rising grades, so grade limits stay blank (students see \"check requirement\"). Import as a draft; the dashboard shows it under \"Opening later\" once an open date is published. Add application_open_date when announced.",
+  "cost_status": "free"
+ },
+ {
+  "title": "NASA Office of STEM Engagement (OSTEM) Internships, Summer 2027",
+  "organization": "NASA Office of STEM Engagement",
+  "description": "Mentored, hands-on internships on NASA projects at NASA centers, including Goddard Space Flight Center in Greenbelt, MD. High school seniors may apply for the summer session right after graduation.",
+  "opportunity_type": "internship",
+  "interests": [
+   "aerospace",
+   "computer_science"
+  ],
+  "source_url": "https://www.nasa.gov/learning-resources/internship-programs/",
+  "application_url": "https://www.nasa.gov/learning-resources/internship-programs/",
+  "min_grade": 12,
+  "max_grade": 12,
+  "citizenship_requirement": "us_citizen",
+  "application_deadline": "2027-03-01",
+  "evidence": {
+   "current_cycle": {
+    "quote": "Summer 2027 Application Deadline: March 1, 2027 (11:59 p.m. EST)",
+    "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+   },
+   "application_deadline": {
+    "quote": "Summer 2027 Application Deadline: March 1, 2027 (11:59 p.m. EST)",
+    "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+   },
+   "grade": {
+    "quote": "High school seniors (Grade 12) are eligible to apply for the summer session immediately following high school graduation.",
+    "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+   },
+   "citizenship": {
+    "quote": "Please note that you must be a U.S. citizen to be eligible to participate.",
+    "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+   },
+   "age": {
+    "quote": "Must be 18 or older by the published start date of session",
+    "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+   },
+   "gpa": {
+    "quote": "3.0 on a 4.0 scale",
+    "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+   }
+  },
+  "_review": "PILOT 2026-12-02, REVIEWED. The raw HTML table separates the columns: OSTEM Intern = \"Must be 18 or older by the published start date of session\" and \"3.0 on a 4.0 scale\"; the 16+/2.9 values belong to the Pathways column (federal hiring via USAJobs) and do not apply. Age is measured at the session start, which the page does not date, so age_reference_date stays blank and the engine asks the student to confirm. Only graduating seniors qualify (summer after graduation). Ready to import as a draft and verify.",
+  "min_age": 18,
+  "min_gpa": 3.0
+ }
+]

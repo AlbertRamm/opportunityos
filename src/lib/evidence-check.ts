@@ -5,8 +5,14 @@ export interface Snapshot {
   url: string;
   fetched_at: string; // ISO timestamp
   status: number;
-  sha256: string;
+  sha256: string; // raw response bytes (changes on every request for many sites; not a change signal)
   text: string;
+  text_sha256?: string; // visible text, whitespace-collapsed: the change signal
+  checked_at?: string; // last re-check that proved the text unchanged (304 or identical text hash)
+  changed_at?: string; // last re-check that found different text
+  previous_text_sha256?: string | null;
+  etag?: string | null;
+  last_modified?: string | null;
 }
 
 const normGlyphs = (s: string) =>
@@ -45,7 +51,7 @@ export const EVIDENCE_FOR: Record<string, string[]> = {
   residency_notes: ["residency_notes", "residency"], citizenship_requirement: ["citizenship_requirement", "citizenship"],
   min_gpa: ["min_gpa", "gpa"], schedule_period: ["schedule_period", "schedule"], is_paid: ["is_paid", "pay"],
   compensation_description: ["compensation_description", "pay"], work_mode: ["work_mode", "location"],
-  application_open_date: ["application_open_date", "dates"], application_deadline: ["application_deadline", "dates", "rolling"],
+  application_open_date: ["application_open_date", "dates"], rolling_admission: ["rolling"], application_deadline: ["application_deadline", "dates", "rolling"],
   attested_requirements: ["attested_requirements", "need", "college"],
   cost_status: ["cost_status", "cost", "fees"], cost_min: ["cost_min", "cost", "fees"], cost_max: ["cost_max", "cost", "fees"], cost_description: ["cost_description", "cost", "fees"],
   program_start_date: ["program_start_date", "dates"], program_end_date: ["program_end_date", "dates"],
@@ -58,6 +64,7 @@ export function findUnsupportedFields(row: Record<string, unknown>, evidenceKeys
   const have = new Set(evidenceKeys);
   return Object.entries(EVIDENCE_FOR)
     .filter(([field]) => !((field === "cost_status" || field === "residency_scope") && row[field] === "unknown"))
+    .filter(([field]) => !(field === "rolling_admission" && row[field] !== true))
     .filter(([field]) => isSet(row[field]))
     .filter(([, keys]) => !keys.some((k) => have.has(k)))
     .map(([field]) => field);
@@ -83,7 +90,7 @@ export function checkEvidence(
       continue;
     }
     if (snap.status < 200 || snap.status >= 300) problems.push({ field, problem: `snapshot HTTP status ${snap.status}` });
-    const ageDays = (now.getTime() - new Date(snap.fetched_at).getTime()) / 86_400_000;
+    const ageDays = (now.getTime() - new Date(snap.checked_at ?? snap.fetched_at).getTime()) / 86_400_000;
     if (!(ageDays >= -0.01) || ageDays > maxAgeDays) problems.push({ field, problem: `snapshot is ${ageDays.toFixed(1)} days old (max ${maxAgeDays})` });
     if (!quoteInText(e.quote, snap.text)) problems.push({ field, problem: "quote NOT found verbatim in the fetched page" });
   }

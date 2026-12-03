@@ -4,6 +4,7 @@ import type { PublicCatalogListing } from "@/lib/public-catalog";
 import { formatPublicCost } from "@/lib/public-catalog";
 import { OPPORTUNITY_TYPES } from "@/lib/matching/types";
 import { TYPE_LABELS } from "@/lib/matching/engine";
+import { windowLabel } from "@/lib/opportunities";
 
 type Filters = Record<string, string | string[] | undefined>;
 
@@ -50,16 +51,21 @@ function FilterGroup({ name, label, options, selected }: {
 export function BrowseCatalog({ filters, listings: catalog, preview = false }: { filters: Filters; listings: readonly PublicCatalogListing[]; preview?: boolean }) {
   const selectedTiming = [filters.when ?? []].flat().filter((value) => timing.some((item) => item.value === value));
   const selectedTypes = types.filter(({ value }) => [filters.type ?? []].flat().includes(value)).map(({ value }): string => value);
+  const queryText = (Array.isArray(filters.q) ? filters.q[0] : filters.q)?.trim() ?? "";
+  const terms = queryText.toLowerCase().split(/\s+/).filter(Boolean);
   const today = todayET();
   const listings = catalog.filter((listing) => {
     if (!types.some(({ value }) => value === listing.opportunity_type)) return false;
-    if (preview && (!listing.application_deadline || listing.application_deadline < today)) return false;
+    if (preview && (!listing.application_deadline || listing.application_deadline < today)) return false; // preview = dated deadlines only
+    const searchable = [listing.title, listing.organization, listing.location_name, listing.description].join(" ").toLowerCase();
+    if (!terms.every(term => searchable.includes(term))) return false;
     const period = season(listing);
     return (!selectedTiming.length || period === "both" || period === "flexible" || (period && selectedTiming.includes(period))) &&
       (!selectedTypes.length || selectedTypes.includes(listing.opportunity_type));
   }).sort((a, b) => {
-    const rank = (deadline?: string | null) => !deadline ? 1 : deadline < today ? 2 : 0;
-    return rank(a.application_deadline) - rank(b.application_deadline) ||
+    // dated (soonest first), then rolling, then anything else
+    const rank = (l: PublicCatalogListing) => l.application_deadline ? (l.application_deadline < today ? 3 : 0) : l.rolling_admission ? 1 : 2;
+    return rank(a) - rank(b) ||
       (a.application_deadline ?? "").localeCompare(b.application_deadline ?? "");
   });
 
@@ -70,38 +76,49 @@ export function BrowseCatalog({ filters, listings: catalog, preview = false }: {
     const query = new URLSearchParams();
     selectedTiming.forEach(value => query.append("when", value));
     selectedTypes.forEach(value => query.append("type", value));
+    if (queryText) query.set("q", queryText);
     query.set("page", String(target));
     return "/browse?" + query.toString();
   }
 
   return (
     <>
-      <details open={selectedTiming.length + selectedTypes.length > 0} className="mb-5"><summary className="cursor-pointer text-sm font-semibold">Filter opportunities</summary>
-      <form action="/browse" method="get" className="my-5 space-y-4">
+      <form action="/browse" method="get" className="my-6 rounded-xl border border-[#641426]/20 bg-[#fbf7f7] p-4 sm:p-5">
+        <label htmlFor="catalog-search" className="text-sm font-bold">Search opportunities</label>
+        <div className="mt-2 flex gap-2">
+          <input id="catalog-search" name="q" type="search" defaultValue={queryText} placeholder="Keyword, organization or location" className="min-w-0 flex-1 rounded-md border border-[#641426]/40 bg-white px-3 py-2" />
+          <button className="rounded-md bg-[#641426] px-4 py-2 font-semibold text-white">Search</button>
+        </div>
+        {(queryText || selectedTypes.length > 0 || selectedTiming.length > 0) && <Link href="/browse" className="mt-3 inline-block text-sm underline">Clear search and filters</Link>}
+        <details open={selectedTiming.length + selectedTypes.length > 0} className="mt-4 space-y-4"><summary className="cursor-pointer text-sm font-semibold">Filter by timing or type</summary>
         <FilterGroup name="when" label="When" options={timing} selected={selectedTiming} />
         <FilterGroup name="type" label="Type" options={types} selected={selectedTypes} />
         <div className="flex items-center gap-4">
           <button className="min-h-10 rounded-md bg-[#641426] px-4 text-sm font-semibold text-white hover:underline">Apply filters</button>
-          {(selectedTiming.length > 0 || selectedTypes.length > 0) && <Link href="/browse" className="text-sm underline">Clear filters</Link>}
+
         </div>
-      </form></details>
+        </details>
+      </form>
       <p className="mb-2 text-sm">{preview ? "Upcoming deadlines" : `${listings.length} ${listings.length === 1 ? "opportunity" : "opportunities"}`}</p>
       {listings.length === 0 ? (
         <p className="border-t border-current pt-4 text-sm">{preview ? "We are refreshing listings against official program pages. Check back as current-cycle opportunities are verified." : "No current, recently verified opportunities match these filters. We refresh this directory from official program pages; check back soon or clear a filter."}</p>
       ) : (
         <ul className="border-t border-[#641426]/40">
           {(preview ? listings.slice(0, 3) : listings.slice((page - 1) * pageSize, page * pageSize)).map((listing) => {
-            const deadline = listing.application_deadline;
             const metadata = [timing.find(({ value }) => value === season(listing))?.label,
               types.find(({ value }) => value === listing.opportunity_type)?.label, gradeRange(listing), formatPublicCost(listing)];
-            if (deadline) metadata.push(`${deadline < today ? "Past deadline" : "Listed deadline"}: ${formatDate(deadline)}`);
+            const deadline = windowLabel(listing, today, formatDate).text;
             if (listing.allowed_schools?.length) metadata.push("School restrictions may apply");
             return (
-              <li key={listing.id} className="border-b border-[#641426]/40 py-4">
+              <li key={listing.id} className="border-b border-[#641426]/25 py-5">
+                <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-sm">
+                  <span className="font-semibold">{listing.organization}</span>
+                  <span className="rounded bg-[#f7eaed] px-2 py-1 font-semibold">{deadline}</span>
+                </div>
                 <h3 className="text-lg font-bold tracking-tight sm:text-xl">
                   <Link href={`/browse/${listing.id}`} className="hover:underline">{listing.title} <span aria-hidden="true">→</span></Link>
                 </h3>
-                <p className="mt-1 text-sm">{[listing.organization, ...metadata, listing.work_mode === "remote" ? "Online" : listing.location_name, listing.compensation_description, `Checked ${formatDate(listing.last_verified_at.slice(0, 10))}`].filter(Boolean).join(" · ")}</p>
+                <p className="mt-1 text-sm">{[...metadata, listing.work_mode === "remote" ? "Online" : listing.location_name, listing.compensation_description, `Checked ${formatDate(listing.last_verified_at.slice(0, 10))}`].filter(Boolean).join(" · ")}</p>
                 {!preview && <details className="mt-2"><summary className="cursor-pointer text-sm">Details</summary><p className="mt-2 max-w-3xl text-sm">{listing.description}</p><p className="mt-2 text-sm"><a className="underline" href={listing.source_url}>Official source</a></p></details>}
               </li>
             );

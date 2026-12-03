@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { button, card, input, label } from "@/components/ui";
-import { getInterests, listFeedbackIds, listLiveOpportunities, listStudentOpportunities, matchAll, requireStudent, type Matched } from "@/lib/data";
+import { getInterests, listFeedbackIds, listOpenOpportunities, listRecentlyClosedOpportunities, listStudentOpportunities, matchAll, requireStudent, type Matched } from "@/lib/data";
 import { compareMatches, TYPE_LABELS } from "@/lib/matching/engine";
 import { APPLY_SOON_DAYS } from "@/lib/config";
 import type { MatchStatus } from "@/lib/matching/types";
@@ -46,7 +46,10 @@ function one(v: string | string[] | undefined): string {
 export default async function Dashboard({ searchParams }: PageProps<"/dashboard">) {
   const sp = await searchParams;
   const { profile } = await requireStudent();
-  const [opps, interests, mine, feedbackIds] = await Promise.all([listLiveOpportunities(), getInterests(), listStudentOpportunities(), listFeedbackIds()]);
+  // Every view except "Closed" hides closed listings, so only those views' rows are loaded (not every past cycle).
+  const today = todayET();
+  const loadListings = one(sp.status) === "closed" ? listRecentlyClosedOpportunities(today) : listOpenOpportunities(today);
+  const [opps, interests, mine, feedbackIds] = await Promise.all([loadListings, getInterests(), listStudentOpportunities(), listFeedbackIds()]);
   const showHidden = one(sp.hidden) === "1";
   const savedIds = new Set(mine.filter((m) => m.saved_at).map((m) => m.opportunity_id));
   const everything = matchAll(profile, opps, interests);
@@ -107,11 +110,17 @@ export default async function Dashboard({ searchParams }: PageProps<"/dashboard"
   });
 
   const ranked = filtered.sort(compareMatches);
+  // Recommendations are only listings a student can act on now (dated open window or documented rolling admission).
+  // Announced future windows and listings without a confirmed window are shown separately, never as "apply now".
+  const actionableNow = (item: Matched) => item.match.window === "open" || item.match.window === "rolling";
+  const actionable = ranked.filter(actionableNow);
+  const upcoming = ranked.filter((item) => item.match.window === "upcoming");
+  const unconfirmed = ranked.filter((item) => item.match.window === "unconfirmed");
   const alternative = (item: Matched) => !f.status && !showHidden &&
     (item.match.status === "likely_match" || needsConfirmation(item)) && !fitsPreferences(item);
-  const otherOptions = ranked.filter(alternative);
-  const confirmed = ranked.filter((item) => !alternative(item) && !needsConfirmation(item));
-  const pending = ranked.filter((item) => !alternative(item) && needsConfirmation(item));
+  const otherOptions = actionable.filter(alternative);
+  const confirmed = actionable.filter((item) => !alternative(item) && !needsConfirmation(item));
+  const pending = actionable.filter((item) => !alternative(item) && needsConfirmation(item));
 
   const render = (list: Matched[]) => (
     <ul className="grid gap-4 lg:grid-cols-2">
@@ -227,7 +236,7 @@ export default async function Dashboard({ searchParams }: PageProps<"/dashboard"
 
         <div className="mt-10 space-y-12">
           {opps.length === 0 ? (
-            <Empty title="No opportunities have been added yet" body="We're adding verified opportunities now. Check back soon." />
+            <Empty title={f.status === "closed" ? "No closed opportunities" : "No open opportunities right now"} body="We're adding verified opportunities now. Check back soon." />
           ) : ranked.length === 0 ? (
             filtering
               ? <Empty title="Nothing matches those filters" body="Try removing a filter." action={<Link href="/dashboard" className={button("secondary")}>Clear filters</Link>} />
@@ -268,6 +277,20 @@ export default async function Dashboard({ searchParams }: PageProps<"/dashboard"
                   <summary className="cursor-pointer text-lg font-semibold">Outside your preferences ({otherOptions.length})</summary>
                   <p className="my-3 text-sm text-muted">These listings have additional conditions and fall outside your selected interests or preferences.</p>
                   {render(otherOptions)}
+                </details>
+              )}
+              {upcoming.length > 0 && (
+                <details className={`${card} p-4 sm:p-5`}>
+                  <summary className="cursor-pointer text-lg font-semibold">Opening later ({upcoming.length})</summary>
+                  <p className="my-3 text-sm text-muted">The sponsor has announced these windows but isn’t accepting applications yet. Save one to keep its dates handy.</p>
+                  {render(upcoming)}
+                </details>
+              )}
+              {unconfirmed.length > 0 && (
+                <details className={`${card} p-4 sm:p-5`}>
+                  <summary className="cursor-pointer text-lg font-semibold">Application window not confirmed ({unconfirmed.length})</summary>
+                  <p className="my-3 text-sm text-muted">We haven’t confirmed a current deadline or rolling admission for these yet, or the official link needs re-checking. Check the official page before planning around them.</p>
+                  {render(unconfirmed)}
                 </details>
               )}
             </>

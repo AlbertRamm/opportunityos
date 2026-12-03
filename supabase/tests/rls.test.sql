@@ -1,3 +1,5 @@
+-- Fixture rows below are inserted as postgres; the verification guard (20261202) allows that only in test-fixture mode.
+set opportunityos.test_fixtures = 'on';
 -- RLS / function tests. Run after the migration + seed on a scratch database (see README "Testing the database").
 -- Any failed assertion aborts with an exception.
 \set ON_ERROR_STOP on

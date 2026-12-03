@@ -73,6 +73,9 @@ export function validateOpportunityForm(fd: FormData, validInterests: Set<string
   const program_end_date = dateField("program_end_date");
   if (application_open_date && application_deadline && application_open_date > application_deadline) errors.application_deadline = "Deadline is before the open date";
   if (program_start_date && program_end_date && program_start_date > program_end_date) errors.program_end_date = "Ends before it starts";
+  const rollingRaw = str(fd, "rolling_admission").toLowerCase();
+  const rolling_admission = rollingRaw === "yes" || rollingRaw === "true" || rollingRaw === "on";
+  if (rolling_admission && application_deadline) errors.rolling_admission = "A rolling listing has no deadline; clear one of them";
 
   const grad = splitList(str(fd, "eligible_graduation_years"), /[,\s]+/).map(Number);
   if (grad.some((n) => !Number.isInteger(n) || n < 2020 || n > 2100)) errors.eligible_graduation_years = "Comma-separated years, e.g. 2027, 2028";
@@ -191,6 +194,7 @@ export function validateOpportunityForm(fd: FormData, validInterests: Set<string
     cost_description: str(fd, "cost_description"),
     application_open_date,
     application_deadline,
+    rolling_admission,
     program_start_date,
     program_end_date,
   };
@@ -233,6 +237,8 @@ export function evidenceCoverageErrors(row: Record<string, unknown>, evidence: R
   const errors = findUnsupportedFields(row, Object.keys(evidence));
   if (!evidence.current_cycle) errors.push("current_cycle");
   if (row.application_deadline && !evidence.application_deadline) errors.push("application_deadline");
-  if (!row.application_deadline && !evidence.rolling) errors.push("rolling");
+  // Timing must be grounded: a dated deadline, or rolling admission that is both flagged and quoted.
+  if (!row.application_deadline && (!evidence.rolling || row.rolling_admission !== true)) errors.push("rolling");
+  if (row.rolling_admission === true && !evidence.rolling) errors.push("rolling");
   return [...new Set(errors)];
 }

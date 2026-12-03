@@ -1,3 +1,5 @@
+-- Fixture rows below are inserted as postgres; the verification guard (20261202) allows that only in test-fixture mode.
+set opportunityos.test_fixtures = 'on';
 -- Tests for provenance/audit, feedback, reminders. Run after rls.test.sql (same scratch DB).
 \set ON_ERROR_STOP on
 create or replace function pg_temp.check(name text, ok boolean) returns void language plpgsql as $$

@@ -15,7 +15,9 @@ export function deadlineText(o: Opportunity, m: MatchResult): { text: string; ur
   if (m.deadlineState === "not_yet_open" && o.applicationOpenDate) {
     return { text: `Opens ${formatDate(o.applicationOpenDate)}`, urgent: false };
   }
-  if (!o.applicationDeadline) return { text: "No deadline listed", urgent: false };
+  if (m.matchReasons.dataQuality.some((reason) => reason.code === "link_broken")) return { text: "Official link not found — check back", urgent: false };
+  if (m.deadlineState === "rolling") return { text: "Rolling admission", urgent: false };
+  if (!o.applicationDeadline) return { text: "Application window not confirmed", urgent: false };
   const d = formatDate(o.applicationDeadline, { year: false });
   if (m.deadlineState === "passed") return { text: `Closed ${d}`, urgent: false };
   const days = m.daysUntilDeadline ?? 0;

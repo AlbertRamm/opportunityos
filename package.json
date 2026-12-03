@@ -14,6 +14,9 @@
     "db:test": "./scripts/db-test.sh",
     "launch:fetch": "tsx scripts/launch/fetch-source.mts",
     "launch:check-batch": "tsx scripts/launch/check-batch.mts",
+    "launch:triage": "tsx scripts/launch/triage.mts",
+    "launch:reverify-plan": "tsx scripts/launch/reverify-plan.mts",
+    "launch:validate-queries": "tsx scripts/launch/validate-queries.mts",
     "launch:smoke": "node scripts/launch/live-smoke.mjs"
   },
   "dependencies": {

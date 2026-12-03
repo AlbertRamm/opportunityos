@@ -1,0 +1,1895 @@
+{
+ "reviewed_on": "2026-12-02",
+ "snapshots": "Fetched 2026-12-02 with npm run launch:fetch (OpportunityOS-research/0.2)",
+ "decisions": [
+  {
+   "id": "024c7d00-9333-2c54-38fc-62bc1de42953",
+   "title": "Artificial Intelligence Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS31/artificial-intelligence-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 20–26, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS31/artificial-intelligence-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "02554ff8-6321-7c7a-37cc-c32146023c5b",
+   "title": "Academic WorldQuest",
+   "group": "flagged",
+   "url": "https://worldaffairscouncils.org/what-we-do/academic-worldquest/",
+   "decision": "manual_review",
+   "reason": "Official page could not be read automatically (403/PDF); hidden publicly until a window is confirmed"
+  },
+  {
+   "id": "033b73b7-3b06-44d0-6e49-9a20ce0b2d48",
+   "title": "Digital Design and Fabrication (ARCH151)",
+   "group": "other",
+   "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/courses",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Terp Young Scholars 2027 course listings will be available soon.”"
+  },
+  {
+   "id": "0550f81c-f771-3f21-6450-d5d4573cfdfc",
+   "title": "Summer RISE",
+   "group": "flagged",
+   "url": "https://www.montgomeryschoolsmd.org/siteassets/district/departments/partnerships/summer-rise/agreement/2026_student-agreement_sr.pdf",
+   "decision": "manual_review",
+   "reason": "Official page could not be read automatically (403/PDF); hidden publicly until a window is confirmed"
+  },
+  {
+   "id": "0f52d67f-fa77-0bce-fdca-ca39e55b1d4e",
+   "title": "International Relations Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS14/international-relations-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 20–26, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS14/international-relations-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "1151c3de-ae2a-dbfa-2967-9e0cd63e30c9",
+   "title": "Creative Writing Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS07/creative-writing-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 11–17, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS07/creative-writing-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "146e0868-5964-5d6e-1a46-e0cd3683b28a",
+   "title": "Constitutional Law",
+   "group": "flagged",
+   "url": "https://precollegeonline.wm.edu/constitutional-law",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Multi-length courses available throughout the year",
+     "url": "https://precollegeonline.wm.edu/constitutional-law"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollegeonline.wm.edu/constitutional-law"
+    }
+   }
+  },
+  {
+   "id": "14b15f7e-3196-a4e8-d654-9ec959a63853",
+   "title": "2027 National History Day Contest",
+   "group": "other",
+   "url": "https://nhd.org/en/contest/national-contest/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Nominations are due February 5, 2027.”"
+  },
+  {
+   "id": "15188124-6901-b3a0-3c16-9163ad13cadc",
+   "title": "Red Cross Club — Student Organizer",
+   "group": "flagged",
+   "url": "https://www.redcross.org/red-cross-youth/red-cross-clubs/starting-a-red-cross-club.html",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "1549083e-9173-97fe-8489-1fa1f2ce1153",
+   "title": "Business & Leadership Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS34/business-leadership-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 18-August 6, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS34/business-leadership-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "168cad54-6be5-aff8-75c0-db842d82e3c0",
+   "title": "American Politics Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS01/american-politics-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 27–July 3, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS01/american-politics-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "16d0dcd7-f2dd-89b8-bdbc-608d3bb52e1d",
+   "title": "Virginia Aerospace Science and Technology Scholars",
+   "group": "flagged",
+   "url": "https://vsgc.odu.edu/vasts/",
+   "decision": "unverify_closed",
+   "reason": "Official page: “Online Course Applications: Open August 15-Due October 25”",
+   "evidence": {
+    "status_note": {
+     "quote": "Online Course Applications: Open August 15-Due October 25",
+     "url": "https://vsgc.odu.edu/vasts/"
+    }
+   }
+  },
+  {
+   "id": "172d858a-d32b-7b90-5a9b-03920c60e7d8",
+   "title": "Jumpstart to College — Spring 2027",
+   "group": "other",
+   "url": "https://www.montgomerycollege.edu/high-school-students/dual-enrollment/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “January 22, 2027: Classes end”"
+  },
+  {
+   "id": "18a44d0d-0de4-50e1-462e-32caf621b1a4",
+   "title": "Business — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/business",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/business"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/business"
+    }
+   }
+  },
+  {
+   "id": "18cdc169-251c-eaa5-4ce3-7fcf83052b2f",
+   "title": "Governor’s Japanese Academy",
+   "group": "flagged",
+   "url": "https://vagovernorsschool.com/japaneseacademy/",
+   "decision": "unverify_broken_link",
+   "reason": "Official page returns HTTP 404 (2026-12-02)",
+   "application_url_status": 404
+  },
+  {
+   "id": "21d11b35-7df8-109e-6de5-1fdf24388a7d",
+   "title": "Sorensen High School Leaders Program",
+   "group": "other",
+   "url": "https://www.coopercenter.org/sorensen/hslp",
+   "decision": "set_dated",
+   "reason": "Official page states the 2027 application deadline",
+   "application_deadline": "2027-01-04",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Apply to HSLP today - Final Application Deadline January 4th, 2027",
+     "url": "https://www.coopercenter.org/sorensen/hslp"
+    },
+    "application_deadline": {
+     "quote": "Apply to HSLP today - Final Application Deadline January 4th, 2027",
+     "url": "https://www.coopercenter.org/sorensen/hslp"
+    }
+   }
+  },
+  {
+   "id": "22270237-e59b-83ab-0c74-931aadba9271",
+   "title": "Gaithersburg Summer High School Internship Program",
+   "group": "other",
+   "url": "https://www.nist.gov/ship",
+   "decision": "set_dated",
+   "reason": "Official page states the 2027 application deadline",
+   "application_deadline": "2027-02-09",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Due Dates: Student applications & all supporting documents must be submitted by 11:59 pm ET on Tues, Feb 9, 2027.",
+     "url": "https://www.nist.gov/ship"
+    },
+    "application_deadline": {
+     "quote": "Due Dates: Student applications & all supporting documents must be submitted by 11:59 pm ET on Tues, Feb 9, 2027.",
+     "url": "https://www.nist.gov/ship"
+    }
+   }
+  },
+  {
+   "id": "2491cf44-3a6e-756f-1463-8ca1df8dc55e",
+   "title": "Physiology — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/physiology",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/physiology"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/physiology"
+    }
+   }
+  },
+  {
+   "id": "2551aa27-bc7b-2f05-b5e7-c8ff0fb56833",
+   "title": "Governor’s School for Agriculture",
+   "group": "other",
+   "url": "https://www.alce.vt.edu/signature-programs/governors-ag-school/applying-to-gsa.html",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Applications for the 2027 Summer Residential Governor's School programs open in late October 2026, with the application submission deadline ”"
+  },
+  {
+   "id": "2738ec01-ac56-bc79-93f6-72786cd6d6e2",
+   "title": "Engineering — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/engineering",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/engineering"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/engineering"
+    }
+   }
+  },
+  {
+   "id": "2b316f8f-b0ec-d8f0-f6b6-0881dd9242bf",
+   "title": "Park Restoration — School and Youth Groups",
+   "group": "flagged",
+   "url": "https://www.rockcreekconservancy.org/group-volunteer",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "2f153b18-24d9-3234-07ab-194372f6fd2e",
+   "title": "Foreign Policy Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS12/foreign-policy-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 11–July 30, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS12/foreign-policy-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "304d6dad-e0a2-af34-fc4a-1399f1c94680",
+   "title": "Summer Academy in Annapolis",
+   "group": "other",
+   "url": "https://www.sjc.edu/summer-academy",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "31520b4d-8b74-45e8-ae28-cc352e89c4f8",
+   "title": "Virginia Earth System Science Scholars",
+   "group": "flagged",
+   "url": "https://vsgc.odu.edu/vesss/",
+   "decision": "unverify_closed",
+   "reason": "Official page: “Online Course Applications: Open August 15-Due October 25”",
+   "evidence": {
+    "status_note": {
+     "quote": "Online Course Applications: Open August 15-Due October 25",
+     "url": "https://vsgc.odu.edu/vesss/"
+    }
+   }
+  },
+  {
+   "id": "3405a411-8940-af7b-121e-eec9c18c9e73",
+   "title": "Creative Writing — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/writing",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Multi-length courses available throughout the year",
+     "url": "https://georgetown.precollegeprograms.org/writing"
+    },
+    "rolling": {
+     "quote": "Apply now for the next available course",
+     "url": "https://georgetown.precollegeprograms.org/writing"
+    }
+   }
+  },
+  {
+   "id": "347ebad7-a75e-dd63-106a-b5fac6192fdc",
+   "title": "Governor’s School for Visual and Performing Arts",
+   "group": "flagged",
+   "url": "https://sites.google.com/lcps.org/lcpssrgs/visual-and-performing-arts",
+   "decision": "unverify_closed",
+   "reason": "Official page: “Signups close on 10/22/2026.”",
+   "evidence": {
+    "status_note": {
+     "quote": "Signups close on 10/22/2026.",
+     "url": "https://sites.google.com/lcps.org/lcpssrgs/visual-and-performing-arts"
+    }
+   }
+  },
+  {
+   "id": "35f12599-c18f-57a6-b188-e2f5493d35e9",
+   "title": "Youth Conservation Camp",
+   "group": "flagged",
+   "url": "https://www.lfswcd.org/ycc",
+   "decision": "unverify_closed",
+   "reason": "Official page: “Applications are due to LFSWCD by April 6th, 2026.”",
+   "evidence": {
+    "status_note": {
+     "quote": "Applications are due to LFSWCD by April 6th, 2026.",
+     "url": "https://www.lfswcd.org/ycc"
+    }
+   }
+  },
+  {
+   "id": "39221ff7-bd84-89ee-d64b-47b56e191c65",
+   "title": "High School Poetry Contest",
+   "group": "dated",
+   "url": "https://bethesdaarts.submittable.com/submit",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-01-15",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Deadline: January 15, 2027",
+     "url": "https://bethesdaarts.submittable.com/submit"
+    },
+    "application_deadline": {
+     "quote": "Deadline: January 15, 2027",
+     "url": "https://bethesdaarts.submittable.com/submit"
+    }
+   }
+  },
+  {
+   "id": "39d44f0c-687a-ced8-9fde-ee89e8c1edfa",
+   "title": "Weekend Adoption Event Dog Handler",
+   "group": "flagged",
+   "url": "https://www.lostdogrescue.org/volunteer/volunteer-with-dogs/",
+   "decision": "set_rolling",
+   "reason": "Weekly shift sign-ups",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Each week, we’ll send details about upcoming weekend events",
+     "url": "https://www.lostdogrescue.org/volunteer/volunteer-with-dogs/"
+    },
+    "rolling": {
+     "quote": "Each week, we’ll send details about upcoming weekend events",
+     "url": "https://www.lostdogrescue.org/volunteer/volunteer-with-dogs/"
+    }
+   }
+  },
+  {
+   "id": "3a5d8aa9-24d9-1483-b176-ee3aa49a1e91",
+   "title": "Medicine: Disease, Diagnostics, and Interventions",
+   "group": "flagged",
+   "url": "https://precollegeonline.wm.edu/medicine",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Multi-length courses available throughout the year",
+     "url": "https://precollegeonline.wm.edu/medicine"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollegeonline.wm.edu/medicine"
+    }
+   }
+  },
+  {
+   "id": "3af20df2-c066-fe09-ce96-91b7c22e7f53",
+   "title": "Medicine — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/medicine",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/medicine"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/medicine"
+    }
+   }
+  },
+  {
+   "id": "3bc74c78-4e37-6b02-f8fd-293b7c4a2ac4",
+   "title": "ASPIRE High School Mentoring Program",
+   "group": "other",
+   "url": "https://www.jhuapl.edu/education/stem-outreach/aspire",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "3c076b6c-74c8-69d4-62db-c5ec61e08f5f",
+   "title": "Zoo Teen Volunteer Program",
+   "group": "other",
+   "url": "https://www.marylandzoo.org/volunteer/teen-volunteering/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Opens Thu., Dec. 3rd”"
+  },
+  {
+   "id": "3f2055d1-d1f6-c1bf-3e5f-8835dbd061db",
+   "title": "International Law — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/intl-law",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/intl-law"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/intl-law"
+    }
+   }
+  },
+  {
+   "id": "402f09ca-7a67-db48-c362-cc515c5e7048",
+   "title": "Pre-College Program in American History",
+   "group": "flagged",
+   "url": "https://www.wm.edu/academics/precollege/",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "4472797c-4013-3649-3321-ddffc9e3f50a",
+   "title": "Youth Exhibit Guide",
+   "group": "other",
+   "url": "https://aqua.org/education/programs/youth-exhibit-guide",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “All applicant materials must be completed by January 19; recommendations from teachers must be submitted by January 26, 2027.”"
+  },
+  {
+   "id": "45f627ce-05ac-f471-9c83-1a3057988b4b",
+   "title": "Discovering Architecture (ARCH150)",
+   "group": "flagged",
+   "url": "https://arch.umd.edu/programs/high-school-summer-programs",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "4843f201-b1a6-4c6c-a4d5-16b0bc8d7342",
+   "title": "Governor’s School for Medicine and Health Sciences",
+   "group": "flagged",
+   "url": "https://www.doe.virginia.gov/home/showpublisheddocument/57938/638658006748230000",
+   "decision": "manual_review",
+   "reason": "Official page could not be read automatically (403/PDF); hidden publicly until a window is confirmed"
+  },
+  {
+   "id": "49ea631b-0331-a338-c1ed-e636fd1024a0",
+   "title": "Medical Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS19/medical-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 20-26, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS19/medical-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "4bcef8fa-06ed-6912-2f92-f1450f88677d",
+   "title": "Design Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS36/design-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 18–30, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS36/design-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "4cdff63c-65eb-69ff-05a1-730a3ff5f33f",
+   "title": "Virginia Space Coast Scholars",
+   "group": "flagged",
+   "url": "https://vsgc.odu.edu/spacecoast/",
+   "decision": "unverify_closed",
+   "reason": "Official page: “Online Course Applications: Open August 15-Due October 25”",
+   "evidence": {
+    "status_note": {
+     "quote": "Online Course Applications: Open August 15-Due October 25",
+     "url": "https://vsgc.odu.edu/spacecoast/"
+    }
+   }
+  },
+  {
+   "id": "4d42fd82-89fc-5e3c-6b31-e72f85c7a59d",
+   "title": "Governor’s School in Marine Science",
+   "group": "flagged",
+   "url": "https://www.vims.edu/engage/high_school/governorsschool/",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "4d7a5085-8645-854c-6719-7f16a670b81f",
+   "title": "National Security & Intelligence Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS20/national-security-intelligence-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 18–24, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS20/national-security-intelligence-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "4e63a23b-b042-4f9a-c046-6d6e1f3efcc6",
+   "title": "Washington Journalism and Media Conference",
+   "group": "other",
+   "url": "https://wjmc.gmu.edu/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “WJMC SCHOLARSHIP DEADLINE: JANUARY 25, 2027”"
+  },
+  {
+   "id": "51a7c99b-508a-1674-fb5b-08bd811505ce",
+   "title": "Oratorical Contest — 2026–27",
+   "group": "other",
+   "url": "https://www.optimist.org/member/scholarships1.cfm?lang=en",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "55597d40-d908-c0db-bdd1-f4675445e7b4",
+   "title": "UPWARDS TechTrek",
+   "group": "other",
+   "url": "https://bricc.ece.vt.edu/briccs-outreach/UPWARDS_TechTrek_High_School_Summer_Camp.html",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "55a768e6-5ffe-de22-3452-e36edbe910e7",
+   "title": "Pre-College Summer Intensive",
+   "group": "other",
+   "url": "https://www.mica.edu/academics/youth-and-teen-programs/programs-for-teens/precollege/",
+   "decision": "set_dated",
+   "reason": "Official page states the 2027 application deadline",
+   "application_deadline": "2027-04-30",
+   "evidence": {
+    "current_cycle": {
+     "quote": "The deadline to apply to MICA's Pre-College Summer Intensive is April 30, 2027.",
+     "url": "https://www.mica.edu/academics/youth-and-teen-programs/programs-for-teens/precollege/"
+    },
+    "application_deadline": {
+     "quote": "The deadline to apply to MICA's Pre-College Summer Intensive is April 30, 2027.",
+     "url": "https://www.mica.edu/academics/youth-and-teen-programs/programs-for-teens/precollege/"
+    }
+   }
+  },
+  {
+   "id": "55afc097-9757-2f5a-45b7-5ccf5b9a85f7",
+   "title": "Essentials of Entrepreneurship",
+   "group": "dated",
+   "url": "https://globalyouth.wharton.upenn.edu/programs-courses/essentials-of-entrepreneurship/",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-03-19",
+   "evidence": {
+    "current_cycle": {
+     "quote": "March 19, 2027",
+     "url": "https://globalyouth.wharton.upenn.edu/programs-courses/essentials-of-entrepreneurship/"
+    },
+    "application_deadline": {
+     "quote": "March 19, 2027",
+     "url": "https://globalyouth.wharton.upenn.edu/programs-courses/essentials-of-entrepreneurship/"
+    }
+   }
+  },
+  {
+   "id": "565fa312-5801-44a0-0f53-f2675cb34c8e",
+   "title": "Summer STEM",
+   "group": "other",
+   "url": "https://www.usna.edu/Admissions/Programs/index.php",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "568ab6e6-b98e-1729-5565-7d499144c07e",
+   "title": "Democracy, Peace & Conflict Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS35/democracy-peace-conflict-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 11-17, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS35/democracy-peace-conflict-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "58193112-055e-591d-60da-b506e92dff06",
+   "title": "Medical Immersion Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS18/medical-immersion-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 20-July 9, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS18/medical-immersion-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "5a96f1a6-b61f-6da5-42c7-5c552f516769",
+   "title": "College of Science Summer Camps",
+   "group": "other",
+   "url": "https://www.science.vt.edu/get-involved/camps.html",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "5bbce303-d5a7-ba35-1fbe-ccee1ebc4dd1",
+   "title": "Community Changemakers Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS21/community-changemakers-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 4-16, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS21/community-changemakers-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "5cbe6433-42d8-c194-89e6-20834456dd82",
+   "title": "Dance Intensive",
+   "group": "other",
+   "url": "https://www.youngartistsamerica.org/dance-intensive",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Those who wish to be considered for a scholarship or financial aid need to submit an application to us no later than April 1, 2027.”"
+  },
+  {
+   "id": "607275d4-51fc-7e48-57b3-1338239d1d7d",
+   "title": "Law — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/law",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/law"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/law"
+    }
+   }
+  },
+  {
+   "id": "60d66bfa-64a9-5870-a436-338392dfd91b",
+   "title": "Nursing Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS26/nursing-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 18–24, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS26/nursing-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "61ec0786-28f1-b821-164b-1807796fb921",
+   "title": "Biotechnology for Science & Health Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS30/biotechnology-for-science-health-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 27-July 9, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS30/biotechnology-for-science-health-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "63f8dc95-0024-0796-9b0b-74c7fa4a5d64",
+   "title": "Explore Architecture",
+   "group": "flagged",
+   "url": "https://arch.vt.edu/future-students/explore-architecture.html",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "68b89f61-aaf4-7b96-374d-ae7bdc75e00a",
+   "title": "National Investment Challenge",
+   "group": "dated",
+   "url": "https://www.councilforeconed.org/competitions/",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-03-15",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Key dates Team sign up Nov 2 to Mar 15",
+     "url": "https://www.councilforeconed.org/competitions/"
+    },
+    "application_deadline": {
+     "quote": "Key dates Team sign up Nov 2 to Mar 15",
+     "url": "https://www.councilforeconed.org/competitions/"
+    }
+   }
+  },
+  {
+   "id": "6a8a9463-ba90-0e3f-4b83-f1a972370166",
+   "title": "Volunteer Tutor",
+   "group": "flagged",
+   "url": "https://www.learntobe.org/tutor_applications/new",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "6acfe02a-1dc6-6450-b407-35081419e58b",
+   "title": "Essentials of Finance",
+   "group": "dated",
+   "url": "https://globalyouth.wharton.upenn.edu/programs-courses/essentials-of-finance/",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-03-19",
+   "evidence": {
+    "current_cycle": {
+     "quote": "March 19, 2027",
+     "url": "https://globalyouth.wharton.upenn.edu/programs-courses/essentials-of-finance/"
+    },
+    "application_deadline": {
+     "quote": "March 19, 2027",
+     "url": "https://globalyouth.wharton.upenn.edu/programs-courses/essentials-of-finance/"
+    }
+   }
+  },
+  {
+   "id": "6ca52a00-7488-aecf-c041-0f37fe904b06",
+   "title": "Cybersecurity — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/cyber",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/cyber"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/cyber"
+    }
+   }
+  },
+  {
+   "id": "6db36e88-2d33-9084-603d-828d1f0fbb51",
+   "title": "Summer Film Camps",
+   "group": "other",
+   "url": "https://masonacademy.gmu.edu/summer/film-video-camps/",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "6e3031ec-8c98-95d6-6bf5-f04cf8a2ade6",
+   "title": "Fire Protection Engineering Design Challenge",
+   "group": "flagged",
+   "url": "https://fpe.umd.edu/summer-camp",
+   "decision": "unverify_closed",
+   "reason": "Official page: “Deadline to Register: Monday, June 29, 2026.”",
+   "evidence": {
+    "status_note": {
+     "quote": "Deadline to Register: Monday, June 29, 2026.",
+     "url": "https://fpe.umd.edu/summer-camp"
+    }
+   }
+  },
+  {
+   "id": "709a476f-a448-fa0a-24bf-79e33a2ccb30",
+   "title": "Entrepreneurship and Venture Capital",
+   "group": "flagged",
+   "url": "https://precollegeonline.wm.edu/venture-capital",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Multi-length courses available throughout the year",
+     "url": "https://precollegeonline.wm.edu/venture-capital"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollegeonline.wm.edu/venture-capital"
+    }
+   }
+  },
+  {
+   "id": "7307e0bb-021a-74f9-b2b6-e3e8313c540c",
+   "title": "Communication Contest for the Deaf and Hard of Hearing — 2026–27",
+   "group": "other",
+   "url": "https://www.optimist.org/member/scholarships1.cfm?lang=en",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "76e98d70-869f-a7e7-a407-9399592f0ecb",
+   "title": "Maryland Youth Advisory Council",
+   "group": "flagged",
+   "url": "https://goc.maryland.gov/Pages/Join-MYAC.aspx",
+   "decision": "manual_review",
+   "reason": "Official page could not be read automatically (403/PDF); hidden publicly until a window is confirmed"
+  },
+  {
+   "id": "78187e33-68ad-32b2-5c11-afdea0e21bdb",
+   "title": "Law Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS16/law-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 20–26, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS16/law-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "7a42c99c-9dcf-b396-9498-2a9e75b9b40b",
+   "title": "International Relations — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/intl-relations",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Multi-length courses available throughout the year",
+     "url": "https://georgetown.precollegeprograms.org/intl-relations"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/intl-relations"
+    }
+   }
+  },
+  {
+   "id": "7bd54207-db2c-e323-9888-5efd7912372a",
+   "title": "Entrepreneurship Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS10/entrepreneurship-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 13-25, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS10/entrepreneurship-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "8161924b-94a1-6f95-62fe-cc286d431131",
+   "title": "Washington Youth Summit on the Environment",
+   "group": "other",
+   "url": "https://wyse.gmu.edu/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “WYSE SCHOLARSHIP APPLICATION DEADLINE: JANUARY 25, 2027.”"
+  },
+  {
+   "id": "8195c9f3-bfe2-1a78-4850-36ed8a048856",
+   "title": "Governor’s French Academy",
+   "group": "other",
+   "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies",
+   "decision": "set_dated",
+   "reason": "Official page states the 2027 application deadline",
+   "application_deadline": "2027-01-31",
+   "evidence": {
+    "current_cycle": {
+     "quote": "The application period will close on January 31, 2027 and all tasks must be completed prior to this date.",
+     "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies"
+    },
+    "application_deadline": {
+     "quote": "The application period will close on January 31, 2027 and all tasks must be completed prior to this date.",
+     "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies"
+    }
+   }
+  },
+  {
+   "id": "8363ea69-237b-46d5-40fe-905eaaaafa55",
+   "title": "Early College — 2027 Entry",
+   "group": "dated",
+   "url": "https://www.montgomerycollege.edu/high-school-students/dual-enrollment/",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-01-15",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Monday DECEMBER 7th through Friday, JANUARY 15th, 2027.",
+     "url": "https://www.montgomerycollege.edu/high-school-students/dual-enrollment/"
+    },
+    "application_deadline": {
+     "quote": "Monday DECEMBER 7th through Friday, JANUARY 15th, 2027.",
+     "url": "https://www.montgomerycollege.edu/high-school-students/dual-enrollment/"
+    }
+   }
+  },
+  {
+   "id": "840e9c9c-2016-8fbd-4241-de583e3ab658",
+   "title": "ESTEEM/SER-Quest",
+   "group": "flagged",
+   "url": "https://eng.umd.edu/cmse/pre-college-programs",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "84e7634a-9afb-9cc9-8fa1-429ae1608227",
+   "title": "Project FeederWatch",
+   "group": "flagged",
+   "url": "https://feederwatch.org/join-or-renew/",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "85df175a-3e92-0c23-7854-ff98ff62059c",
+   "title": "Pre-College Saturday and Summer Studios",
+   "group": "flagged",
+   "url": "https://www.mica.edu/academics/youth-and-teen-programs/programs-for-teens/portfolio-preparation-for-high-schoolers/",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "86fd665f-8835-8db3-c15d-8859ef6a5a1a",
+   "title": "Music Composition Camp",
+   "group": "other",
+   "url": "https://masonacademy.gmu.edu/summer/music-camps/composition-intro/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Registration for Summer 2027 will be available January 2027.”"
+  },
+  {
+   "id": "87369815-79c6-b35b-483d-acbdc80851f8",
+   "title": "Volunteer or Academic Credit Archives Internship",
+   "group": "flagged",
+   "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html",
+   "decision": "set_dated",
+   "reason": "Recurring semester deadlines; Spring (Dec 1) just passed, next is Summer 2027 (Apr 1)",
+   "application_deadline": "2027-04-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Deadlines to apply: Fall semester = July 1st Spring semester = December 1st Summer = April 1st",
+     "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html"
+    },
+    "application_deadline": {
+     "quote": "Deadlines to apply: Fall semester = July 1st Spring semester = December 1st Summer = April 1st",
+     "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html"
+    }
+   }
+  },
+  {
+   "id": "8819d426-f2af-3c86-993f-49b162f09ebd",
+   "title": "Essay Contest — 2026–27",
+   "group": "other",
+   "url": "https://www.optimist.org/member/scholarships1.cfm?lang=en",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "8b509346-7e30-2561-5b95-1432fc1c1282",
+   "title": "Journalism and Media — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/journalism",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/journalism"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/journalism"
+    }
+   }
+  },
+  {
+   "id": "8c2f9011-49b9-cb4e-163e-c82e622e3642",
+   "title": "Walters Art Museum Teen Advisory Council",
+   "group": "flagged",
+   "url": "https://thewalters.org/learn/teens/",
+   "decision": "unverify_closed",
+   "reason": "Official page: “Applications are closed. Check back in Spring 2027 for information on how to apply.”",
+   "evidence": {
+    "status_note": {
+     "quote": "Applications are closed. Check back in Spring 2027 for information on how to apply.",
+     "url": "https://thewalters.org/learn/teens/"
+    }
+   }
+  },
+  {
+   "id": "8cd9829e-422b-ad51-e377-75ea03c7f302",
+   "title": "Cherry Tree Young Writers’ Conference",
+   "group": "other",
+   "url": "https://www.washcoll.edu/learn-by-doing/lit-house/cherry-tree/the-cherry-tree-young-writers-conference/index.php",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Registration Deadline: June 28, 2026”"
+  },
+  {
+   "id": "8df26571-261c-0c33-b5f8-4ae9919ef70a",
+   "title": "YouthWorks Summer Jobs",
+   "group": "other",
+   "url": "https://youthworks.oedworks.com/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “March 19, 2027”"
+  },
+  {
+   "id": "90678ae0-c5dc-ae3b-65f4-eaa74cf3a02d",
+   "title": "Aspiring Scientists Summer Internship Program (ASSIP)",
+   "group": "dated",
+   "url": "https://science.gmu.edu/assip",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-02-12",
+   "evidence": {
+    "current_cycle": {
+     "quote": "The 2027 ASSIP Application will open on our website on Monday, December 7th, 2026 and close on Friday, February 12th, 2027.",
+     "url": "https://science.gmu.edu/assip"
+    },
+    "application_deadline": {
+     "quote": "The 2027 ASSIP Application will open on our website on Monday, December 7th, 2026 and close on Friday, February 12th, 2027.",
+     "url": "https://science.gmu.edu/assip"
+    }
+   }
+  },
+  {
+   "id": "910a6247-0c75-56e1-4a86-ff046f3c8e83",
+   "title": "Leadership — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/leadership",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/leadership"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/leadership"
+    }
+   }
+  },
+  {
+   "id": "9514e302-7563-08ba-61e7-8930c4a79708",
+   "title": "Surgery — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/surgery",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/surgery"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/surgery"
+    }
+   }
+  },
+  {
+   "id": "96598385-9a86-33e3-a7e2-45f36a2a3fc9",
+   "title": "DC Public Library Volunteer Program",
+   "group": "flagged",
+   "url": "https://www.dclibrary.org/get-involved/volunteer-library",
+   "decision": "set_rolling",
+   "reason": "Official page states ongoing applications",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Applications are accepted on an ongoing basis.",
+     "url": "https://www.dclibrary.org/get-involved/volunteer-library"
+    },
+    "rolling": {
+     "quote": "Applications are accepted on an ongoing basis.",
+     "url": "https://www.dclibrary.org/get-involved/volunteer-library"
+    }
+   }
+  },
+  {
+   "id": "99596aa0-8435-c455-814a-f61e8f1018c1",
+   "title": "Hollinsummer Creative Writing Retreat",
+   "group": "other",
+   "url": "https://www.hollins.edu/academics/pre-college-experiences-camps/hollins-summer-program/creative-writing-camp-teens/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Put $200 down; final payment due June 1.”"
+  },
+  {
+   "id": "9a1e0008-2a75-39c8-9672-ccebeffbd3bd",
+   "title": "Certified Peer Tutor",
+   "group": "flagged",
+   "url": "https://schoolhouse.world/faq/en/articles/9959206-can-i-become-a-tutor",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "9ad5af16-cc23-ddb9-d535-f00029a353e5",
+   "title": "Great Backyard Bird Count",
+   "group": "flagged",
+   "url": "https://www.birdcount.org/participate/",
+   "decision": "manual_review",
+   "reason": "Official page could not be read automatically (403/PDF); hidden publicly until a window is confirmed"
+  },
+  {
+   "id": "9cf30e1e-49f2-3d0d-0cc3-00c0ecd544b2",
+   "title": "High School Essay Contest",
+   "group": "dated",
+   "url": "https://bethesdaarts.submittable.com/submit",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-01-15",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Deadline: January 15, 2027",
+     "url": "https://bethesdaarts.submittable.com/submit"
+    },
+    "application_deadline": {
+     "quote": "Deadline: January 15, 2027",
+     "url": "https://bethesdaarts.submittable.com/submit"
+    }
+   }
+  },
+  {
+   "id": "9fcf4bfa-724b-ac71-286e-f2c3b6457cd5",
+   "title": "Bernard/Ebb Young Songwriter Awards",
+   "group": "other",
+   "url": "https://bethesdaarts.submittable.com/submit",
+   "decision": "set_dated",
+   "reason": "Official page states the 2027 application deadline",
+   "application_deadline": "2027-01-15",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Deadline: January 15, 2027",
+     "url": "https://bethesdaarts.submittable.com/submit"
+    },
+    "application_deadline": {
+     "quote": "Deadline: January 15, 2027",
+     "url": "https://bethesdaarts.submittable.com/submit"
+    }
+   }
+  },
+  {
+   "id": "a2ed8541-e756-e895-d829-e900d1d41708",
+   "title": "Artificial Intelligence — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/ai",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/ai"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/ai"
+    }
+   }
+  },
+  {
+   "id": "a4480ad1-89e7-deee-e40e-73269612d743",
+   "title": "Washington & the World Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS25/washington-the-world-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 25-July 31, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS25/washington-the-world-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "a67f0a27-07aa-dfe2-eb4f-a9ca96b8469b",
+   "title": "Mason Game and Technology Academy",
+   "group": "flagged",
+   "url": "https://game.gmu.edu/about/mason-game-and-technology-academy",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "a7d023bd-0ad4-7068-f248-a2bf1c22c9a2",
+   "title": "Summer Seminar",
+   "group": "other",
+   "url": "https://www.usna.edu/Admissions/Programs/index.php",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "aba9ed53-4e98-a764-87c0-2761d5bcbb92",
+   "title": "Finance — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/finance",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/finance"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/finance"
+    }
+   }
+  },
+  {
+   "id": "ada3e4b3-16f7-39ca-e516-c3ee38340bd1",
+   "title": "Sports Journalism Summer Camp",
+   "group": "flagged",
+   "url": "https://merrill.umd.edu/centers-organizations/povich-center/povich-center-community",
+   "decision": "unverify_not_posted",
+   "reason": "Official page: “Registration for the summer camp will open in March.”",
+   "evidence": {
+    "status_note": {
+     "quote": "Registration for the summer camp will open in March.",
+     "url": "https://merrill.umd.edu/centers-organizations/povich-center/povich-center-community"
+    }
+   }
+  },
+  {
+   "id": "b019e436-fcb2-1e11-6151-3860ddd064a7",
+   "title": "Nursing — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/nursing",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/nursing"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/nursing"
+    }
+   }
+  },
+  {
+   "id": "b2892cbc-638a-ece8-8558-cff7cdf30491",
+   "title": "Summer Enrichment Academy",
+   "group": "other",
+   "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Check back soon for Summer 2027 registration.”"
+  },
+  {
+   "id": "bac01918-6e92-e43c-1dfd-3a7aa279d90f",
+   "title": "Geographical Sciences High School Internship",
+   "group": "other",
+   "url": "https://geog.umd.edu/high-school-hub/high-school-internship-program-hip",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "beea19d0-bce1-d4bc-9d13-a1a4e495b100",
+   "title": "Maryland Symphony Youth Orchestra",
+   "group": "other",
+   "url": "https://www.marylandsymphony.org/education/youth-orchestra-auditions/",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "c248ad38-264e-1e3e-dcf4-7c002e523173",
+   "title": "2027 Scholastic Art & Writing Awards",
+   "group": "other",
+   "url": "https://www.artandwriting.org/awards/how-to-enter/calendar/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Some are as late as January 4, 2027.”"
+  },
+  {
+   "id": "c42c6763-87e8-2c91-c423-cdb405f8a603",
+   "title": "Governor’s German Academy",
+   "group": "other",
+   "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies",
+   "decision": "set_dated",
+   "reason": "Official page states the 2027 application deadline",
+   "application_deadline": "2027-01-31",
+   "evidence": {
+    "current_cycle": {
+     "quote": "The application period will close on January 31, 2027 and all tasks must be completed prior to this date.",
+     "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies"
+    },
+    "application_deadline": {
+     "quote": "The application period will close on January 31, 2027 and all tasks must be completed prior to this date.",
+     "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies"
+    }
+   }
+  },
+  {
+   "id": "cbae1091-eba3-ef9b-40f9-e04afd01c462",
+   "title": "Financial Decision Making",
+   "group": "other",
+   "url": "https://globalyouth.wharton.upenn.edu/programs-courses/financial-decision-making/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “January 27, 2027”"
+  },
+  {
+   "id": "cd732ad1-2ec6-8ea8-a3ac-c2c8978c9fd1",
+   "title": "VCUarts Summer Pre-College Program",
+   "group": "other",
+   "url": "https://arts.vcu.edu/academics/pre-college/pre-college-summer-program/",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Enrollment deposit due by April 1, 2027”"
+  },
+  {
+   "id": "d193606b-e16f-3e4f-d47d-db5f8542db69",
+   "title": "Pre-College Online — Art and Design",
+   "group": "dated",
+   "url": "https://precollege.risd.edu/online/application-information",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-06-07",
+   "evidence": {
+    "current_cycle": {
+     "quote": "JUN 7, 2027",
+     "url": "https://precollege.risd.edu/online/application-information"
+    },
+    "application_deadline": {
+     "quote": "JUN 7, 2027",
+     "url": "https://precollege.risd.edu/online/application-information"
+    }
+   }
+  },
+  {
+   "id": "d20b6dc2-fc28-b83f-fecc-eada210a0cac",
+   "title": "Politics and Government — Online Pre-College",
+   "group": "flagged",
+   "url": "https://georgetown.precollegeprograms.org/politics",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/politics"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://georgetown.precollegeprograms.org/politics"
+    }
+   }
+  },
+  {
+   "id": "d3572366-5f50-3458-30bc-bacc317fa5d6",
+   "title": "Psychology — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/psychology",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/psychology"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/psychology"
+    }
+   }
+  },
+  {
+   "id": "d4f97cfc-74e0-e27a-feeb-492032a5dad4",
+   "title": "Global Business Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS03/global-business-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 27–July 16, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS03/global-business-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "d7599f40-b016-49df-e4eb-fdb2ec649c6c",
+   "title": "Medical Research — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/medical-research",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/medical-research"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/medical-research"
+    }
+   }
+  },
+  {
+   "id": "d7b3f7fd-0388-9f95-ca5e-06af978b22ed",
+   "title": "Maryland General Assembly Student Page",
+   "group": "other",
+   "url": "https://dls.maryland.gov/careers/student-page-program",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "d922a289-f993-976a-05f7-0c5ab7e21000",
+   "title": "Terrapin Music Camp",
+   "group": "other",
+   "url": "https://music.umd.edu/community-engagement/summer-programs/terrapin-music-camp",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “2026 REGISTRATION NOW CLOSED”"
+  },
+  {
+   "id": "de430abe-b47e-e820-e18f-efc39929fad9",
+   "title": "Forensic Investigation Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS13/forensic-investigation-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "July 11–30, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS13/forensic-investigation-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "debc191f-b4a3-4f22-506c-8a1a8515e00e",
+   "title": "Cognitive Psychology",
+   "group": "flagged",
+   "url": "https://precollegeonline.wm.edu/psychology",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Multi-length courses available throughout the year",
+     "url": "https://precollegeonline.wm.edu/psychology"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollegeonline.wm.edu/psychology"
+    }
+   }
+  },
+  {
+   "id": "e084e108-3cf3-601b-5d15-aaab665dd211",
+   "title": "Governor’s School for Humanities",
+   "group": "flagged",
+   "url": "https://www.radford.edu/governors-school/index.html",
+   "decision": "manual_review",
+   "reason": "No current deadline or explicit ongoing-admission statement on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "e0988e45-e405-0213-5874-24868254c481",
+   "title": "Camp Carilion",
+   "group": "flagged",
+   "url": "https://www.carilionclinic.org/news/carilion-2026-camp-registration-now-open/",
+   "decision": "unverify_closed",
+   "reason": "Official page: “Camp Registrations Now Open for Summer 2026”",
+   "evidence": {
+    "status_note": {
+     "quote": "Camp Registrations Now Open for Summer 2026",
+     "url": "https://www.carilionclinic.org/news/carilion-2026-camp-registration-now-open/"
+    }
+   }
+  },
+  {
+   "id": "e0ab57dc-290d-8f58-70cb-700dd3327640",
+   "title": "TeenWorks",
+   "group": "flagged",
+   "url": "https://www.montgomerycountymd.gov/rec/Resources/Files/PARENT%20GUARDIAN%20FLYER%20%28August%29.pdf",
+   "decision": "manual_review",
+   "reason": "Official page could not be read automatically (403/PDF); hidden publicly until a window is confirmed"
+  },
+  {
+   "id": "e49a8a6e-ca22-229d-7ebb-f192cf87fac0",
+   "title": "Bay Science and Solutions High School Conference",
+   "group": "flagged",
+   "url": "https://www.washcoll.edu/live/news/ces-conference.php",
+   "decision": "unverify_not_posted",
+   "reason": "Source is a news story about a past conference; no 2027 application posted"
+  },
+  {
+   "id": "e82081b7-dbe4-a3fd-d9e5-2039a8e67711",
+   "title": "Marketing & Personal Branding Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS32/marketing-personal-branding-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 20-July 2, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS32/marketing-personal-branding-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "e8ba9018-f2e4-2de7-b4b2-48a091c5f64f",
+   "title": "Blue Planet Awareness Contest",
+   "group": "dated",
+   "url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-06-07",
+   "evidence": {
+    "current_cycle": {
+     "quote": "The Contest deadline is June 7, 2027",
+     "url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/"
+    },
+    "application_deadline": {
+     "quote": "The Contest deadline is June 7, 2027",
+     "url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/"
+    }
+   }
+  },
+  {
+   "id": "ea828001-c8d6-6c67-126a-6d998f31f4c8",
+   "title": "Maryland Youth and Government",
+   "group": "other",
+   "url": "https://ymaryland.org/programs/youthgovernment",
+   "decision": "manual_review",
+   "reason": "No application deadline found on the official page; hidden publicly until confirmed"
+  },
+  {
+   "id": "eaf127dc-c767-1762-783f-880eac1c9dc9",
+   "title": "Sports Industry Management Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS22/sports-industry-management-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 13–25, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS22/sports-industry-management-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "eca097bf-4a1a-c919-890d-a78a9d9068fd",
+   "title": "C-Tech²",
+   "group": "other",
+   "url": "https://eng.vt.edu/ceed/ceed-pre-college-programs/c-tech2.html",
+   "decision": "manual_review",
+   "reason": "Triage needs a person: “Applications for Summer 2027 will open in early December.”"
+  },
+  {
+   "id": "eea85a8c-1a3c-81d9-009a-5d78d0cc6ece",
+   "title": "Criminal Rights & Justice Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS37/criminal-rights-justice-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 20–July 2, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS37/criminal-rights-justice-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "f0d37017-8355-2a9b-124a-80585f4c8b51",
+   "title": "Governor’s Latin Academy",
+   "group": "other",
+   "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies",
+   "decision": "set_dated",
+   "reason": "Official page states the 2027 application deadline",
+   "application_deadline": "2027-01-31",
+   "evidence": {
+    "current_cycle": {
+     "quote": "The application period will close on January 31, 2027 and all tasks must be completed prior to this date.",
+     "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies"
+    },
+    "application_deadline": {
+     "quote": "The application period will close on January 31, 2027 and all tasks must be completed prior to this date.",
+     "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies"
+    }
+   }
+  },
+  {
+   "id": "f2ea1266-19e6-3df8-9a8c-090a11ef0030",
+   "title": "National Personal Finance Challenge",
+   "group": "dated",
+   "url": "https://www.councilforeconed.org/competitions/",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-03-15",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Key dates Team sign up Nov 2 to Mar 15",
+     "url": "https://www.councilforeconed.org/competitions/"
+    },
+    "application_deadline": {
+     "quote": "Key dates Team sign up Nov 2 to Mar 15",
+     "url": "https://www.councilforeconed.org/competitions/"
+    }
+   }
+  },
+  {
+   "id": "f41e1d60-61a9-a6bd-e74c-ca0fdef01918",
+   "title": "Governor’s Spanish Academy",
+   "group": "other",
+   "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies",
+   "decision": "set_dated",
+   "reason": "Official page states the 2027 application deadline",
+   "application_deadline": "2027-01-31",
+   "evidence": {
+    "current_cycle": {
+     "quote": "The application period will close on January 31, 2027 and all tasks must be completed prior to this date.",
+     "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies"
+    },
+    "application_deadline": {
+     "quote": "The application period will close on January 31, 2027 and all tasks must be completed prior to this date.",
+     "url": "https://www.doe.virginia.gov/teaching-learning-assessment/k-12-standards-instruction/world-language/world-language-academies"
+    }
+   }
+  },
+  {
+   "id": "f42df7ee-4682-65aa-7fcf-fc29fe4dcfa6",
+   "title": "UVA Advance — Summer 2027",
+   "group": "dated",
+   "url": "https://summer.virginia.edu/apply-to-uva-advance",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-03-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Application deadline: March 1",
+     "url": "https://summer.virginia.edu/apply-to-uva-advance"
+    },
+    "application_deadline": {
+     "quote": "Application deadline: March 1",
+     "url": "https://summer.virginia.edu/apply-to-uva-advance"
+    }
+   }
+  },
+  {
+   "id": "f801a18e-83e0-cb80-65e1-c667f1514dc6",
+   "title": "Business of Sports — Online Pre-College",
+   "group": "flagged",
+   "url": "https://precollege.northwestern.edu/sports-business",
+   "decision": "set_rolling",
+   "reason": "Self-paced online course with recurring start dates; the page invites applications for the next available course",
+   "rolling_admission": true,
+   "evidence": {
+    "current_cycle": {
+     "quote": "Next available start date: Sunday, December 20, 2026",
+     "url": "https://precollege.northwestern.edu/sports-business"
+    },
+    "rolling": {
+     "quote": "Apply Now for the Next Available Course",
+     "url": "https://precollege.northwestern.edu/sports-business"
+    }
+   }
+  },
+  {
+   "id": "f809b703-07ec-5fc9-ccbd-71e4582f66db",
+   "title": "Economics Policy Academy",
+   "group": "dated",
+   "url": "https://summer.georgetown.edu/programs/SHS08/economics-policy-academy/",
+   "decision": "confirm_dated",
+   "reason": "May 1 final Academies deadline on Georgetown's apply page; program page shows 2027 dates",
+   "application_deadline": "2027-05-01",
+   "evidence": {
+    "current_cycle": {
+     "quote": "June 27–July 16, 2027",
+     "url": "https://summer.georgetown.edu/programs/SHS08/economics-policy-academy/"
+    },
+    "application_deadline": {
+     "quote": "Final Deadline—Academies May 1 The final deadline to submit your Academies application.",
+     "url": "https://summer.georgetown.edu/apply/"
+    }
+   }
+  },
+  {
+   "id": "fbff218f-625a-cdfe-6744-c75b93dff1e7",
+   "title": "StudentCam Documentary Competition",
+   "group": "dated",
+   "url": "https://www.studentcam.org/rules/",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-01-20",
+   "evidence": {
+    "current_cycle": {
+     "quote": "After uploading to your choice of video host such as Google Drive, YouTube, Dropbox or WeVideo, students must submit the link to their video via the StudentCam Entry Form prior to the deadline at 11:59pm PST on Wednesday",
+     "url": "https://www.studentcam.org/rules/"
+    },
+    "application_deadline": {
+     "quote": "After uploading to your choice of video host such as Google Drive, YouTube, Dropbox or WeVideo, students must submit the link to their video via the StudentCam Entry Form prior to the deadline at 11:59pm PST on Wednesday",
+     "url": "https://www.studentcam.org/rules/"
+    }
+   }
+  },
+  {
+   "id": "fc141286-6b2d-7781-5249-b2d0062bd03c",
+   "title": "National Economics Challenge",
+   "group": "dated",
+   "url": "https://www.councilforeconed.org/competitions/",
+   "decision": "confirm_dated",
+   "reason": "Listed deadline appears on the official page",
+   "application_deadline": "2027-03-15",
+   "evidence": {
+    "current_cycle": {
+     "quote": "Key dates Team sign up Nov 2 to Mar 15",
+     "url": "https://www.councilforeconed.org/competitions/"
+    },
+    "application_deadline": {
+     "quote": "Key dates Team sign up Nov 2 to Mar 15",
+     "url": "https://www.councilforeconed.org/competitions/"
+    }
+   }
+  }
+ ]
+}

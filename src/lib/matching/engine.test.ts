@@ -408,3 +408,41 @@ describe("ordering and presentation helpers", () => {
     expect(canApplyNow("https://example.org/apply", run({ grade: 8 }, {}))).toBe(false);
   });
 });
+
+describe("application window (actionability, separate from eligibility)", () => {
+  const w = (over: Partial<Opportunity>) => evaluateMatch(student(), opp(over), OPTS);
+  it("dated future deadline is open and can be applied to", () => {
+    const m = w({ applicationDeadline: "2026-11-01" });
+    expect(m.window).toBe("open");
+    expect(canApplyNow("https://example.org/apply", m)).toBe(true);
+  });
+  it("documented rolling admission is actionable without a deadline", () => {
+    const m = w({ applicationDeadline: null, rollingAdmission: true });
+    expect(m.window).toBe("rolling");
+    expect(m.deadlineState).toBe("rolling");
+    expect(m.matchReasons.timing.map((r) => r.code)).toContain("rolling");
+    expect(canApplyNow("https://example.org/apply", m)).toBe(true);
+  });
+  it("a missing deadline without rolling evidence is unconfirmed, keeps its eligibility label, and offers no Apply", () => {
+    const dated = w({ applicationDeadline: "2026-11-01" });
+    const m = w({ applicationDeadline: null, rollingAdmission: false });
+    expect(m.window).toBe("unconfirmed");
+    expect(m.status).toBe(dated.status);
+    expect(canApplyNow("https://example.org/apply", m)).toBe(false);
+  });
+  it("an announced future window is upcoming", () => {
+    const m = w({ applicationOpenDate: "2026-12-01", applicationDeadline: "2027-02-01" });
+    expect(m.window).toBe("upcoming");
+    expect(canApplyNow("https://example.org/apply", m)).toBe(false);
+  });
+  it("a passed deadline is closed", () => {
+    expect(w({ applicationDeadline: "2026-09-01" }).window).toBe("closed");
+  });
+  it("a 404 official link makes an open listing unconfirmed; a 403 (bot-blocked) does not", () => {
+    const broken = w({ applicationDeadline: "2026-11-01", applicationUrlStatus: 404 });
+    expect(broken.window).toBe("unconfirmed");
+    expect(broken.matchReasons.dataQuality.map((r) => r.code)).toContain("link_broken");
+    expect(canApplyNow("https://example.org/apply", broken)).toBe(false);
+    expect(w({ applicationDeadline: "2026-11-01", applicationUrlStatus: 403 }).window).toBe("open");
+  });
+});

@@ -45,6 +45,7 @@ export function opportunityToFormValues(o: Opportunity): Record<string, string |
     cost_description: o.costDescription ?? "",
     application_open_date: s(o.applicationOpenDate),
     application_deadline: s(o.applicationDeadline),
+    rolling_admission: o.rollingAdmission ? "yes" : "",
     program_start_date: s(o.programStartDate),
     program_end_date: s(o.programEndDate),
     last_verified_on: o.lastVerifiedAt ? o.lastVerifiedAt.slice(0, 10) : "",

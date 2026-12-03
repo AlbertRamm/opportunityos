@@ -20,7 +20,7 @@ Preferences (paid, remote/in-person, distance, type) never make someone ineligib
 ## Edge cases handled
 - Age is evaluated on `age_reference_date` if given. If absent and the program starts later, and the result would differ between today and the program start, the result is *unknown* rather than a guess.
 - Deadline = last day to apply, inclusive, in America/New_York.
-- No deadline → shown as "No deadline listed", not penalized, but flagged for confirmation.
+- Application window is reported separately from eligibility (`MatchResult.window`): **open** (dated, today or later), **rolling** (documented rolling admission, `rolling_admission` + `evidence.rolling`), **upcoming** (announced open date in the future), **closed**, or **unconfirmed** (no current deadline or rolling evidence, or the official link returned 404/410). Only open and rolling listings get an Apply button and appear in the dashboard's recommendations; upcoming and unconfirmed listings appear in their own sections with unchanged eligibility labels and explanations. A missing deadline is never read as rolling.
 - County restrictions can't be checked (we collect ZIP only) → unknown, unless the student's ZIP is in the explicit ZIP allow-list.
 - Stale verification (older than `REVERIFY_AFTER_DAYS`, default 30) → warning flag; does not change the state.
 

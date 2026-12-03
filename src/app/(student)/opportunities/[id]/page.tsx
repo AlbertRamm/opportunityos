@@ -69,7 +69,14 @@ export default async function OpportunityPage({ params }: PageProps<"/opportunit
           <p className="mt-2 text-sm text-muted">You&apos;ll apply on the organization&apos;s own website. OpportunityOS doesn&apos;t submit applications.</p>
         )}
         {apply && match.deadlineState === "not_yet_open" && <p className="mt-2 text-sm text-muted">Applications have not opened yet. {opp.applicationOpenDate ? `They open ${formatDate(opp.applicationOpenDate)}.` : "Check the official page for timing."}</p>}
-        {apply && match.deadlineState === "none" && <p className="mt-2 text-sm text-muted">Application timing is not listed. Confirm the opportunity is currently accepting applications on the official page.</p>}
+        {apply && match.window === "unconfirmed" && (
+          <p role="note" className="mt-2 rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-950">
+            {match.matchReasons.dataQuality.some((r) => r.code === "link_broken")
+              ? "The official application link was not found when we last checked it. We're re-checking this listing; don't rely on it until it's re-verified."
+              : "We haven't confirmed a current application window for this listing. Check the official page before you plan around it."}
+          </p>
+        )}
+        {apply && match.window === "rolling" && <p className="mt-2 text-sm text-muted">Rolling admission: the sponsor accepts applications on an ongoing basis.</p>}
         {row?.apply_clicked_at && (
           <p className="mt-2 text-sm text-muted">You opened the application link on {formatDate(row.apply_clicked_at.slice(0, 10))}.</p>
         )}

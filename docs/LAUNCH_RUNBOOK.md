@@ -20,6 +20,14 @@ Export secrets with `read -rs VAR && export VAR` so they never hit shell history
 ```
 Expect `✓ schema verified` after the per-check results all pass. The same read-only verifier can be pasted into the SQL editor.
 
+### 1a. Actionable windows (migration 20261202000000) — owner approval required
+Order matters: **apply the migration before deploying the app build that selects `rolling_admission`/`application_url_status`.**
+1. Apply `supabase/migrations/20261202000000_actionable_windows.sql`. It adds the rolling flag and link status, the verification guard, and the stricter public view. Effect on its own: the public directory hides undated listings (on 2026-12-02 that is 97 of 133) until step 2.
+2. Paste `supabase/launch/review-2026-12-02-actionable-windows.sql` into the SQL editor. It is a dry run (ends in `ROLLBACK`) that prints what changes; review it, then change the last line to `COMMIT`. It records verbatim evidence for the 36 dated listings, sets 9 missing deadlines and 25 documented rolling programs, unverifies 11 closed/past-cycle/404 listings, and only adds review notes to 52 listings that need a person. Prior values are kept in `public.review_backup_20261202`; the undo block is at the end of the file. It never re-stamps verification dates. Expected public listings afterwards: 70.
+3. Work the *Review queue* in /admin: all 2026-11-25 verifications expire on 2026-12-25. At 7 reviews a day from 2026-12-03 everything is re-checked by 2026-12-20 (`data/reviews/2026-12-03-reverify-plan.csv`).
+4. Deploy the app.
+Local proof before touching production: `scripts/db-test.sh` (Postgres 16) and `scripts/launch/local-postgrest.sh` + `npm run launch:validate-queries` (PostgREST + RLS + JWTs, >1,000 rows).
+
 ## 2. Reminders: Vercel env + hash + redeploy + idempotency + delivery
 ```bash
 export TEST_MAILBOX=you@readable.mailbox

@@ -46,9 +46,14 @@ describe("importer", () => {
     expect(r.errors["evidence.application_deadline"]).toBeTruthy();
   });
   it("allows rolling programs only with explicit rolling evidence", () => {
-    const rec = { ...good(), application_deadline: undefined, evidence: { ...goodEvidence(), rolling: { quote: "Applications accepted on a rolling basis", url: "https://www.testorg.org/program" } } };
+    const rec = { ...good(), application_deadline: undefined, rolling_admission: true, evidence: { ...goodEvidence(), rolling: { quote: "Applications accepted on a rolling basis", url: "https://www.testorg.org/program" } } };
     expect(parse([rec])[0].errors).toEqual({});
+    expect(parse([rec])[0].row.rolling_admission).toBe(true);
     expect(parse([{ ...rec, evidence: {} }])[0].errors.application_deadline).toBeTruthy();
+    // a quote alone is not enough: the listing must be flagged rolling so students see "Rolling admission"
+    expect(parse([{ ...rec, rolling_admission: undefined }])[0].errors.application_deadline).toBeTruthy();
+    // and a rolling flag cannot be combined with a deadline
+    expect(parse([{ ...rec, application_deadline: "2027-01-01" }])[0].errors.rolling_admission).toBeTruthy();
   });
   it("reuses form validation: bad ranges, unknown interests, bad URLs, bad dates", () => {
     const [r] = parse([{ ...good(), min_age: 20, max_age: 15, interests: ["nonsense"], application_url: "javascript:alert(1)", application_deadline: "2027-02-30" }]);

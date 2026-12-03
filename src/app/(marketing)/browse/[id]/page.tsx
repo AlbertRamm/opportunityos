@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { gradeRange } from "../../browse-catalog";
-import { formatDate } from "@/lib/dates";
-import { safeHttpUrl } from "@/lib/opportunities";
+import { formatDate, todayET } from "@/lib/dates";
+import { safeHttpUrl, windowLabel } from "@/lib/opportunities";
 import { formatPublicCost, getPublicListing } from "@/lib/public-catalog";
 
 export const dynamic = "force-dynamic";
@@ -25,7 +25,7 @@ export default async function ProgramPage({ params }: PageProps<"/browse/[id]">)
         <div><dt className="font-semibold">Location</dt><dd>{listing.work_mode === "remote" ? "Online" : listing.location_name ?? "Check the official page"}</dd></div>
         <div><dt className="font-semibold">Cost</dt><dd>{formatPublicCost(listing)}</dd></div>
         {listing.compensation_description && <div><dt className="font-semibold">Compensation</dt><dd>{listing.compensation_description}</dd></div>}
-        <div><dt className="font-semibold">Deadline</dt><dd>{listing.application_deadline ? formatDate(listing.application_deadline) : "Check the official page"}</dd></div>
+        <div><dt className="font-semibold">Application window</dt><dd>{windowLabel(listing, todayET(), (date) => formatDate(date)).text}</dd></div>
         <div><dt className="font-semibold">Last verified</dt><dd>{formatDate(listing.last_verified_at.slice(0, 10))}</dd></div>
       </dl>
       {officialUrl && <p><a href={officialUrl} className="underline">Official program information</a></p>}

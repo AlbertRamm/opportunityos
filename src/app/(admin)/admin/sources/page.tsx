@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
-import { requireAdmin } from "@/lib/data";
+import { fetchAllPages, requireAdmin } from "@/lib/data";
 import { card } from "@/components/ui";
 import { recordSourceCheck } from "./actions";
 
@@ -28,9 +28,9 @@ function friendlyRole(role: string) {
 export default async function SourceRegistryPage() {
   await requireAdmin();
   const supabase = await createClient();
-  const { data, error } = await supabase.from("opportunity_sources").select("*").order("next_review_at", { ascending: true, nullsFirst: true }).limit(500);
-  if (error) throw new Error(error.message);
-  const sources = (data ?? []) as SourceRow[];
+  const sources = await fetchAllPages<SourceRow>((from, to) => supabase.from("opportunity_sources")
+    .select("id,name,owner,source_url,source_role,regions,opportunity_types,notes,review_interval_days,last_checked_at,next_review_at,status")
+    .order("next_review_at", { ascending: true, nullsFirst: true }).order("id").range(from, to), "sources");
 
   return (
     <>

@@ -85,8 +85,8 @@ export function parseBatch(
     if (!evidence.application_deadline && !evidence.rolling) {
       errors["evidence.application_deadline"] = 'Provide evidence.application_deadline {quote,url} (or evidence.rolling for rolling admissions)';
     }
-    if (row.application_deadline === null && !evidence.rolling) {
-      errors.application_deadline = "Deadline missing (use evidence.rolling if the program is rolling)";
+    if (row.application_deadline === null && (!evidence.rolling || row.rolling_admission !== true)) {
+      errors.application_deadline = 'Deadline missing (for documented rolling admission set "rolling_admission": true and evidence.rolling)';
     }
 
     return { index, title: String(row.title ?? rec.title ?? `#${index + 1}`), row, evidence, errors };

@@ -1,5 +1,6 @@
 import { ageOn, daysBetween, formatDate } from "@/lib/dates";
 import type {
+  ApplicationWindow,
   DeadlineState,
   MatchOptions,
   MatchReason,
@@ -52,8 +53,11 @@ export function evaluateMatch(
       deadlineState = "open";
       add("timing", "met", "deadline_open", describeDeadline(daysUntilDeadline));
     }
+  } else if (opp.rollingAdmission) {
+    deadlineState = "rolling";
+    add("timing", "met", "rolling", "Rolling admission — the sponsor accepts applications on an ongoing basis");
   } else {
-    add("timing", "info", "no_deadline", "No deadline listed — confirm the application is still open");
+    add("timing", "info", "no_deadline", "No current application deadline is confirmed — check the official page before relying on it");
   }
 
   if (opp.applicationOpenDate && daysBetween(today, opp.applicationOpenDate) > 0) {
@@ -302,6 +306,9 @@ export function evaluateMatch(
     }
   }
 
+  const linkBroken = opp.applicationUrlStatus === 404 || opp.applicationUrlStatus === 410;
+  if (linkBroken) add("dataQuality", "info", "link_broken", "The official application link was not found when we last checked it");
+
   // ------------------------------------------------------------------ status
   const hasUnmet = reasons.requirements.some((r) => r.outcome === "unmet");
   const closed = reasons.timing.some((r) => r.code === "deadline_passed" || r.code === "program_ended");
@@ -318,12 +325,23 @@ export function evaluateMatch(
   else if (interestOverlap.length > 0 && typeSelected && preferenceConflicts === 0 && preferenceUncertainties === 0) status = "strong_match";
   else status = "eligible";
 
+  // Actionability is reported separately from eligibility so the UI can separate "apply now" from "opens later",
+  // "closed" and "timing not confirmed" without changing any eligibility label or explanation.
+  const window: ApplicationWindow =
+    closed || deadlineState === "passed" ? "closed"
+    : linkBroken ? "unconfirmed"
+    : deadlineState === "not_yet_open" ? "upcoming"
+    : deadlineState === "open" ? "open"
+    : deadlineState === "rolling" ? "rolling"
+    : "unconfirmed";
+
   return {
     opportunityId: opp.id,
     status,
     matchReasons: reasons,
     daysUntilDeadline,
     deadlineState,
+    window,
     interestOverlap,
     preferenceConflicts,
     preferenceUncertainties,
@@ -560,5 +578,5 @@ export function isApplySoon(result: MatchResult, withinDays = 14): boolean {
 
 /** An application CTA is safe only when its window is known to be open and the profile does not fail a hard rule. */
 export function canApplyNow(applicationUrl: string | null, result: MatchResult): boolean {
-  return !!applicationUrl && result.deadlineState === "open" && result.status !== "closed" && result.status !== "not_eligible";
+  return !!applicationUrl && (result.window === "open" || result.window === "rolling") && result.status !== "closed" && result.status !== "not_eligible";
 }
