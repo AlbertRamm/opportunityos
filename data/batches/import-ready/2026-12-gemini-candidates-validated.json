@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Inova Fair Oaks Hospital Thrift Store Volunteer Program",
+    "organization": "Inova Health System",
+    "description": "Volunteer in the Inova Fair Oaks Thrift Store, which accepts volunteers age 16 and older on a rolling basis.",
+    "opportunity_type": "volunteering",
+    "interests": [
+      "biology_medicine"
+    ],
+    "source_url": "https://www.inova.org/volunteer-opportunities-inova/inova-fair-oaks",
+    "application_url": "https://www.inova.org/volunteer-opportunities-inova/inova-fair-oaks",
+    "min_age": 16,
+    "rolling_admission": true,
+    "evidence": {
+      "current_cycle": {
+        "quote": "Volunteers (16+ years) for the Inova Fair Oaks Thrift Store are accepted on a rolling basis throughout the year.",
+        "url": "https://www.inova.org/volunteer-opportunities-inova/inova-fair-oaks"
+      },
+      "rolling": {
+        "quote": "Volunteers (16+ years) for the Inova Fair Oaks Thrift Store are accepted on a rolling basis throughout the year.",
+        "url": "https://www.inova.org/volunteer-opportunities-inova/inova-fair-oaks"
+      },
+      "age": {
+        "quote": "Volunteers (16+ years) for the Inova Fair Oaks Thrift Store are accepted on a rolling basis throughout the year.",
+        "url": "https://www.inova.org/volunteer-opportunities-inova/inova-fair-oaks"
+      }
+    }
+  },
+  {
+    "title": "Diamond Challenge 2027",
+    "organization": "University of Delaware Horn Entrepreneurship",
+    "description": "Teams of 2 to 4 high school students aged 14 to 18 develop and pitch business or social venture concepts in a national competition.",
+    "opportunity_type": "competition",
+    "interests": [
+      "business"
+    ],
+    "source_url": "https://diamondchallenge.org/competition/",
+    "application_url": "https://diamondchallenge.org/competition/",
+    "min_age": 14,
+    "max_age": 18,
+    "application_deadline": "2027-01-14",
+    "evidence": {
+      "current_cycle": {
+        "quote": "2027 Competition Timeline",
+        "url": "https://diamondchallenge.org/competition/"
+      },
+      "application_deadline": {
+        "quote": "SUBMISSION ROUND January 14 | Submission Deadline (5PM EST)",
+        "url": "https://diamondchallenge.org/competition/"
+      },
+      "age": {
+        "quote": "Teams must consist of 2-4 high school students aged 14-18 at the submission deadline.",
+        "url": "https://diamondchallenge.org/competition/"
+      }
+    }
+  }
+]
