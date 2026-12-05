@@ -1,5 +1,2510 @@
 {
   "schema_version": 1,
   "policy": "Registry entries are discovery and review locations. Only the sponsoring organization's current-cycle page can support a public listing.",
-  "sources": []
+  "sources": [
+    {
+      "id": "dc-does-mbsyep-portal",
+      "name": "MBSYEP Program Overview & Youth Portal",
+      "owner": "DC Department of Employment Services (DOES)",
+      "url": "https://summerjobs.dc.gov/page/mbsyep",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "job",
+        "summer_program"
+      ],
+      "audience": "DC residents ages 14-24 (grades 9-12 included)",
+      "source_role": "official_application_portal",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "DOES MBSYEP Youth Portal for District youth ages 14-24; 2026 application closed; check Dec-Mar for 2027 cycle.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dc-does-mbsyep-service",
+      "name": "Mayor Marion S. Barry Summer Youth Employment Program (DOES)",
+      "owner": "DC Department of Employment Services (DOES)",
+      "url": "https://does.dc.gov/service/mayor-marion-s-barry-summer-youth-employment-program",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "job",
+        "summer_program"
+      ],
+      "audience": "DC residents ages 14-24 (grades 9-12 included)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "Official DOES MBSYEP service page hosting eligibility checklist, orientation guide, and Youth/Parent Packet PDF (2026 packet cited $6.25/hr, 20 hr/wk cap for ages 14-15).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dc-does-hsip",
+      "name": "High School Internship Program (HSIP)",
+      "owner": "DC Department of Employment Services (DOES)",
+      "url": "https://does.dc.gov/service/high-school-internship-program",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "internship"
+      ],
+      "audience": "DC residents ages 14-21 in high school",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "DOES HSIP for District youth ages 14-21; publishes 2026-2027 portals, packet, and timeline (Fall Oct 1-Jan 29, 2027; Spring Feb 1-May 28, 2027).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dcps-community-service",
+      "name": "DCPS Community Service Graduation Requirement",
+      "owner": "DC Public Schools (DCPS)",
+      "url": "https://dcps.dc.gov/page/community-service",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "DCPS high school students (including summer entering grade 9)",
+      "source_role": "official_sponsor",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "DCPS policy and partner guide confirming service hours earned starting summer into 9th grade count at 501(c)(3)s, schools, or government agencies.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dcps-volunteer-schools",
+      "name": "DCPS Volunteer in Our Schools",
+      "owner": "DC Public Schools (DCPS)",
+      "url": "https://dcps.dc.gov/page/volunteer-our-schools",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Under-18 and adult volunteers in DCPS schools",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Provides Under 18 Years Old Volunteer Application via DCPS Clearance Team plus ServeDC referral for one-time events.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dcpl-teens-hub",
+      "name": "DC Public Library Teens Hub",
+      "owner": "DC Public Library (DCPL)",
+      "url": "https://www.dclibrary.org/find-borrow/teens",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "job",
+        "course",
+        "competition",
+        "volunteering",
+        "activity"
+      ],
+      "audience": "DC teens (ages 13-19, grades 7-12)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official DCPL teen hub connecting to Know Your Power contest, Teen Council, Brainfuse HelpNow tutoring, and youth programming.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dcpl-teen-council",
+      "name": "DC Public Library Teen Council",
+      "owner": "DC Public Library (DCPL)",
+      "url": "https://www.dclibrary.org/find-borrow/teens/teen-council",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "job",
+        "volunteering"
+      ],
+      "audience": "DC residents in high school (12 seats citywide)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "Paid leadership role ($17.87/hr, 12 DC members, DC residency required). 2026 deadline Jan 8 closed; check Dec-Jan for 2027.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dcpl-volunteer",
+      "name": "Volunteer at DC Public Library",
+      "owner": "DC Public Library (DCPL)",
+      "url": "https://www.dclibrary.org/get-involved/volunteer-library",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Ages 14 and up (including teens)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "Regular and periodic volunteer roles for ages 14+; online portal marked under maintenance with libraryvolunteers@dc.gov contact.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "smithsonian-youth-programs",
+      "name": "Smithsonian Youth Programs Directory",
+      "owner": "Smithsonian Institution",
+      "url": "https://www.si.edu/learn/youth-programs",
+      "region": [
+        "DC",
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "internship",
+        "job",
+        "summer_program",
+        "activity"
+      ],
+      "audience": "DMV teens/grades 9-12 (varies by program: 13-19, 9-11, 16+)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Verified in browser; lists 9 DMV youth programs (Q?Crew 9-11, NMNH HS Internship rising 10-12 ages 14-19, Explainers 16+ DC/Chantilly, Teen Museum Council 14-18, Hirshhorn Teens 13-19, YTA 15+).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "loc-families-hs-internships-blog",
+      "name": "Library of Congress Minerva's Kaleidoscope: High School Internships",
+      "owner": "Library of Congress",
+      "url": "https://blogs.loc.gov/families/category/high-school-internships/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "internship",
+        "volunteering"
+      ],
+      "audience": "High school students (cohort eligibility posted per callout)",
+      "source_role": "discovery_only",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "Official LOC category feed publishing annual High School Summer Internship callouts; most recent visible application post is 2025 cohort.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "nga-employment-volunteers",
+      "name": "National Gallery of Art Teen Volunteers & Employment",
+      "owner": "National Gallery of Art",
+      "url": "https://www.nga.gov/employment-opportunities",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Local/DMV high school students (fall and spring terms)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Verified in browser; Teen Volunteers recruits local HS students for fall/spring terms; currently states 'We are not accepting applications at this time.'",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "usbg-jobs-internships",
+      "name": "U.S. Botanic Garden Jobs and Internships",
+      "owner": "U.S. Botanic Garden",
+      "url": "https://www.usbg.gov/jobs-internships-and-contractor-opportunities",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "internship"
+      ],
+      "audience": "High school and college/graduate students (currently closed)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Lists High School and College/Graduate Internships ('closed at this time') and summer internships via Architect of the Capitol (2026 due Jan 30, 2026).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "kennedy-center-nso-youth-fellows",
+      "name": "NSO Youth Fellowship Program",
+      "owner": "John F. Kennedy Center for the Performing Arts",
+      "url": "https://www.kennedy-center.org/education/opportunities-for-artists/pre-professional-artist-training/nso-youth-fellows/",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "activity",
+        "pre_college"
+      ],
+      "audience": "Greater DC metro students entering grades 9-12 (exceptional 6-8)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Verified in browser; full-scholarship auditioned mentorship ($25 fee, waivers available). 2026-27 deadline Sept 13, 2026 passed; check summer 2027.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "mcps-hs-internships",
+      "name": "MCPS High School Internship Program",
+      "owner": "Montgomery County Public Schools (MCPS)",
+      "url": "https://www.montgomeryschoolsmd.org/career-readiness/plans/internships/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "volunteering"
+      ],
+      "audience": "MCPS high school students",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Documents MCPS Internship A/B credit courses, NSS2037 Applied Educational Leadership (SSL hours), and CTE summer work-based learning.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "mcps-virtual-summer-school",
+      "name": "MCPS Virtual High School Summer School Program",
+      "owner": "Montgomery County Public Schools (MCPS)",
+      "url": "https://www.montgomeryschoolsmd.org/departments/extendedhours/summerschool/central-high-school-summer-school-program/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "summer_program",
+        "course"
+      ],
+      "audience": "MCPS and Montgomery County resident non-MCPS students (incl. rising 9th)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Virtual (Zoom + Canvas) summer courses including rising 9th-grade options; non-MCPS county residents open May 1; tuition applies.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "mcps-blake-internship-leads",
+      "name": "MCPS Blake HS Internship Leads Directory",
+      "owner": "Montgomery County Public Schools (MCPS)",
+      "url": "https://www.montgomeryschoolsmd.org/schools/blakehs/signature/internship_leads/",
+      "region": [
+        "MD",
+        "DC"
+      ],
+      "types": [
+        "internship",
+        "volunteering",
+        "job"
+      ],
+      "audience": "High school students (mixed grades/ages; verify destination sponsors)",
+      "source_role": "discovery_only",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Discovery-only regional leads list (Montgomery Volunteer Center 600+ agencies, TeenWorks, OHR Internships, Circuit Court, NIH/Federal SVSP).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "montgomery-parks-volunteer-types",
+      "name": "Montgomery Parks Student & SSL Volunteering",
+      "owner": "Montgomery Parks (M-NCPPC)",
+      "url": "https://montgomeryparks.org/support/volunteer/volunteer-type/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Youth, middle/high school SSL volunteers (ages 14+ unaccompanied)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Routes to Student Service Learning (SSL), Watershed Cleanups, Trail Volunteers, Weed Warriors, and online volunteer portal.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "montgomery-parks-meadowside-volunteer",
+      "name": "Meadowside Nature Center Volunteers & Students",
+      "owner": "Montgomery Parks (M-NCPPC)",
+      "url": "https://montgomeryparks.org/parks-and-trails/rock-creek-regional-park/meadowside-nature-center/volunteers/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "internship"
+      ],
+      "audience": "MCPS SSL students, scouts, and high school volunteers",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Approved MCPS SSL host agency offering short/long-term nature center volunteer positions and Eagle Scout projects.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "montgomery-parks-internships",
+      "name": "Montgomery Parks High School & Special Internships",
+      "owner": "Montgomery Parks (M-NCPPC)",
+      "url": "https://montgomeryparks.org/about/employment/internship-programs/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "job"
+      ],
+      "audience": "Rising MCPS juniors/seniors ages 16+ (top section is college/trades)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Lower section documents MCPS Summer RISE (rising 11-12), Conservation Corps (17-24), and T.E.E.N.S (paid stipend, 16+, check April 2027).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "pg-parks-teen-programs",
+      "name": "Prince George's Parks Teen & Pre-Teen Programs",
+      "owner": "Prince George's County Parks & Recreation (M-NCPPC)",
+      "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "summer_program",
+        "apprenticeship",
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Prince George's County youth ages 10-17 (Shakespeare apprenticeship 16+)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "FREE Youth ID (6-17), Teen Nights (Dec 11, 2026), Summer Playtime, SSL, YAC, ARTrepreneur (13-18, $150), and Shakespeare in the Parks Apprenticeship (16+, paid, due Mar 1, 2027).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "pg-parks-volunteer",
+      "name": "Prince George's Parks Volunteer Opportunities",
+      "owner": "Prince George's County Parks & Recreation (M-NCPPC)",
+      "url": "https://www.pgparks.com/get-involved/volunteer-opportunities",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "summer_program"
+      ],
+      "audience": "Students earning SSL hours and teens ages 14+/15+ (summer camps)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Covers PGCPS SSL, Summer Opportunities, Weed Warriors, and Park Police Community Volunteer Academy; excludes court-ordered hours.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "pgcmls-volunteer",
+      "name": "Volunteer at Prince George's County Memorial Library System",
+      "owner": "Prince George's County Memorial Library System (PGCMLS)",
+      "url": "https://www.pgcmls.info/volunteer",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Prince George's County youth/teens (min age 14; 15 for tutoring) and adults",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Branch volunteering and SSL hours; directs applicants to contact local branches for current openings.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "pgcmls-tag",
+      "name": "PGCMLS Teen Action Groups (TAG)",
+      "owner": "Prince George's County Memorial Library System (PGCMLS)",
+      "url": "https://www.pgcmls.info/tag",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Prince George's County teens and tweens earning SSL hours",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Monthly branch meetings focused on teen library services and community projects; every meeting counts for SSL hours.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "alexandria-syep",
+      "name": "City of Alexandria Summer Youth Employment Program (SYEP)",
+      "owner": "City of Alexandria",
+      "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "job",
+        "summer_program"
+      ],
+      "audience": "Alexandria middle/high school students ages 14-21 (income/FRPL/IEP criteria)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "LIVE 2027 cycle: page updated Nov 19, 2026 states 'Get ready to apply for SYEP 2027! Youth applications open Wednesday, December 16 at 7 p.m.'",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "acps-career-volunteer",
+      "name": "ACPS Career-Related Experience & Volunteer Opportunities",
+      "owner": "Alexandria City Public Schools (ACPS)",
+      "url": "https://achs.acps.k12.va.us/student-services/college-and-career-center/career-related-experience-volunteer-opportunities",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "internship",
+        "competition"
+      ],
+      "audience": "ACPS / Alexandria City High School students (plus public Volunteer Alexandria link)",
+      "source_role": "discovery_only",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Highlights Volunteer Alexandria (6+), Idealist, Cooperative Education, and CTSOs (DECA, FBLA, HOSA, FCCLA, SkillsUSA); internal database requires ACPS login.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "arlington-for-arlingteens",
+      "name": "For Arlingteens",
+      "owner": "Arlington County Government",
+      "url": "https://www.arlingtonva.us/Arlingteens/For-Arlingteens",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "job",
+        "internship",
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Arlington teens under 18",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Arlington County youth portal with active Dec 2026 teen events (Red Cross Babysitting Dec 5, Teen Takeover Dec 12, Basketball Dec 18) and county teen programs.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "arlington-library-teen-volunteers",
+      "name": "Arlington Public Library Teen Volunteers",
+      "owner": "Arlington Public Library",
+      "url": "https://library.arlingtonva.us/support-your-library/volunteer-opportunities/teen-volunteers/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Teens seeking community service hours in Arlington",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Ongoing and intermittent teen library volunteer roles and Senior Experience; links directly to live Teen Volunteer Openings.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "volunteer-arlington-youth",
+      "name": "Volunteer Arlington Youth & Families",
+      "owner": "Volunteer Arlington",
+      "url": "https://volunteerarlington.org/volunteers/youth-families/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Arlington high school and homeschool students (under 18)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Verified in browser; connects youth to Family Friendly Opportunities, Arlington County Teen Network Board, and Arlington Teen Pages.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "aps-yorktown-enrichment",
+      "name": "APS Yorktown HS Volunteer, Enrichment & Internships",
+      "owner": "Arlington Public Schools (APS)",
+      "url": "https://yhs.apsva.us/counseling/collegeandcareer-2/enrichment-opportunities/",
+      "region": [
+        "VA",
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "job",
+        "volunteering",
+        "summer_program"
+      ],
+      "audience": "APS / NoVA high school students (verify destination sponsor)",
+      "source_role": "discovery_only",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Large school-counseling directory of Arlington County and regional internships, volunteer options, and enrichment leads; APS disclaimer notes families verify each offer.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "fairfax-parks-volunteer",
+      "name": "Fairfax County Park Authority Volunteer Portal",
+      "owner": "Fairfax County Park Authority (FCPA)",
+      "url": "https://www.fairfaxcounty.gov/parks/volunteer",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Community and youth volunteers (confirm minimum age per park site)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official FCPA park volunteer portal with Volunteer Program Coordinator contact; age floors sit on individual site listings.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "fcps-volunteer-opp-3803",
+      "name": "FCPS MS/HS Service Hours Opportunity (Union Mill ES)",
+      "owner": "Fairfax County Public Schools (FCPS)",
+      "url": "https://volunteer.fcps.edu/custom/501/opp_details/3803",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Middle and High School students ages 13+ (Clifton, VA)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Verified in browser Angular SPA; open 08/22/2025-06/16/2027 with unlimited openings for MS/HS service hours (min age 13).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "volunteer-fairfax-youth",
+      "name": "Volunteer Fairfax Youth Service Opportunities",
+      "owner": "Volunteer Fairfax",
+      "url": "https://www.volunteerfairfax.org/individuals-groups/individuals-groups-get-involved/youth-family-volunteering/youth-service-opportunities/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Fairfax teens seeking service hours",
+      "source_role": "discovery_only",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Official youth service landing page routing to VolunteerNow / Fresh Five, though copy retains 'Youth Summer Volunteer Vibes 2021' branding.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "loudoun-prcs-teen-programs",
+      "name": "Loudoun County PRCS Teen Events & Programs",
+      "owner": "Loudoun County PRCS",
+      "url": "https://www.loudoun.gov/4455/Teen-Events-Programs",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "activity",
+        "summer_program"
+      ],
+      "audience": "Loudoun teens ages 14-18",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Houses Teen Volunteer Program (ages 14-18 for community service hours), Youth Advisory Council, Battle of the Bands, and PRCS Connect.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "loudoun-prcs-teen-orientation",
+      "name": "Loudoun PRCS Teen Orientation (13-18) Signup",
+      "owner": "Loudoun County PRCS",
+      "url": "https://volunteer.loudoun.gov/acts/console.php?console_type=event_list&event_id=927&console_id=0403&cat_id=&filter_choice=hide&cal_choice=show&res_choice=&res_code=&source=undefined",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Teens ages 13-18 in Loudoun County (virtual orientation)",
+      "source_role": "official_application_portal",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Verified in browser; live CERVIS signup showing Dec 8 & Dec 21, 2026 virtual Teen Orientation slots with open seats.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "cafb-student-leaders",
+      "name": "Capital Area Food Bank Student Leaders Program",
+      "owner": "Capital Area Food Bank",
+      "url": "https://www.capitalareafoodbank.org/student-leaders-program/",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "DMV high school grades 9-12",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Open to any DMV high school freshman, sophomore, junior, or senior for one semester of bi-weekly virtual meetings and volunteer shifts.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "anacostia-ws-education",
+      "name": "Anacostia Watershed Society Education & Youth Programs",
+      "owner": "Anacostia Watershed Society",
+      "url": "https://www.anacostiaws.org/content-category/education/",
+      "region": [
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "summer_program",
+        "activity"
+      ],
+      "audience": "DC & MD elementary/high school students (Mussel Power, WSA/SEA)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Covers Mussel Power (HS data collection), Watershed Stewards Academy/SEA, and Summer River Explorers; some components are school-based.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "horizons-greater-washington-volunteer",
+      "name": "Horizons Greater Washington Volunteer Opportunities",
+      "owner": "Horizons Greater Washington",
+      "url": "https://www.horizonsgreaterwashington.org/get-involved/volunteer-opportunities/",
+      "region": [
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "summer_program"
+      ],
+      "audience": "Volunteers ages 15+ (MD sites require FBI fingerprinting)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Summer volunteer support for K-8 students across DC & MD sites (min age 15, min 2-week commitment during 5-week summer academy).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "kid-power-dc-volunteer",
+      "name": "Kid Power DC Volunteer Opportunities",
+      "owner": "Kid Power Inc.",
+      "url": "https://www.kidpowerdc.org/volunteer/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "DC high school youth seeking community service hours",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "High school youth opportunities in garden builds, career readiness workshops, and events (separate 1-year mentor track requires screening).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "layc-community-service",
+      "name": "Latin American Youth Center Community Service & Internships",
+      "owner": "Latin American Youth Center (LAYC)",
+      "url": "https://www.layc-dc.org/community-service",
+      "region": [
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "internship"
+      ],
+      "audience": "High school students seeking graduation community service or internship hours",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Offers community service and internship hours for high school graduation mandates; exact age/shift rules require contacting LAYC.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "little-lights-volunteer",
+      "name": "Little Lights Urban Ministries Volunteer Opportunities",
+      "owner": "Little Lights Urban Ministries",
+      "url": "https://littlelights.org/get-involved/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Teens ages 16+ (individual tutoring) and youth volunteer groups",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Verified volunteer hours for afterschool tutoring (16+) and group volunteer projects in SE DC.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "echo-teen-volunteer",
+      "name": "ECHO Teen Volunteer Program",
+      "owner": "Ecumenical Community Helping Others (ECHO)",
+      "url": "https://www.echo-inc.org/get-involved/opportunities-for-teens/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "summer_program"
+      ],
+      "audience": "Teens ages 13-18 (Fairfax County, VA; non-court-ordered)",
+      "source_role": "official_program",
+      "review_cadence": "bi_monthly",
+      "review_interval_days": 60,
+      "notes": "LIVE 2026-27 cycle: Wednesday evening shifts (ages 13-18, bimonthly SignUpGenius Aug/Oct/Dec/Feb) + Summer Backpack Program; max 2 school-year shifts/teen.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "urban-alliance-hsip",
+      "name": "Urban Alliance Paid High School Internship Program",
+      "owner": "Urban Alliance",
+      "url": "https://www.urbanalliance.org/high-school-internship-program/",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "job",
+        "internship"
+      ],
+      "audience": "High school seniors (Grade 12)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Paid internships (up to 12 hrs/wk school year, up to 32 hrs/wk summer) + pre-employment training and mentoring; restricted to seniors.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "urban-alliance-hs-portal",
+      "name": "Urban Alliance High School Students Portal",
+      "owner": "Urban Alliance",
+      "url": "https://www.urbanalliance.org/for-young-adults/high-school-students/",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "job",
+        "internship"
+      ],
+      "audience": "High school grades 11-12 (DC region)",
+      "source_role": "official_application_portal",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Covers both 11th Grade Workforce Readiness Program (rising juniors) and Flagship 12th-grade paid internship (up to 500 hrs at minimum wage+).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "round-house-opportunities",
+      "name": "Round House Theatre Teen Educator & Internship Opportunities",
+      "owner": "Round House Theatre",
+      "url": "https://www.roundhousetheatre.org/about/opportunities/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "internship",
+        "job"
+      ],
+      "audience": "Grades 9-12 (Teen Educator) and ages 17+ (Summer Education Internships)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Lists Summer & School Year Teen Educator Program (grades 9-12 classroom assistants) and Summer Theatre Education Internships (17+); Apprenticeship paused 2026-27.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "round-house-education-internships",
+      "name": "Round House Theatre Education Internships & Teen Educator",
+      "owner": "Round House Theatre",
+      "url": "https://www.roundhousetheatre.org/education/internships/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "volunteering",
+        "job"
+      ],
+      "audience": "Grades 9-12 (Teen Educator) and ages 18+ (paid summer camp interns)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Details Teen Educator Program (grades 9-12 summer classroom assistants) and Summer Theatre Education Student Internships (age 18+).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "round-house-teen-performance",
+      "name": "Round House Theatre Teen Performance Company",
+      "owner": "Round House Theatre",
+      "url": "https://www.roundhousetheatre.org/education/performance-companies/teen-performance-company/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "activity",
+        "pre_college"
+      ],
+      "audience": "High school students (free, no prior experience required)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "FREE season-long theatre production program for high schoolers; 2026-27 production runs March 5-7, 2027 in Bethesda.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "round-house-summer-camps",
+      "name": "Round House Theatre Summer Camps (Grades 6-12)",
+      "owner": "Round House Theatre",
+      "url": "https://roundhousetheatre.org/education/summer-theatre-camps/grades-6-12/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "summer_program"
+      ],
+      "audience": "Students entering grades 6-12 (tuition-based)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Summer theatre camps in Bethesda for rising grades 6-12; explicitly announces 'CAMP REGISTRATION OPENS FOR NEW CAMPERS ON DECEMBER 15.'",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "childrens-national-summer-volunteer",
+      "name": "Children's National Hospital Summer Volunteer Program",
+      "owner": "Children's National Hospital",
+      "url": "https://www.childrensnational.org/make-a-difference/volunteer/summer-volunteer-program",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering",
+        "summer_program"
+      ],
+      "audience": "Returning high school students (Summer HS Volunteer & Summer Child Life)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Intensive summer hospital volunteer tracks for high school students returning in fall; requires clearance/immunizations.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "childrens-national-student-opps",
+      "name": "Children's National Student Opportunities",
+      "owner": "Children's National Hospital",
+      "url": "https://www.childrensnational.org/about-us/health-equity/investing-in-the-future-of-healthcare",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "internship",
+        "summer_program",
+        "activity"
+      ],
+      "audience": "DC/DMV high school students (METEOR v3, Urban Alliance, DC CAN, DC HAPP)",
+      "source_role": "official_directory",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "High school healthcare pipeline hub covering METEOR v3, Urban Alliance healthcare internships, DC CAN, and GWU D.C. HAPP.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "inova-hs-volunteers",
+      "name": "Inova Health System High School Student Volunteers",
+      "owner": "Inova Health System",
+      "url": "https://www.inova.org/our-services/inova-volunteer-services-system/students",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Northern VA high school students ages 16+ (lottery-assigned)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Spring/summer/fall shifts (3-4 hrs/wk) across 5 NoVA hospitals; requires 16+, immunizations, essay. Spring 2027 window closed Nov 8, 2026.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "inova-volunteer-directory",
+      "name": "Inova Health System Volunteer Opportunities Directory",
+      "owner": "Inova Health System",
+      "url": "https://www.inova.org/our-services/volunteer-opportunities-inova",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "High school (16+), college, and adult volunteers across Inova hospitals",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "System-wide volunteer directory routing to Fairfax, Fair Oaks, Alexandria, Loudoun, and Mount Vernon hospital volunteer offices.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "uva-health-pw-junior-summer",
+      "name": "UVA Health Prince William Summer Teen Patient Engagement Program",
+      "owner": "UVA Health",
+      "url": "https://www.uvahealth.com/support/volunteer/prince-william-haymarket/junior-summer-program",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "summer_program"
+      ],
+      "audience": "Students finishing grade 10 by summer (rising 11-12, B GPA)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Four 2-week summer sessions at Prince William Medical Center; requires completed 10th grade by summer, B GPA, parent meeting, and interview.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "georgetown-lombardi-summer-volunteer",
+      "name": "Georgetown Lombardi HS & Undergraduate Summer Volunteer Program",
+      "owner": "Georgetown Lombardi Comprehensive Cancer Center",
+      "url": "https://lombardi.georgetown.edu/education/summer_volunteer/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering",
+        "research",
+        "summer_program"
+      ],
+      "audience": "High school students ages 16+ by start date (and undergraduates)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Free 8-week biomedical cancer research volunteer program; annual Feb 1-Mar 31 window (2026 closed March 31, 2026).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "au-summer-precollege",
+      "name": "American University Precollege Programs for High School Students",
+      "owner": "American University (AU)",
+      "url": "https://www.american.edu/summer/precollege/",
+      "region": [
+        "DC",
+        "Remote"
+      ],
+      "types": [
+        "summer_program",
+        "pre_college"
+      ],
+      "audience": "High school students (Discover Communication entering 9-12; Civics Institute FREE; Scholars rising 10-12)",
+      "source_role": "official_directory",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Verified in browser; lists 6 DC/online programs including FREE Summer Civics Institute, Discover the World of Communication (entering 9-12), and HS Summer Scholars.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "howard-upward-bound",
+      "name": "Howard University Upward Bound Programs",
+      "owner": "Howard University School of Education",
+      "url": "https://education.howard.edu/affiliated-programs/upward-bound-programs",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "summer_program",
+        "activity"
+      ],
+      "audience": "Low-income/first-generation students in grades 9-11 at partner DC schools",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Free federal TRIO academic-year tutoring (20+ weeks) and 6-week residential Summer Academy for grades 9-11; partner-school eligibility rules apply.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "gmu-assip",
+      "name": "GMU Aspiring Scientists Summer Internship Program (ASSIP)",
+      "owner": "George Mason University (GMU)",
+      "url": "https://science.gmu.edu/assip",
+      "region": [
+        "VA",
+        "Remote"
+      ],
+      "types": [
+        "internship",
+        "research",
+        "summer_program"
+      ],
+      "audience": "High school and undergraduate students (verify exact age/fee on How to Apply)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "LIVE 2027 cycle: 'The 2027 ASSIP Application will open on our website on Monday, December 7th, 2026 and close on Friday, February 12th, 2027.'",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "gmu-academic-camps",
+      "name": "George Mason University Academic, Career, and Technical Camps",
+      "owner": "George Mason University (GMU)",
+      "url": "https://camps.gmu.edu/academic-programs/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "summer_program",
+        "pre_college"
+      ],
+      "audience": "High school (including rising grades 9-12) and youth",
+      "source_role": "official_directory",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Catalog of GMU summer STEM/AI/SMR/VALHEN academies; mixes sponsored/free academies and tuition-based camps.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "umbc-hs-summer-programs",
+      "name": "UMBC Summer Enrichment Academy: High School Summer Programs",
+      "owner": "University of Maryland, Baltimore County (UMBC)",
+      "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/high-school-summer-programs/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "summer_program",
+        "pre_college"
+      ],
+      "audience": "Incoming grades 9-12 (including graduating 8th graders)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "LIVE Summer 2027 Schedule posted; explicitly welcomes incoming 9th-12th grade students; outer-edge MD commute and fee-based.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "wash-acad-sci-programs",
+      "name": "Washington Academy of Sciences Local Youth STEM Directory",
+      "owner": "Washington Academy of Sciences",
+      "url": "https://www.washacadsci.org/programs/",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "internship",
+        "competition",
+        "summer_program"
+      ],
+      "audience": "DMV K-12 and high school STEM students",
+      "source_role": "discovery_only",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Discovery-only regional roundup listing NIST SHIP, Navy SEAP, STEM Ready Program, AAAS, and local STEM initiatives.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "nist-ship",
+      "name": "NIST Summer High School Internship Program (SHIP)",
+      "owner": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/ship",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "research",
+        "summer_program"
+      ],
+      "audience": "Rising seniors/current juniors & seniors (U.S. citizens, 3.0 GPA, 50-mile radius)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "LIVE 2027 SHIP open: student apps due Feb 9, 2027; LORs Feb 12, 2027; program June 21-Aug 6, 2027; unpaid Gaithersburg lab research.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "usajobs-nist-ship-2027",
+      "name": "NIST SHIP Gaithersburg 2027 Application (USAJOBS)",
+      "owner": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.usajobs.gov/job/891154500",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "research",
+        "summer_program"
+      ],
+      "audience": "Current HS juniors & seniors, U.S. citizens (unpaid volunteer, Gaithersburg MD)",
+      "source_role": "official_application_portal",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "Live USAJOBS vacancy announcement ('Accepting applications') for 2027 NIST SHIP Gaithersburg; closes Feb 9, 2027.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "nih-nhlbi-sip",
+      "name": "NIH NHLBI Summer Internship Program (SIP)",
+      "owner": "NIH National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/grants-and-training/training-and-career-development/nhlbi-summer-internship-program",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "research",
+        "summer_program"
+      ],
+      "audience": "High school, college, medical, and graduate students (see NIH OITE SIP 17+/18 rules)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "NHLBI intramural research in Bethesda, MD explicitly naming high school students; cross-check NIH OITE SIP page for 2027 age/18-by-Sept-30 rule.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "onr-navy-seap",
+      "name": "Office of Naval Research SEAP Program",
+      "owner": "Office of Naval Research (ONR)",
+      "url": "https://www.onr.navy.mil/education-outreach/k-12-programs/seap",
+      "region": [
+        "DC",
+        "MD",
+        "VA",
+        "National"
+      ],
+      "types": [
+        "internship",
+        "apprenticeship",
+        "research",
+        "summer_program"
+      ],
+      "audience": "High school students, U.S. citizens ($4,000 first-year / $4,500 returning stipend)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "8-week paid Navy lab apprenticeship ($4,000/$4,500 stipend); page shows 'now open through November 30th for the Summer 2027 internship program' (note Nov 30 passed; check portal).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "noaa-nws-student-opps",
+      "name": "NOAA & National Weather Service Student Opportunities",
+      "owner": "National Oceanic and Atmospheric Administration (NOAA)",
+      "url": "https://www.noaa.gov/national-weather-service/student-opportunities",
+      "region": [
+        "National",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "internship",
+        "volunteering",
+        "job"
+      ],
+      "audience": "High school through graduate students (paid Pathways & unpaid NWS Student Volunteers)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Verified in browser; covers NOAA paid internships (HS to grad) and NWS unpaid Student Volunteers training at local NWS offices.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "aeop-internships-fellowships",
+      "name": "AEOP Internships & Fellowships Portal",
+      "owner": "Army Educational Outreach Program (AEOP)",
+      "url": "https://aeopinternships-fellowships.org/",
+      "region": [
+        "National",
+        "MD",
+        "VA",
+        "Remote"
+      ],
+      "types": [
+        "internship",
+        "research"
+      ],
+      "audience": "High school, undergraduate, and graduate STEM students",
+      "source_role": "official_application_portal",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Paid Army research lab STEM internships & fellowships with dedicated 'For High School Students' track.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "nasa-grades-9-12",
+      "name": "NASA Learning Resources & Challenges (Grades 9-12)",
+      "owner": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-students-grades-9-12/",
+      "region": [
+        "National",
+        "Remote"
+      ],
+      "types": [
+        "competition",
+        "course",
+        "activity"
+      ],
+      "audience": "Students in grades 9-12 nationwide/virtually",
+      "source_role": "official_directory",
+      "review_cadence": "bi_monthly",
+      "review_interval_days": 60,
+      "notes": "Official NASA grades 9-12 hub for challenges, citizen science, and virtual STEM engagement.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "first-robotics-frc",
+      "name": "FIRST Robotics Competition (FRC)",
+      "owner": "FIRST",
+      "url": "https://www.firstinspires.org/programs/frc/",
+      "region": [
+        "National",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "competition",
+        "activity"
+      ],
+      "audience": "Grades 9-12 / ages 14-18 (school or community teams)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Team-based robotics competition for grades 9-12 (ages 14-18) with January game kickoff and scholarship pathways; requires team/mentor.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "science-olympiad-rules",
+      "name": "Science Olympiad Division B & C Grade Rules",
+      "owner": "Science Olympiad",
+      "url": "https://www.soinc.org/start-team/team-size-grade-levels",
+      "region": [
+        "National",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "competition"
+      ],
+      "audience": "Division B (grades 6-9) and Division C (grades 9-12) school/homeschool teams",
+      "source_role": "official_sponsor",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Verified in browser; specifies grade eligibility, homeschool/virtual school rules, and $75 national team fee via state affiliates.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "afa-cyberpatriot",
+      "name": "AFA CyberPatriot National Youth Cyber Education Program",
+      "owner": "Air & Space Forces Association (AFA)",
+      "url": "https://www.afa.org/cyberpatriot/",
+      "region": [
+        "National",
+        "Remote"
+      ],
+      "types": [
+        "competition",
+        "summer_program",
+        "volunteering"
+      ],
+      "audience": "Middle and high school teams (competition, CyberCamps, Tech Caregiver)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Covers National Youth Cyber Defense Competition (school/team coach registration), summer AFA CyberCamps, and Tech Caregiver student volunteering.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "nhd-national-contest",
+      "name": "National History Day (NHD) National Contest",
+      "owner": "National History Day (NHD)",
+      "url": "https://nhd.org/en/contest/national-contest/",
+      "region": [
+        "MD",
+        "National"
+      ],
+      "types": [
+        "competition"
+      ],
+      "audience": "Middle and high school students qualifying through state/DC/MD/VA affiliates",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "2027 National Contest runs June 13-17, 2027 at University of Maryland, College Park; entry requires advancing through local/affiliate contests.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "society-for-science-regeneron-sts",
+      "name": "Regeneron Science Talent Search (STS)",
+      "owner": "Society for Science",
+      "url": "https://www.societyforscience.org/regeneron-sts/",
+      "region": [
+        "National",
+        "DC"
+      ],
+      "types": [
+        "competition",
+        "research",
+        "scholarship"
+      ],
+      "audience": "High school seniors (Grade 12) in U.S.; Finals Week in Washington, DC",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "2027 cycle closed Nov 5, 2026 (Top 300/40 announced Jan 2027; Finals Week March 11-17, 2027 in DC); seniors only.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "constituting-america-wtf",
+      "name": "Constituting America We The Future Contest",
+      "owner": "Constituting America",
+      "url": "https://constitutingamerica.org/we-the-future-contest-categories-rules-deadlines/",
+      "region": [
+        "National",
+        "Remote"
+      ],
+      "types": [
+        "competition",
+        "scholarship"
+      ],
+      "audience": "U.S. grades 9-12 (separate high school categories)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Multi-category civic/STEM/arts contest with scholarships; annual cycle June 1, 2026-May 31, 2027.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dar-essay-contests",
+      "name": "DAR Patriots of the American Revolution High School Essay Contest",
+      "owner": "Daughters of the American Revolution (DAR)",
+      "url": "https://www.dar.org/outreach/education/essay-contests",
+      "region": [
+        "National",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "competition",
+        "scholarship"
+      ],
+      "audience": "Public, private, parochial, and registered home-study students in grades 9-12",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Open to grades 9-12 via local DAR chapters (separate from Grades 5-8 contest); monetary awards at national level.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "freedom-festival-contests",
+      "name": "America's Freedom Festival Contests",
+      "owner": "America's Freedom Festival",
+      "url": "https://freedomfestival.org/contests/",
+      "region": [
+        "National",
+        "Remote"
+      ],
+      "types": [
+        "competition"
+      ],
+      "audience": "Nationwide K-12 (Essay, Art, Video) and grades 9-12 (Speech Contest)",
+      "source_role": "official_directory",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Includes Speech Contest explicitly for grades 9-12 with submissions Jan 1-Mar 1, plus K-12 Essay, Art, and Video contests.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "isb-see-hs-programs",
+      "name": "Institute for Systems Biology High School Intern & STiSA Programs",
+      "owner": "Institute for Systems Biology (ISB)",
+      "url": "https://see.isbscience.org/resources/for-students/high-school-intern-program/",
+      "region": [
+        "Remote"
+      ],
+      "types": [
+        "course",
+        "activity",
+        "internship"
+      ],
+      "audience": "Current 10th-11th graders for free virtual STiSA (in-person lab is out-of-region)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Virtual Systems Thinkers in STEM Ambassadorship (STiSA) is free and remote; current application window is marked CLOSED.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "girls-who-code-programs",
+      "name": "Girls Who Code Programs Overview",
+      "owner": "Girls Who Code",
+      "url": "https://girlswhocode.com/programs",
+      "region": [
+        "Remote",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "course",
+        "summer_program",
+        "activity"
+      ],
+      "audience": "Girls and non-binary students grades 3-12 / 6-12 (Clubs & virtual summer)",
+      "source_role": "official_directory",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Covers school-year Clubs (grades 6-12) and virtual summer high school programs.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "girls-who-code-pathways",
+      "name": "Girls Who Code Pathways",
+      "owner": "Girls Who Code",
+      "url": "https://girlswhocode.com/programs/pathways",
+      "region": [
+        "Remote"
+      ],
+      "types": [
+        "summer_program",
+        "course"
+      ],
+      "audience": "9th-12th grade girls and non-binary students (including rising 9th)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Free virtual program across game design, data science, AI, cybersecurity, and web dev explicitly open to rising 9th-12th graders.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "code-org-high-school",
+      "name": "Code.org High School Computer Science & AI Curricula",
+      "owner": "Code.org",
+      "url": "https://code.org/en-US/curriculum/high-school",
+      "region": [
+        "Remote"
+      ],
+      "types": [
+        "course"
+      ],
+      "audience": "High school students (CS Discoveries 6-10, AI Foundations, CSP, AP CSA)",
+      "source_role": "official_directory",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Free self-paced/classroom CS and AI courses for grades 9-12 (AP credit requires school enrollment).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "harvard-cs50-ap",
+      "name": "Harvard CS50 AP (2026-2027)",
+      "owner": "Harvard University (CS50)",
+      "url": "https://cs50.harvard.edu/ap/",
+      "region": [
+        "Remote"
+      ],
+      "types": [
+        "course"
+      ],
+      "audience": "High school students (only for students in high school, no prerequisites)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "LIVE 2026-2027 free online CS50 AP course built exclusively for high school students; AP credit requires school arrangement.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "khan-academy-9-10-grammar",
+      "name": "Khan Academy Grammar: 9th and 10th Grade",
+      "owner": "Khan Academy",
+      "url": "https://www.khanacademy.org/ela/9th-and-10th-grade-grammar",
+      "region": [
+        "Remote"
+      ],
+      "types": [
+        "course"
+      ],
+      "audience": "Grades 9-10 (aligned to all 50 states and DC)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Verified in browser; free 9-unit self-paced ELA grammar course aligned to 9th-10th grade standards including DC.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "khan-academy-hour-of-code",
+      "name": "Khan Academy Hour of Code",
+      "owner": "Khan Academy",
+      "url": "https://www.khanacademy.org/hourofcode",
+      "region": [
+        "Remote"
+      ],
+      "types": [
+        "course",
+        "activity"
+      ],
+      "audience": "Grades 6-12 and self-paced learners",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Verified in browser; free self-paced introductory coding tutorials in JS, HTML/CSS, and SQL.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dc-does-mbyli",
+      "name": "Marion Barry Youth Leadership Institute (MBYLI)",
+      "owner": "DC Department of Employment Services (DOES)",
+      "url": "https://summerjobs.dc.gov/page/mbyli",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "summer_program",
+        "activity"
+      ],
+      "audience": "DC youth (ages 14-17; year-round & summer intensive training)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Year-round leadership training and 2026 Summer Intensive Training Program; currently notes 2026 application is closed.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "congressional-app-challenge-rules",
+      "name": "Congressional App Challenge Student Rules",
+      "owner": "Internet Education Foundation / U.S. House",
+      "url": "https://www.congressionalappchallenge.us/students/rules/",
+      "region": [
+        "National",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "competition"
+      ],
+      "audience": "Middle and high school students residing or attending school in participating U.S. districts",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Annual coding competition open to individuals/teams up to 4 (no citizenship requirement, U.S. residency required); Jan 1 pre-registration.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "schoolhouse-sat-bootcamp",
+      "name": "Schoolhouse.world Free SAT Bootcamps",
+      "owner": "Schoolhouse.world",
+      "url": "https://schoolhouse.world/sat-bootcamp",
+      "region": [
+        "Remote"
+      ],
+      "types": [
+        "course"
+      ],
+      "audience": "High school students preparing for the SAT (free Zoom peer tutoring)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Free official SAT Math and Reading & Writing Zoom bootcamps led by certified 95th-percentile+ student tutors.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "georgetown-summer-hs",
+      "name": "Georgetown University Summer Programs for High School Students",
+      "owner": "Georgetown University",
+      "url": "https://summer.georgetown.edu/",
+      "region": [
+        "DC",
+        "Remote"
+      ],
+      "types": [
+        "summer_program",
+        "pre_college"
+      ],
+      "audience": "High school students (academies, College Prep, and online courses)",
+      "source_role": "official_directory",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Official Georgetown pre-college portal covering residential, commuter, and online academies/credit courses; tuition-based.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "cafb-volunteer-faqs",
+      "name": "Capital Area Food Bank Volunteering FAQs",
+      "owner": "Capital Area Food Bank",
+      "url": "https://volunteer.capitalareafoodbank.org/faqs",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Volunteers ages 12+ in distribution center (no min age in garden; parent rules <18)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Establishes age 12+ minimum for distribution center volunteering, no age minimum in garden, and under-18 supervision rules.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "nsa-student-programs",
+      "name": "NSA Student Programs (incl. High School Work Study)",
+      "owner": "National Security Agency",
+      "url": "https://www.nsa.gov/Careers/Student-Programs/",
+      "region": [
+        "MD",
+        "DC",
+        "VA"
+      ],
+      "types": [
+        "job",
+        "internship",
+        "scholarship"
+      ],
+      "audience": "High school through doctoral students (High School Work Study opens Sept 1)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Paid opportunities from high school through doctoral; explicitly notes 'High School Work Study will be accepted starting on September 1.'",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "ut-austin-nasa-sees",
+      "name": "NASA / UT Austin SEES High School Summer Intern Program",
+      "owner": "UT Austin Center for Space Research / NASA",
+      "url": "https://www.csr.utexas.edu/sees-internship/",
+      "region": [
+        "Remote",
+        "National"
+      ],
+      "types": [
+        "internship",
+        "research",
+        "summer_program"
+      ],
+      "audience": "Motivated U.S. high school students (virtual & on-site UT Austin tracks)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "NASA Science Activation HS research internship offering both virtual projects and UT Austin on-site tracks; 2026 cycle (due Feb 22, 2026) closed; watch Dec-Feb for 2027 cycle.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "scholastic-art-writing-calendar",
+      "name": "Scholastic Art & Writing Awards 2027 Calendar",
+      "owner": "Alliance for Young Artists & Writers",
+      "url": "https://www.artandwriting.org/awards/how-to-enter/calendar/",
+      "region": [
+        "National",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "competition",
+        "scholarship"
+      ],
+      "audience": "Teens in grades 7-12 (DC, MD, VA regional deadlines Dec 1, 2026-Jan 4, 2027)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "LIVE 2027 cycle: opened Oct 1, 2026; regional deadlines Dec 1, 2026-Jan 4, 2027; Regional Announcement Jan 27, 2027; National March 31, 2027.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "technovation-challenge-get-involved",
+      "name": "Technovation Girls & Challenge",
+      "owner": "Technovation",
+      "url": "https://technovationchallenge.org/get-involved/",
+      "region": [
+        "Remote"
+      ],
+      "types": [
+        "competition",
+        "course"
+      ],
+      "audience": "Youth ages 8-18 (Girls Track for girls/nonbinary/trans youth; free)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "LIVE 2026-27 season: 'Student registration is open for the 2026-2027 season... open between October and March 11th, 2027'; free.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "kode-with-klossy-camp",
+      "name": "Kode With Klossy Free Summer Coding Camps",
+      "owner": "Kode With Klossy",
+      "url": "https://www.kodewithklossy.com/camp",
+      "region": [
+        "Remote",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "summer_program",
+        "course"
+      ],
+      "audience": "Girls and gender-expansive teens (verify exact age 13-18 on application launch)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Free 2-week summer coding camps; page states 'Camp applications open for Summer 2027' (June, July, August 2027), not open yet.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "jhu-apl-aspire",
+      "name": "Johns Hopkins APL ASPIRE High School Internship",
+      "owner": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://www.jhuapl.edu/education/stem-outreach/aspire",
+      "region": [
+        "MD",
+        "DC",
+        "VA"
+      ],
+      "types": [
+        "internship",
+        "research",
+        "summer_program"
+      ],
+      "audience": "High school juniors and seniors in participating DMV districts (unpaid, 30-40 hrs/wk)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "LIVE 2027 timeline: 'The 2027 ASPIRE application opens Jan. 1, 2027'; unpaid in-person STEM mentorship in Laurel, MD.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "afac-volunteer",
+      "name": "Arlington Food Assistance Center (AFAC) Volunteers",
+      "owner": "Arlington Food Assistance Center (AFAC)",
+      "url": "https://afac.org/volunteer/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Volunteers ages 12+ (food bagging, gleaning, warehouse)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "States 'Everyone must be 12 years old or older to volunteer' for bagging/warehouse shifts; offers individual calendar and group shifts.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dc-central-kitchen-volunteer",
+      "name": "DC Central Kitchen Volunteer Shifts",
+      "owner": "DC Central Kitchen",
+      "url": "https://dccentralkitchen.org/volunteer/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Ages 12+ (parent/guardian waiver required under age 18)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "LIVE open shifts ('Volunteer shifts open - sign up today!') at Klein Center: daily 9am morning and weekday 6-8pm evening shifts.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "a-wider-circle-volunteer",
+      "name": "A Wider Circle Volunteer Opportunities (Silver Spring)",
+      "owner": "A Wider Circle",
+      "url": "https://awidercircle.org/get-involved/",
+      "region": [
+        "MD",
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Ages 14+ independently with guardian waiver; ages 7-13 accompanied by adult",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Episodic & long-term shifts Tue-Sat (10am, 1pm, 3pm) in Silver Spring, MD; guardians cosign online waiver under 18.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "youngarts-apply",
+      "name": "YoungArts National Arts Competition",
+      "owner": "National YoungArts Foundation",
+      "url": "https://youngarts.org/apply/",
+      "region": [
+        "National",
+        "Remote"
+      ],
+      "types": [
+        "competition",
+        "scholarship"
+      ],
+      "audience": "Artists ages 15-18 or grades 10-12 (U.S. citizens/PR/taxable-income eligible)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "10 artistic disciplines for ages 15-18 / grades 10-12; explicitly notes 'The 2028 YoungArts application opens Summer 2027.'",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "jfk-profile-in-courage-essay",
+      "name": "JFK Profile in Courage Essay Contest",
+      "owner": "John F. Kennedy Library Foundation",
+      "url": "https://www.jfklibrary.org/learn/education/profile-in-courage-essay-contest/for-student-participants/eligibility-and-requirements",
+      "region": [
+        "National"
+      ],
+      "types": [
+        "competition",
+        "scholarship"
+      ],
+      "audience": "U.S. high school students in grades 9-12 (public, private, parochial, home school)",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "LIVE 2027 cycle: 'The contest deadline is January 11, 2027 at 11:59 PM Eastern Standard Time.' 700-1000 words, nominating teacher required.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "invest-in-girls",
+      "name": "Invest in Girls Financial Education",
+      "owner": "Council for Economic Education / Invest in Girls",
+      "url": "https://www.investingirls.org/",
+      "region": [
+        "Remote",
+        "National"
+      ],
+      "types": [
+        "course",
+        "activity"
+      ],
+      "audience": "High school students who identify as girls",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Partners with high schools nationwide for financial literacy and career exploration; includes student inquiry form.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "gscnc-council",
+      "name": "Girl Scouts Nation's Capital",
+      "owner": "Girl Scouts Nation's Capital",
+      "url": "https://www.gscnc.org/",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "activity",
+        "summer_program",
+        "volunteering"
+      ],
+      "audience": "Girls K-12 across DC, MD, VA, and WV (solo & troop pathways, summer camps)",
+      "source_role": "official_sponsor",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Regional council serving DC, suburban MD, and Northern VA; routes to troops, solo membership, camps, and leadership/service awards.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "nova-parks-volunteer",
+      "name": "NOVA Parks Volunteer Opportunities",
+      "owner": "NOVA Parks",
+      "url": "https://www.novaparks.com/donate-volunteer",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "internship",
+        "summer_program"
+      ],
+      "audience": "Northern Virginia community & youth volunteers (Park/Camp/Internship links)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Durable NOVA Parks volunteer and internship routing page replacing year-locked 2025 Camp Grow CIT PDF.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "holy-cross-health-volunteer",
+      "name": "Holy Cross Health Volunteer Services",
+      "owner": "Holy Cross Health",
+      "url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "summer_program"
+      ],
+      "audience": "High school students and adults (Silver Spring & Germantown, MD)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Durable parent Volunteer Services page covering year-round & summer-only volunteering and 'Application forms for adults and high school students.'",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "gwu-precollege-canonical",
+      "name": "George Washington University Pre-College Programs",
+      "owner": "George Washington University (GWU)",
+      "url": "https://summer.gwu.edu/precollege",
+      "region": [
+        "DC",
+        "Remote"
+      ],
+      "types": [
+        "summer_program",
+        "pre_college"
+      ],
+      "audience": "High school students (Summer Immersion rising 10-12 & credit courses)",
+      "source_role": "official_program",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Durable canonical GWU Pre-College URL replacing year-stamped pre-college-2026 URL; tuition-based.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "nih-oite-sip-2027",
+      "name": "NIH Summer Internship Program (OITE SIP 2027)",
+      "owner": "National Institutes of Health (OITE)",
+      "url": "https://www.training.nih.gov/research-training/pb/sip/",
+      "region": [
+        "MD",
+        "DC",
+        "VA"
+      ],
+      "types": [
+        "internship",
+        "research",
+        "summer_program"
+      ],
+      "audience": "Graduating HS seniors (17 as of June 1, 18 by Sept 30, 2027, within 40 miles of NIH) & college students",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "LIVE 2027 NIH SIP (May 10-Aug 31, 2027); explicitly eligible for graduating DMV high school seniors turning 18 by Sept 30, 2027 within 40 miles.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "fcpl-volunteer-guide",
+      "name": "Fairfax County Public Library Volunteer Guide",
+      "owner": "Fairfax County Public Library (FCPL)",
+      "url": "https://research.fairfaxcounty.gov/volunteer",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Fairfax community and teen volunteers (branch coordinators & hour reporting)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Durable FCPL volunteer research guide (updated Dec 3, 2026) listing branch volunteer coordinators and volunteer portal links.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "fcpl-teens-guide",
+      "name": "Fairfax County Public Library Teen Events & Resources",
+      "owner": "Fairfax County Public Library (FCPL)",
+      "url": "https://research.fairfaxcounty.gov/teens",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "activity",
+        "competition",
+        "volunteering"
+      ],
+      "audience": "Fairfax County teens",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official FCPL teen hub covering Teen Events & Contests (Teen Cover Art Contest) and teen services across branches.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "montgomery-rec-teen-hub",
+      "name": "Montgomery County Recreation Teen Hub (RecZone & TeenWorks)",
+      "owner": "Montgomery County Recreation",
+      "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/teen-hub",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "job",
+        "activity",
+        "volunteering"
+      ],
+      "audience": "Montgomery County teens ages 13-18 and high schoolers (RecZone, Teens Night Out, TeenWorks)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official Montgomery County Recreation Teen Hub featuring RecZone (high school after-school), Teens Night Out (13-18), and TeenWorks employment.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "montgomery-rec-youth-development",
+      "name": "Montgomery County Recreation Youth Development & TeenWorks",
+      "owner": "Montgomery County Recreation",
+      "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "job",
+        "activity"
+      ],
+      "audience": "Montgomery County middle and high school youth (RecZone, TeenWorks, Soccer4Change)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Details TeenWorks Employment Program (public/nonprofit paid jobs + workshops), RecZone, Soccer4Change (free), and Special Programs.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "fairfax-ncs-teen-centers",
+      "name": "Fairfax County NCS Teen Centers & Teen Nights",
+      "owner": "Fairfax County Neighborhood and Community Services",
+      "url": "https://www.fairfaxcounty.gov/neighborhood-community-services/teen-centers",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "activity",
+        "volunteering"
+      ],
+      "audience": "Fairfax County teens",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official Fairfax County Neighborhood and Community Services directory of free/low-cost Teen Centers and Teen Nights.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "dc-osse-dctag",
+      "name": "DC Tuition Assistance Grant (DCTAG)",
+      "owner": "DC Office of the State Superintendent of Education (OSSE)",
+      "url": "https://osse.dc.gov/dctag",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "scholarship"
+      ],
+      "audience": "DC resident high school seniors / graduates attending eligible colleges",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "DC OneApp tuition grant; 2026-27 window ran Feb 2-Aug 21, 2026; check Jan/Feb 2027 for 2027-28 cycle.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "alsobrooks-senate-page",
+      "name": "U.S. Senate Page Program (Sen. Alsobrooks - MD)",
+      "owner": "Office of U.S. Senator Angela Alsobrooks",
+      "url": "https://www.alsobrooks.senate.gov/services/senate-page-program/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "job"
+      ],
+      "audience": "Maryland HS juniors ages 16-17 (summer cohort: completed sophomore year, U.S. citizens)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Spring 2027 currently 'Not currently accepting applications'; Summer Page eligibility explicitly open to rising juniors (completed 10th grade).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "warner-senate-page",
+      "name": "U.S. Senate Page Program (Sen. Warner - VA)",
+      "owner": "Office of U.S. Senator Mark Warner",
+      "url": "https://www.warner.senate.gov/services/for-students/senate-page-program/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "internship",
+        "job"
+      ],
+      "audience": "Virginia high school juniors (see Senate Page eligibility rules)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Canonical Sen. Warner Senate Page application/requirements page for Virginia students.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "vdoe-summer-residential-governors-schools",
+      "name": "Virginia Summer Residential Governor's Schools (SRGS)",
+      "owner": "Virginia Department of Education",
+      "url": "https://www.doe.virginia.gov/teaching-learning-assessment/specialized-instruction/governor-s-schools/summer-residential-governor-s-schools",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "summer_program",
+        "pre_college"
+      ],
+      "audience": "Virginia public/private/homeschooled high school juniors & sophomores (by division)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Publishes 2026-2027 Student Handbook and Coordinator's Handbook for free/state-funded residential summer Governor's Schools across VA.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "exploravision-rules",
+      "name": "Toshiba/NSTA ExploraVision Competition",
+      "owner": "NSTA / Toshiba",
+      "url": "https://www.exploravision.org/rules-requirements/",
+      "region": [
+        "National"
+      ],
+      "types": [
+        "competition",
+        "scholarship"
+      ],
+      "audience": "Grades K-12 full-time students in teams of 2-4 with adult coach",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "National STEM competition for grades K-12 (teams of 2-4 with coach); US/Canadian citizens eligible for prizes.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "coolidge-scholarship",
+      "name": "Coolidge Scholarship",
+      "owner": "Calvin Coolidge Presidential Foundation",
+      "url": "https://coolidgescholars.org/eligibility/",
+      "region": [
+        "National"
+      ],
+      "types": [
+        "scholarship"
+      ],
+      "audience": "High school juniors (Class of 2028) who are U.S. citizens or legal permanent residents",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "LIVE 2026-27 full-ride college scholarship strictly for current high school juniors intending to enroll fall 2028.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "fairfax-youth-leadership-fcylp",
+      "name": "Fairfax County Youth Leadership Program (FCYLP)",
+      "owner": "Fairfax County Government",
+      "url": "https://www.fairfaxcounty.gov/budget/youth-leadership",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "internship",
+        "activity"
+      ],
+      "audience": "Fairfax County high school juniors (2027-28 class closed; check Fall 2027)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "County leadership program & paid/unpaid summer internships for rising seniors; notes 2027-2028 class of Juniors is now CLOSED (first meeting Feb 2027).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "pgcps-ssl",
+      "name": "PGCPS Student Service-Learning (SSL)",
+      "owner": "Prince George's County Public Schools (PGCPS)",
+      "url": "https://www.pgcps.org/offices/student-services/student-service-learning",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "PGCPS middle and high school students earning graduation SSL hours",
+      "source_role": "official_sponsor",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Official PGCPS SSL requirements, forms, community organization partner list, and independent hour approval rules.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "aps-ctae-student-opportunities",
+      "name": "APS Work-Based Learning & Student Opportunities",
+      "owner": "Arlington Public Schools (APS)",
+      "url": "https://www.apsva.us/curriculum/ctae/student-opportunities/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "internship",
+        "apprenticeship",
+        "volunteering"
+      ],
+      "audience": "Arlington Public Schools high school students (shared via SchooLinks)",
+      "source_role": "official_directory",
+      "review_cadence": "semi_annual",
+      "review_interval_days": 180,
+      "notes": "Covers Virginia's 12 Work-Based Learning experiences (internships, mentorship, service learning, youth apprenticeships) for APS students.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "vfw-voice-of-democracy",
+      "name": "VFW Voice of Democracy Youth Scholarship",
+      "owner": "Veterans of Foreign Wars (VFW)",
+      "url": "https://www.vfw.org/community/youth-and-education/youth-scholarships",
+      "region": [
+        "National",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "competition",
+        "scholarship"
+      ],
+      "audience": "High school students (grades 9-12) submitting via local VFW Posts",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Annual audio-essay scholarship ($35,000 top national award) open to grades 9-12; posts 2026-2027 entry form and theme.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "elks-mvs-scholarship",
+      "name": "Elks Most Valuable Student Scholarship",
+      "owner": "Elks National Foundation",
+      "url": "https://www.elks.org/scholars/scholarships/MVS.cfm",
+      "region": [
+        "National"
+      ],
+      "types": [
+        "scholarship"
+      ],
+      "audience": "Current high school seniors who are U.S. citizens",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "National scholarship for U.S. citizen HS seniors planning 4-year college; page confirms 'The 2027 MVS application has closed.'",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "navy-navalsteminterns-portal",
+      "name": "U.S. Navy SEAP Application Portal (Naval STEM Interns)",
+      "owner": "U.S. Navy / Office of Naval Research",
+      "url": "https://www.navalsteminterns.us/internships/",
+      "region": [
+        "DC",
+        "MD",
+        "VA",
+        "National"
+      ],
+      "types": [
+        "internship",
+        "apprenticeship",
+        "research"
+      ],
+      "audience": "High school students (SEAP) applying to Department of Navy laboratories",
+      "source_role": "official_application_portal",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official DON laboratory application portal hosting SEAP (high school) alongside NREIP (college).",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "serve-dc-volunteerism",
+      "name": "Serve DC Mayor's Office on Volunteerism and Partnerships",
+      "owner": "Serve DC (DC Government)",
+      "url": "https://communityaffairs.dc.gov/servedc",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "DC residents, schools, and community volunteers (official ServeDC hub)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official DC government volunteerism hub referenced by DCPS for one-time service opportunities and regional food/community volunteering.",
+      "status": "watch",
+      "checked_on": "2026-12-05"
+    }
+  ]
 }
