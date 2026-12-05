@@ -31,6 +31,7 @@ for (const r of rows) {
   console.log(`${String(r.status).padEnd(15)} ${when.padEnd(32)} ${r.url}${flags}`);
   const quote = (r.deadlineQuote ?? r.statusQuote) as string | null | undefined;
   if (quote) console.log(`${"".padEnd(16)}“${quote.slice(0, 160)}”`);
+  if (typeof r.intakeWarningQuote === "string") console.log(`${"".padEnd(16)}Verify the application route: “${r.intakeWarningQuote.slice(0, 160)}”`);
 }
 console.log(`\n${rows.length} pages as of ${asOf}: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(", ")}`);
 if (jsonOut) writeFileSync(jsonOut, JSON.stringify(rows, null, 1));

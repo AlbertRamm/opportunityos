@@ -422,6 +422,86 @@
       "audience": "Online course with a free access option; verify certificate pricing separately.",
       "source_role": "official_program",
       "review_cadence": "quarterly"
+    },
+    {
+      "id": "pgc-youth-employment",
+      "name": "Prince George’s County youth employment",
+      "owner": "Prince George’s County",
+      "url": "https://www.princegeorgescountymd.gov/departments-offices/human-resources-management/youth-employment-and-internships",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "job",
+        "internship"
+      ],
+      "audience": "SYEP and Youth@Work have different age rules and application windows. Review each program separately.",
+      "source_role": "official_sponsor",
+      "review_cadence": "monthly_seasonal"
+    },
+    {
+      "id": "arlington-arlingteens",
+      "name": "Arlingteens opportunities",
+      "owner": "Arlington County",
+      "url": "https://www.arlingtonva.us/Arlingteens/For-Arlingteens",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "job",
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Discovery for teen jobs and service. Follow through to each employer or sponsor for eligibility and availability.",
+      "source_role": "official_directory",
+      "review_cadence": "monthly"
+    },
+    {
+      "id": "arlington-library-teens",
+      "name": "Arlington Public Library teen volunteers",
+      "owner": "Arlington Public Library",
+      "url": "https://library.arlingtonva.us/support-your-library/volunteer-opportunities/teen-volunteers/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Check current teen application availability and role-specific requirements on the library’s linked intake.",
+      "source_role": "official_sponsor",
+      "review_cadence": "monthly"
+    },
+    {
+      "id": "marthas-table-volunteer",
+      "name": "Martha’s Table volunteer opportunities",
+      "owner": "Martha’s Table",
+      "url": "https://marthastable.org/volunteer/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Check the age minimum for the specific role and verify the application path and availability separately.",
+      "source_role": "official_sponsor",
+      "review_cadence": "monthly"
+    },
+    {
+      "id": "cafb-volunteer",
+      "name": "Capital Area Food Bank volunteer FAQ",
+      "owner": "Capital Area Food Bank",
+      "url": "https://volunteer.capitalareafoodbank.org/faqs",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Age and adult-supervision rules are role-specific. The FAQ does not establish shift availability.",
+      "source_role": "official_sponsor",
+      "review_cadence": "monthly"
     }
   ]
 }

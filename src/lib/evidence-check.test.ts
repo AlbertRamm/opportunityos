@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { checkEvidence, findUnsupportedFields, quoteInText, urlKey, type Snapshot } from "./evidence-check";
+import { checkEvidence, findUnsupportedFields, quoteInText, snapshotProblems, urlKey, type Snapshot } from "./evidence-check";
 
 const snap = (over: Partial<Snapshot> = {}): Snapshot => ({
   url: "https://www.org.org/prog", fetched_at: "2026-10-03T12:00:00Z", status: 200, sha256: "x",
@@ -47,5 +47,15 @@ describe("findUnsupportedFields", () => {
   });
   it("a rolling quote can justify a missing deadline field set to null", () => {
     expect(findUnsupportedFields({ application_deadline: null }, [])).toEqual([]);
+  });
+});
+
+describe("primary source snapshots", () => {
+  it("requires a readable recent page and accepts a successful recheck of an older snapshot", () => {
+    expect(snapshotProblems(undefined, NOW, 7)).toEqual(["no snapshot"]);
+    expect(snapshotProblems(snap({ status: 403, text: "" }), NOW, 7)).toHaveLength(2);
+    expect(snapshotProblems(snap({ checked_at: "bad time" }), NOW, 7)).toHaveLength(1);
+    expect(snapshotProblems(snap({ fetched_at: "2026-09-01T00:00:00Z" }), NOW, 7)).toHaveLength(1);
+    expect(snapshotProblems(snap({ fetched_at: "2026-09-01T00:00:00Z", checked_at: "2026-10-03T12:00:00Z" }), NOW, 7)).toEqual([]);
   });
 });

@@ -17,6 +17,7 @@ const NOT_APPLICATION_DATE = /(classes (end|begin|start)|deposit|payment|tuition
 const ROLLING = /(rolling (basis|admissions?|applications?)|accepted (on a rolling basis|year[- ]round|at any time|on an ongoing basis)|year[- ]round (applications?|enrollment|volunteer)|on an ongoing basis|apply (at )?any ?time|applications? (are )?(always )?accepted (continuously|throughout the year))/i;
 const CLOSED = /(applications? (are|is) (now )?closed|no longer accepting|application (period )?(has )?closed|registration (is )?(now )?closed|applications? (has|have) closed|closed for the \d{4})/i;
 const NOT_POSTED = /(coming soon|will (open|be available|be posted) (soon|in|later)|dates? (are )?(TBA|TBD|to be announced|to be determined)|check back (soon|later)|stay tuned|not (currently )?accepting applications)/i;
+const INTAKE_UNAVAILABLE = /\b(?:(?:application|registration) (?:portal|page|system|form)|online (?:application|registration)) (?:is |are )?(?:currently )?(?:under(?:going)? maintenance|temporarily unavailable)\b/i;
 const COLLEGE = /(undergraduate|full-time college student|rising college (freshm[ae]n|sophomores?|juniors?|seniors?)|college (freshm[ae]n|sophomores?|juniors?|seniors?|students?)|currently enrolled (in|at) (an? )?(accredited )?(college|university)|graduate students?)/i;
 const HIGH_SCHOOL = /(high school|grades? (9|10|11|12)\b|\b(9|10|11|12)(th)? grade|secondary school|rising (sophomores|juniors|seniors))/i;
 
@@ -30,6 +31,7 @@ export interface TriageResult {
   deadlineQuote: string | null;
   openDate: string | null;
   rollingQuote: string | null;
+  intakeWarningQuote: string | null;
   minGrade: number | null;
   maxGrade: number | null;
   gradeQuote: string | null;
@@ -133,6 +135,7 @@ export function triagePage(text: string, asOf: string): TriageResult {
   const closedLine = lines.find((l) => CLOSED.test(l)) ?? null;
   const notPostedLine = lines.find((l) => NOT_POSTED.test(l)) ?? null;
   const rollingLine = lines.find((l) => ROLLING.test(l)) ?? null;
+  const intakeWarningQuote = lines.find((l) => INTAKE_UNAVAILABLE.test(l)) ?? null;
   // Only requirement-style sentences count ("Be a full-time college student…"); menus and FAQs often mention both.
   const REQUIRES = /((must|should|will) be|be an? |applicants? (must|should)|eligib|open to|for (current|rising))/i;
   const collegeLine = lines.find((l) => REQUIRES.test(l) && COLLEGE.test(l) && !HIGH_SCHOOL.test(l)) ?? null;
@@ -148,9 +151,10 @@ export function triagePage(text: string, asOf: string): TriageResult {
   if (best && !best.explicitYear) flags.push("deadline_year_inferred");
   if (conflict) flags.push("conflicting_requirements");
   if (rollingLine && best) flags.push("rolling_and_dated");
+  if (intakeWarningQuote) flags.push("intake_needs_review");
 
   const grades = gradesIn(lines);
-  const base = { deadline: null as string | null, deadlineQuote: null as string | null, openDate: null as string | null, rollingQuote: rollingLine, ...grades, flags };
+  const base = { deadline: null as string | null, deadlineQuote: null as string | null, openDate: null as string | null, rollingQuote: rollingLine, intakeWarningQuote, ...grades, flags };
   const nextOpening = openings.filter((d) => d > asOf && (!best || d <= best.date)).sort()[0] ?? null;
   const pick = (c: Candidate | null) => ({ deadline: c?.date ?? null, deadlineQuote: c?.quote ?? null, openDate: c?.open ?? (c === best ? nextOpening : null) });
 
@@ -171,5 +175,5 @@ export function triagePage(text: string, asOf: string): TriageResult {
 
 /** A lead worth a person's time: something a student could apply to now or soon. */
 export function isActionableLead(r: TriageResult): boolean {
-  return r.status === "open" || r.status === "upcoming" || r.status === "rolling";
+  return !r.intakeWarningQuote && (r.status === "open" || r.status === "upcoming" || r.status === "rolling");
 }

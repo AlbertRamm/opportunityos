@@ -12,6 +12,7 @@ export interface ImportRowResult {
   title: string;
   status: "ok" | "error" | "duplicate" | "created" | "failed";
   messages: string[];
+  verificationWarnings?: string[];
 }
 export interface ImportState {
   error?: string;
@@ -71,8 +72,9 @@ export async function importBatch(_prev: ImportState, fd: FormData): Promise<Imp
       continue;
     }
     seenInBatch.add(key);
+    const verificationWarnings = Object.values(rec.verificationWarnings);
     if (mode === "preview") {
-      results.push({ index: rec.index, title: rec.title, status: "ok", messages: [] });
+      results.push({ index: rec.index, title: rec.title, status: "ok", messages: [], verificationWarnings });
       continue;
     }
     await fillCoordinates(rec.row);
@@ -90,6 +92,7 @@ export async function importBatch(_prev: ImportState, fd: FormData): Promise<Imp
       title: rec.title,
       status: "created",
       messages: [data],
+      verificationWarnings,
     });
   }
   if (mode === "commit") {

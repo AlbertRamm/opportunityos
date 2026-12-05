@@ -75,6 +75,18 @@ export interface EvidenceProblem {
   problem: string;
 }
 
+/** A main source page must be readable and recent even when every quote cites another official URL. */
+export function snapshotProblems(snapshot: Snapshot | undefined, now: Date, maxAgeDays: number): string[] {
+  if (!snapshot) return ["no snapshot"];
+  const problems: string[] = [];
+  if (!(snapshot.status >= 200 && snapshot.status < 300)) problems.push(`snapshot HTTP status ${snapshot.status}`);
+  if (!snapshot.text?.trim()) problems.push("snapshot has no readable text");
+  const ageDays = (now.getTime() - new Date(snapshot.checked_at ?? snapshot.fetched_at).getTime()) / 86_400_000;
+  if (!Number.isFinite(ageDays) || ageDays < -0.01) problems.push("snapshot has an invalid or future check time");
+  else if (ageDays > maxAgeDays) problems.push(`snapshot is ${ageDays.toFixed(1)} days old (max ${maxAgeDays})`);
+  return problems;
+}
+
 /** Every evidence quote must appear verbatim in the snapshot of the URL it cites, and that snapshot must be fresh. */
 export function checkEvidence(
   evidence: Record<string, { quote: string; url: string }>,
@@ -89,10 +101,8 @@ export function checkEvidence(
       problems.push({ field, problem: `no snapshot for ${e.url} (fetch it first)` });
       continue;
     }
-    if (snap.status < 200 || snap.status >= 300) problems.push({ field, problem: `snapshot HTTP status ${snap.status}` });
-    const ageDays = (now.getTime() - new Date(snap.checked_at ?? snap.fetched_at).getTime()) / 86_400_000;
-    if (!(ageDays >= -0.01) || ageDays > maxAgeDays) problems.push({ field, problem: `snapshot is ${ageDays.toFixed(1)} days old (max ${maxAgeDays})` });
-    if (!quoteInText(e.quote, snap.text)) problems.push({ field, problem: "quote NOT found verbatim in the fetched page" });
+    problems.push(...snapshotProblems(snap, now, maxAgeDays).map((problem) => ({ field, problem })));
+    if (snap.text?.trim() && !quoteInText(e.quote, snap.text)) problems.push({ field, problem: "quote NOT found verbatim in the fetched page" });
   }
   return problems;
 }

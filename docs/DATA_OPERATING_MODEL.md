@@ -32,9 +32,11 @@ Capture grade and age, residency, cycle, dates, format, location, schedule, cost
 - Operational states are lead, draft, verified/current, recheck due, closed, and archived. Existing verification status, last-verified date, and archive fields cover part of this lifecycle. A new cycle is a new record or audited update.
 - Only non-sample, verified, non-archived records rechecked in the last 30 days and with no passed application or program end date appear in public browse. The database view returns display fields only; the student dashboard continues to use authenticated RLS.
 
+See the [finder decision and source pilot](OPPORTUNITY_FINDER.md) for discovery, evidence review and evaluation.
+
 ## Review cadence
 
-Keep the existing 30-day re-verification limit as the maximum age for an active listing. Recheck every 14 days while an application is open, and weekly in the final 30 days before a deadline. Review upcoming-cycle sources monthly from September through February, then every two months. Review rolling volunteering and courses every 60 days. A broken link, sponsor update, or student/counselor report triggers immediate review.
+Keep the existing 30-day re-verification limit as the maximum age for an active listing. Recheck every 14 days while an application is open, and weekly in the final 30 days before a deadline. Review upcoming-cycle sources monthly from September through February, then every two months. Recheck published rolling volunteering and courses within 30 days. Discovery-only source reviews may run less often. A broken link, sponsor update, or student/counselor report triggers immediate review.
 
 Automated checks can find due records, broken links, changed page hashes, and elapsed deadlines. They can open a review task or mark a listing for attention. They cannot infer eligibility, pay, dates, or availability or change a cycle based on a page diff alone.
 

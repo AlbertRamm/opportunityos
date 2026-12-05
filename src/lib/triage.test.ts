@@ -34,6 +34,15 @@ describe("triagePage", () => {
   it("detects documented rolling admission", () => {
     expect(t("Volunteer applications are accepted on a rolling basis.").status).toBe("rolling");
   });
+  it("keeps the window fact but sends a reported online intake outage to review", () => {
+    const rolling = "Volunteer applications are accepted on a rolling basis.";
+    const outage = "Volunteer Application Page Under Maintenance";
+    const r = t(`${rolling}\n${outage}\nContact the coordinator to apply.`);
+    expect(r).toMatchObject({ status: "rolling", rollingQuote: rolling, intakeWarningQuote: outage });
+    expect(r.flags).toContain("intake_needs_review");
+    expect(isActionableLead(r)).toBe(false);
+    expect(isActionableLead(t(`${rolling}\nThe library is under maintenance.`))).toBe(true);
+  });
   it("detects closed and not-yet-posted pages", () => {
     expect(t("The 2026-2027 program application closed on August 1, 2026.").status).toBe("closed");
     expect(t("Details for the 2027 program are coming soon.").status).toBe("not_posted");

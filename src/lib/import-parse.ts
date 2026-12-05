@@ -1,6 +1,7 @@
 // Turns an admin-supplied JSON batch into validated draft rows. Pure (no I/O) so it is unit-tested.
 // Rule: imports can only ever create UNVERIFIED drafts. A human verifies each one in the admin UI.
 import { evidenceCoverageErrors, parseSourceEvidence, validateOpportunityForm } from "@/lib/opportunity-validation";
+export { urlKey as normalizeUrlKey } from "@/lib/evidence-check";
 
 export const MAX_BATCH = 100;
 
@@ -18,6 +19,7 @@ export interface ParsedRecord {
   row: Record<string, unknown>;
   evidence: Record<string, EvidenceEntry>;
   errors: Record<string, string>;
+  verificationWarnings: Record<string, string>;
 }
 
 const LIST_LINES = new Set(["allowed_counties", "allowed_schools", "unstructured_requirements", "application_instructions"]);
@@ -56,7 +58,8 @@ export function parseBatch(
 
   const records: ParsedRecord[] = list.map((raw, index) => {
     const rec = (raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>;
-    const { errors, row } = validateOpportunityForm(toFormData(rec), validInterests, "save");
+    const form = toFormData(rec);
+    const { errors, row } = validateOpportunityForm(form, validInterests, "save");
 
     // Provenance is mandatory for imports: a real source page and a verbatim quote for the deadline decision.
     for (const key of ["source_url", "application_url"] as const) {
@@ -89,17 +92,12 @@ export function parseBatch(
       errors.application_deadline = 'Deadline missing (for documented rolling admission set "rolling_admission": true and evidence.rolling)';
     }
 
-    return { index, title: String(row.title ?? rec.title ?? `#${index + 1}`), row, evidence, errors };
+    // Drafts may have decisions left for a reviewer. Use the actual verify-form rules
+    // so the import preview can flag those decisions without rejecting valid drafts.
+    const verificationWarnings = Object.keys(errors).length === 0
+      ? validateOpportunityForm(form, validInterests, "verify").errors
+      : {};
+    return { index, title: String(row.title ?? rec.title ?? `#${index + 1}`), row, evidence, errors, verificationWarnings };
   });
   return { ok: true, records };
-}
-
-/** Case-insensitive, trailing-slash-insensitive key for duplicate detection by source page. */
-export function normalizeUrlKey(u: string): string {
-  try {
-    const p = new URL(u);
-    return `${p.hostname.toLowerCase()}${p.pathname.replace(/\/+$/, "")}${p.search}`;
-  } catch {
-    return u.toLowerCase();
-  }
 }

@@ -17,6 +17,7 @@ export function ImportBatchForm() {
   const [state, action, pending] = useActionState<ImportState, FormData>(importBatch, {});
   const results = state.results ?? [];
   const okCount = results.filter((r) => r.status === "ok" || r.status === "created").length;
+  const needsReviewCount = results.filter((r) => r.verificationWarnings?.length).length;
 
   return (
     <section className={`${card} mt-10 max-w-3xl p-6`} aria-labelledby="batch">
@@ -47,6 +48,9 @@ export function ImportBatchForm() {
           <h3 className="font-semibold">
             {state.mode === "commit" ? `${okCount} of ${results.length} drafts created` : `${okCount} of ${results.length} records valid (nothing saved yet)`}
           </h3>
+          {needsReviewCount > 0 && (
+            <p className="mt-1 text-sm text-amber-900">{needsReviewCount} {needsReviewCount === 1 ? "draft needs" : "drafts need"} a decision before verification.</p>
+          )}
           <ul className="mt-3 divide-y divide-line rounded-xl border border-line text-sm">
             {results.map((r) => (
               <li key={r.index} className="px-4 py-3">
@@ -57,6 +61,14 @@ export function ImportBatchForm() {
                 </div>
                 {r.status !== "created" && r.messages.length > 0 && (
                   <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-red-900">{r.messages.map((m, i) => <li key={i} className={r.status === "duplicate" ? "text-amber-900" : ""}>{m}</li>)}</ul>
+                )}
+                {r.verificationWarnings && r.verificationWarnings.length > 0 && (
+                  <div className="mt-2 rounded-md bg-amber-50 px-3 py-2 text-amber-950">
+                    <p className="font-medium">Before you can verify this draft</p>
+                    <ul className="mt-1 list-disc space-y-0.5 pl-5">
+                      {r.verificationWarnings.map((warning) => <li key={warning}>{warning}</li>)}
+                    </ul>
+                  </div>
                 )}
               </li>
             ))}

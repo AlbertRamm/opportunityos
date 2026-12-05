@@ -39,6 +39,20 @@ describe("importer", () => {
     const [r] = parse([{ ...good(), source_url: "https://example.org/x" }]);
     expect(r.errors.source_url).toMatch(/Placeholder/);
   });
+  it("flags verification decisions without making valid drafts unimportable", () => {
+    const record = good();
+    const [needsCost, needsBoth, ready] = parse([
+      record,
+      { ...record, allowed_states: [] },
+      { ...record, cost_status: "free", evidence: { ...record.evidence, cost: { quote: "There is no fee to participate.", url: record.source_url } } },
+    ]);
+    expect(needsCost.errors).toEqual({});
+    expect(Object.keys(needsCost.verificationWarnings)).toEqual(["cost_status"]);
+    expect(needsBoth.errors).toEqual({});
+    expect(Object.keys(needsBoth.verificationWarnings)).toEqual(["residency_scope", "cost_status"]);
+    expect(ready.errors).toEqual({});
+    expect(ready.verificationWarnings).toEqual({});
+  });
   it("requires deadline evidence (never trusts an unsourced date)", () => {
     const rec = good() as Record<string, unknown>;
     delete rec.evidence;
@@ -73,6 +87,7 @@ describe("importer", () => {
     expect(parseBatch(JSON.stringify(Array.from({ length: 101 }, good)), VALID)).toMatchObject({ ok: false });
   });
   it("normalizes URLs for duplicate detection", () => {
-    expect(normalizeUrlKey("https://WWW.Org.org/a/")).toBe(normalizeUrlKey("https://www.org.org/a"));
+    expect(normalizeUrlKey("https://WWW.Org.org/a/")).toBe(normalizeUrlKey("https://org.org/a"));
+    expect(normalizeUrlKey("https://org.org/a?cycle=1")).not.toBe(normalizeUrlKey("https://org.org/a?cycle=2"));
   });
 });
