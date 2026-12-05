@@ -1,0 +1,599 @@
+[
+  {
+    "title": "University of Virginia — UVA Advance Pre-College Program (Summer 2027)",
+    "organization": "University of Virginia Summer Session",
+    "description": "Four-week credit-granting residential summer pre-college program at UVA in Charlottesville for rising high school juniors and seniors, earning 6 transferable undergraduate credits across STEM & Humanities or World Languages tracks.",
+    "opportunity_type": "pre_college",
+    "interests": [
+      "government_policy",
+      "business",
+      "computer_science",
+      "arts_design",
+      "other"
+    ],
+    "source_url": "https://summer.virginia.edu/uva-advance",
+    "application_url": "https://applycentral.virginia.edu/apply/?sr=ba7e6d4e-7bb5-42c0-972d-c1f6156e176a",
+    "source_id": "uva-summer-high-school-students",
+    "min_grade": 11,
+    "max_grade": 12,
+    "min_age": 15,
+    "max_age": 18,
+    "min_gpa": 3.5,
+    "residency_scope": "confirmed_open",
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "Rising high school juniors and seniors (ages 15-18) with minimum 3.5 GPA. Financial aid priority deadline is March 1, 2027 (international students not eligible for aid).",
+    "location_name": "University of Virginia",
+    "location_city": "Charlottesville",
+    "location_state": "VA",
+    "location_zip": "22903",
+    "work_mode": "in_person",
+    "cost_status": "has_fee",
+    "cost_min": 7410,
+    "cost_max": 15522,
+    "cost_description": "2027 total is $7,410 for Virginia residents and $15,522 for non-Virginia residents (covers 6 credits tuition, university fees, housing, meals, and activities); limited need-based scholarships available.",
+    "application_open_date": "2026-12-01",
+    "application_deadline": "2027-03-01",
+    "program_start_date": "2027-07-10",
+    "program_end_date": "2027-08-06",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Applications for Summer 2027 are now open!",
+        "url": "https://summer.virginia.edu/uva-advance"
+      },
+      "dates": {
+        "quote": "December 1: Application opens. Link to Application Portal posted on program website.",
+        "url": "https://summer.virginia.edu/apply-to-uva-advance"
+      },
+      "application_deadline": {
+        "quote": "Application deadline: March 1",
+        "url": "https://summer.virginia.edu/uva-advance"
+      },
+      "schedule": {
+        "quote": "2027 Program Dates: Saturday, July 10–Friday, August 6",
+        "url": "https://summer.virginia.edu/uva-advance"
+      },
+      "program_start_date": {
+        "quote": "2027 Program Dates: Saturday, July 10–Friday, August 6",
+        "url": "https://summer.virginia.edu/uva-advance"
+      },
+      "program_end_date": {
+        "quote": "2027 Program Dates: Saturday, July 10–Friday, August 6",
+        "url": "https://summer.virginia.edu/uva-advance"
+      },
+      "grade": {
+        "quote": "It is a four-week summer residential program for highly-motivated, rising high school juniors and seniors that offers participants an opportunity to experience college life at the University of Virginia.",
+        "url": "https://summer.virginia.edu/uva-advance"
+      },
+      "age": {
+        "quote": "(students must be at least 15 years of age by the first day of the program and no more than 18 years of age by the last day of the program)",
+        "url": "https://summer.virginia.edu/apply-to-uva-advance"
+      },
+      "min_gpa": {
+        "quote": "a student must be in good academic standing with a minimum GPA of 3.5 in a college prep curriculum",
+        "url": "https://summer.virginia.edu/apply-to-uva-advance"
+      },
+      "residency": {
+        "quote": "Develop friendships with students from around the commonwealth, country, and world.",
+        "url": "https://summer.virginia.edu/uva-advance"
+      },
+      "location": {
+        "quote": "It is a four-week summer residential program for highly-motivated, rising high school juniors and seniors that offers participants an opportunity to experience college life at the University of Virginia.",
+        "url": "https://summer.virginia.edu/uva-advance"
+      },
+      "cost": {
+        "quote": "Virginia Residents Tuition for 6 credits: $2,994 Comprehensive fee for university services: $516 Program fee for co-curricular programming, housing, meals and activities: $3,900 Total: $7,410*",
+        "url": "https://summer.virginia.edu/uva-advance-program-details"
+      }
+    }
+  },
+  {
+    "title": "Technovation Girls & Mixed Competition (2026-2027 Season)",
+    "organization": "Technovation",
+    "description": "Free global technology entrepreneurship competition where teams of youth ages 8-18 build a mobile or web app and AI-enabled startup pitch to solve a community problem, participating locally or virtually.",
+    "opportunity_type": "competition",
+    "interests": [
+      "computer_science",
+      "business",
+      "other"
+    ],
+    "source_url": "https://technovationchallenge.org/get-involved/",
+    "application_url": "https://technovationchallenge.org/get-involved/students/",
+    "source_id": "technovation-challenge-get-involved",
+    "min_age": 8,
+    "max_age": 18,
+    "residency_scope": "confirmed_open",
+    "schedule_period": "school_year",
+    "additional_eligibility_notes": "Girls Track is open to girls as well as nonbinary, gender-fluid, and transgender participants; Mixed Track is open to co-ed or boys teams.",
+    "work_mode": "hybrid",
+    "cost_status": "free",
+    "application_deadline": "2027-03-11",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Student registration is open for the 2026-2027 season.",
+        "url": "https://technovationchallenge.org/get-involved/"
+      },
+      "application_deadline": {
+        "quote": "The Technovation Challenge season runs from August - May, and registration is open between October and March 11th, 2027. Projects are due to the competition by May 5 at 5pm PDT.",
+        "url": "https://technovationchallenge.org/get-involved/"
+      },
+      "schedule": {
+        "quote": "The Technovation Challenge season runs from August - May, and registration is open between October and March 11th, 2027.",
+        "url": "https://technovationchallenge.org/get-involved/"
+      },
+      "age": {
+        "quote": "The Technovation Challenge competition is free and open to all youth 8-18.",
+        "url": "https://technovationchallenge.org/get-involved/"
+      },
+      "residency": {
+        "quote": "The Technovation Challenge competition is free and open to all youth 8-18.",
+        "url": "https://technovationchallenge.org/get-involved/"
+      },
+      "location": {
+        "quote": "You can participate through a Technovation site near you , or participate virtually on your own.",
+        "url": "https://technovationchallenge.org/get-involved/"
+      },
+      "cost": {
+        "quote": "The Technovation Challenge competition is free and open to all youth 8-18.",
+        "url": "https://technovationchallenge.org/get-involved/"
+      }
+    }
+  },
+  {
+    "title": "Code.org — High School Computer Science & AI Curricula",
+    "organization": "Code.org / CodeAI",
+    "description": "Free, self-paced online high school computer science curricula including Artificial Intelligence Foundations, Computer Science Principles (AP CSP), and Computer Science A (AP CSA Java).",
+    "opportunity_type": "course",
+    "interests": [
+      "computer_science",
+      "computer_engineering"
+    ],
+    "source_url": "https://code.org/en-US/curriculum/high-school",
+    "application_url": "https://code.org/en-US/curriculum/high-school",
+    "source_id": "code-org-high-school",
+    "min_grade": 9,
+    "max_grade": 12,
+    "residency_scope": "confirmed_open",
+    "schedule_period": "flexible",
+    "work_mode": "remote",
+    "cost_status": "free",
+    "rolling_admission": true,
+    "evidence": {
+      "current_cycle": {
+        "quote": "Browse the compelling courses and activities that invite you and your high school students to dig deeper into computer science.",
+        "url": "https://code.org/en-US/curriculum/high-school"
+      },
+      "grade": {
+        "quote": "Grades 9-12 Artificial Intelligence Foundations",
+        "url": "https://code.org/en-US/curriculum/high-school"
+      },
+      "residency": {
+        "quote": "CodeAI is an education innovation nonprofit dedicated to the vision that every student in every school has the opportunity to learn about artificial intelligence (AI) and computer science (CS) as part of their core K-12 education.",
+        "url": "https://code.org/en-US/curriculum/high-school"
+      },
+      "schedule": {
+        "quote": "Comprehensive curriculum offerings for every grade and experience level featuring robust structured and self-paced learning options.",
+        "url": "https://code.org/en-US/curriculum/high-school"
+      },
+      "location": {
+        "quote": "Comprehensive curriculum offerings for every grade and experience level featuring robust structured and self-paced learning options.",
+        "url": "https://code.org/en-US/curriculum/high-school"
+      },
+      "cost": {
+        "quote": "A free, flexible high school curriculum where students go from understanding how AI works to building web apps with AI as a creative partner.",
+        "url": "https://code.org/en-US/curriculum/high-school"
+      },
+      "rolling": {
+        "quote": "Comprehensive curriculum offerings for every grade and experience level featuring robust structured and self-paced learning options.",
+        "url": "https://code.org/en-US/curriculum/high-school"
+      }
+    }
+  },
+  {
+    "title": "UMBC Summer Enrichment Academy — High School Programs (Summer 2027)",
+    "organization": "University of Maryland, Baltimore County (UMBC)",
+    "description": "One-week daytime STEM, robotics, AI/coding, biotechnology, healthcare, writing, and arts summer academies on UMBC's campus for incoming 9th-12th grade students across five sessions in June and July 2027.",
+    "opportunity_type": "summer_program",
+    "interests": [
+      "computer_science",
+      "electrical_engineering",
+      "biology_medicine",
+      "chemistry",
+      "environment_climate"
+    ],
+    "source_url": "https://youthprograms.umbc.edu/summer-enrichment-academy/high-school-summer-programs/",
+    "application_url": "https://ixlcourses.umbc.edu/umbc/course/course.aspx?catId=31",
+    "source_id": "umbc-hs-summer-programs",
+    "min_grade": 9,
+    "max_grade": 12,
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "For incoming 9th-12th grade students (graduating 8th graders register for high school programs).",
+    "location_name": "UMBC Campus",
+    "location_city": "Baltimore",
+    "location_state": "MD",
+    "location_zip": "21250",
+    "work_mode": "in_person",
+    "cost_status": "has_fee",
+    "cost_min": 374,
+    "cost_max": 499,
+    "cost_description": "Courses range from $374 to $499 per weekly academy session.",
+    "program_start_date": "2027-06-21",
+    "program_end_date": "2027-07-31",
+    "rolling_admission": true,
+    "evidence": {
+      "current_cycle": {
+        "quote": "Summer 2027 Schedule: Session 1: June 21st to June 25th",
+        "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/high-school-summer-programs/"
+      },
+      "dates": {
+        "quote": "Session 1: June 21st to June 25th",
+        "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/high-school-summer-programs/"
+      },
+      "schedule": {
+        "quote": "Summer 2027 Schedule: Session 1: June 21st to June 25th",
+        "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/high-school-summer-programs/"
+      },
+      "program_end_date": {
+        "quote": "Session 5: July 27th to July 31st",
+        "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/high-school-summer-programs/"
+      },
+      "grade": {
+        "quote": "High school programs are for incoming 9th-12th grade students.",
+        "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/high-school-summer-programs/"
+      },
+      "location": {
+        "quote": "Building: UMBC Campus (SEA)",
+        "url": "https://ixlcourses.umbc.edu/umbc/course/course.aspx?catId=31"
+      },
+      "cost": {
+        "quote": "Course Price: $374-$499",
+        "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/registration/"
+      },
+      "rolling": {
+        "quote": "Registration is on a first come, first served basis.",
+        "url": "https://youthprograms.umbc.edu/summer-enrichment-academy/registration/"
+      }
+    }
+  },
+  {
+    "title": "Montgomery County Recreation — TeenWorks Employment Program (Spring/Summer 2027)",
+    "organization": "Montgomery County Department of Recreation",
+    "description": "Paid year-round youth workforce development and employment placement program placing Montgomery County high school students in public and nonprofit roles with mentorship and 30 hours of job-readiness training.",
+    "opportunity_type": "job",
+    "interests": [
+      "business",
+      "education",
+      "government_policy",
+      "environment_climate",
+      "other"
+    ],
+    "source_url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program",
+    "application_url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program",
+    "source_id": "montgomery-rec-teen-hub",
+    "min_grade": 9,
+    "max_grade": 12,
+    "residency_scope": "restricted",
+    "allowed_states": [
+      "MD"
+    ],
+    "allowed_counties": [
+      "Montgomery County"
+    ],
+    "schedule_period": "both",
+    "location_city": "Silver Spring",
+    "location_state": "MD",
+    "work_mode": "in_person",
+    "is_paid": true,
+    "application_open_date": "2027-01-02",
+    "application_deadline": "2027-03-30",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Spring/Summer Fall/Winter Application Dates Jan. 2 - March 30",
+        "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program"
+      },
+      "dates": {
+        "quote": "Spring/Summer Fall/Winter Application Dates Jan. 2 - March 30",
+        "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program"
+      },
+      "application_deadline": {
+        "quote": "Spring/Summer Fall/Winter Application Dates Jan. 2 - March 30",
+        "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program"
+      },
+      "schedule": {
+        "quote": "Full-year commitment",
+        "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program"
+      },
+      "grade": {
+        "quote": "Be a Montgomery County resident and high school student",
+        "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program"
+      },
+      "residency": {
+        "quote": "Be a Montgomery County resident and high school student",
+        "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program"
+      },
+      "location": {
+        "quote": "Teens are employed by Montgomery County Recreation and placed in public sector and nonprofit jobs throughout the County.",
+        "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program"
+      },
+      "pay": {
+        "quote": "They engage in job readiness training with ongoing skill-building workshops and experiences, all while getting paid!",
+        "url": "https://www.montgomerycountymd.gov/montgomery-county-recreation/activities-programs/youth-development/teenworks-employment-program"
+      }
+    }
+  },
+  {
+    "title": "Frederick County Public Libraries — Teen Library Council (Feb 2027)",
+    "organization": "Frederick County Public Libraries",
+    "description": "Monthly Teen Library Council session at C. Burr Artz Public Library in Frederick for teens ages 14-18 to collaborate on library programs and displays while earning volunteer service hours for school.",
+    "opportunity_type": "volunteering",
+    "interests": [
+      "education",
+      "other"
+    ],
+    "source_url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library",
+    "application_url": "https://www.fcpl.org/participate/library-volunteer",
+    "source_id": "fcpl-md-teen-library-council",
+    "min_age": 14,
+    "max_age": 18,
+    "location_name": "C. Burr Artz Public Library",
+    "location_city": "Frederick",
+    "location_state": "MD",
+    "work_mode": "in_person",
+    "application_deadline": "2027-02-23",
+    "program_start_date": "2027-02-23",
+    "program_end_date": "2027-02-23",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Tue, Feb 23 2027, 5:30 - 6:30pm",
+        "url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library"
+      },
+      "dates": {
+        "quote": "Tue, Feb 23 2027, 5:30 - 6:30pm",
+        "url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library"
+      },
+      "application_deadline": {
+        "quote": "Tue, Feb 23 2027, 5:30 - 6:30pm",
+        "url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library"
+      },
+      "age": {
+        "quote": "Ages 14-18.",
+        "url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library"
+      },
+      "location": {
+        "quote": "Library C. Burr Artz Public Library",
+        "url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library"
+      }
+    }
+  },
+  {
+    "title": "Small Things Matter — Kokua Foods Youth Volunteer Program (Takoma Park / DC)",
+    "organization": "Small Things Matter",
+    "description": "Ongoing Friday produce-packing volunteer shifts in Takoma Park, MD and Washington, DC for teens and adults, awarding MCPS Student Service Learning (SSL) and community service hours.",
+    "opportunity_type": "volunteering",
+    "interests": [
+      "environment_climate",
+      "other"
+    ],
+    "source_url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330",
+    "application_url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330",
+    "source_id": "moco-vc-small-things-matter",
+    "residency_scope": "confirmed_open",
+    "additional_eligibility_notes": "Approved for MCPS SSL hours; non-MCPS students may bring their school service form for signature. Email thesmallthingsmatter@yahoo.com for first-time sign-up.",
+    "location_name": "TPSS Coop (Takoma Park) & TP Seventh Day Adventist Church (DC)",
+    "location_city": "Takoma Park",
+    "location_state": "MD",
+    "location_zip": "20912",
+    "work_mode": "in_person",
+    "rolling_admission": true,
+    "evidence": {
+      "current_cycle": {
+        "quote": "Teens and Adults needed to help pack produce EVERY Friday from 7:30am-9:30am at the TPSS Coop, 201 Ethan Allen Ave, Takoma Park MD 20912.",
+        "url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330"
+      },
+      "rolling": {
+        "quote": "ongoing 3:30pm-5:30pm and 7:30am-10:30am",
+        "url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330"
+      },
+      "residency": {
+        "quote": "If you go to a different school then please bring a filled out form and I will sign it at the end of your shift.",
+        "url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330"
+      },
+      "location": {
+        "quote": "Location 201 Ethan Allen Avenue Takoma Park, MD 20912",
+        "url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330"
+      }
+    }
+  },
+  {
+    "title": "ECHO, Inc. — Teen Volunteer Program (2026-2027 School Year)",
+    "organization": "ECHO (Ecumenical Community Helping Others)",
+    "description": "Wednesday evening behind-the-scenes donation sorting and food-room volunteer service in Springfield, VA for teens ages 13-18 with bimonthly Sign Up Genius shift releases and service hour verification.",
+    "opportunity_type": "volunteering",
+    "interests": [
+      "other"
+    ],
+    "source_url": "https://www.echo-inc.org/get-involved/opportunities-for-teens/",
+    "application_url": "https://www.signupgenius.com/go/10C094FACAB28ABF5C34-65181612-echo#/",
+    "source_id": "echo-teen-volunteer",
+    "min_age": 13,
+    "max_age": 18,
+    "schedule_period": "school_year",
+    "additional_eligibility_notes": "Each teen may sign up for two shifts per school year; ECHO cannot accommodate court-ordered service hours for teens.",
+    "location_name": "ECHO Center",
+    "location_city": "Springfield",
+    "location_state": "VA",
+    "location_zip": "22150",
+    "work_mode": "in_person",
+    "rolling_admission": true,
+    "evidence": {
+      "current_cycle": {
+        "quote": "The 2026-2027 Teen Volunteer Program starts in September, with new sign-ups opening the last week of August.",
+        "url": "https://www.echo-inc.org/get-involved/opportunities-for-teens/"
+      },
+      "rolling": {
+        "quote": "Schedules are released bimonthly via Sign Up Genius in August, October, December, and February.",
+        "url": "https://www.echo-inc.org/get-involved/opportunities-for-teens/"
+      },
+      "schedule": {
+        "quote": "School Year Program (Wednesday Evenings) Teens ages 13 to 18 can volunteer on scheduled Wednesdays from 7:00–8:30 PM.",
+        "url": "https://www.echo-inc.org/get-involved/opportunities-for-teens/"
+      },
+      "age": {
+        "quote": "Teens ages 13 to 18 can get involved in meaningful, behind-the-scenes service.",
+        "url": "https://www.echo-inc.org/get-involved/opportunities-for-teens/"
+      },
+      "location": {
+        "quote": "Address 7205 Old Keene Mill Rd Springfield, 22150",
+        "url": "https://www.echo-inc.org/get-involved/opportunities-for-teens/"
+      }
+    }
+  },
+  {
+    "title": "DC Central Kitchen — Youth Volunteer Shifts (Ages 12+)",
+    "organization": "DC Central Kitchen",
+    "description": "Hands-on meal preparation volunteer shifts in Southwest D.C. at the Klein Center where volunteers ages 12+ cut, chop, peel, and prep fresh produce for balanced community meals (shifts bookable up to 3 months ahead).",
+    "opportunity_type": "volunteering",
+    "interests": [
+      "environment_climate",
+      "other"
+    ],
+    "source_url": "https://dccentralkitchen.org/volunteer/",
+    "application_url": "https://dccentralkitchen.org/volunteer/",
+    "source_id": "dc-central-kitchen-volunteer",
+    "min_age": 12,
+    "schedule_period": "flexible",
+    "additional_eligibility_notes": "Volunteers under age 18 require a parent/legal guardian to sign the General Liability and Waiver form.",
+    "location_name": "Michael R. Klein Center for Jobs and Justice",
+    "location_city": "Washington",
+    "location_state": "DC",
+    "location_zip": "20024",
+    "work_mode": "in_person",
+    "rolling_admission": true,
+    "evidence": {
+      "current_cycle": {
+        "quote": "Volunteer shifts open - sign up today!",
+        "url": "https://dccentralkitchen.org/volunteer/"
+      },
+      "rolling": {
+        "quote": "Volunteer shifts are available for registration up to 3 months in advance.",
+        "url": "https://dccentralkitchen.org/volunteer/"
+      },
+      "schedule": {
+        "quote": "Join us in the CoBank Volunteer Zone for daily morning shifts starting at 9am and weekday evening shifts from 6 – 8pm.",
+        "url": "https://dccentralkitchen.org/volunteer/"
+      },
+      "age": {
+        "quote": "Volunteers must be 12 or older, and sign our General Liability and Waiver form.",
+        "url": "https://dccentralkitchen.org/volunteer/"
+      },
+      "location": {
+        "quote": "DC CENTRAL KITCHEN 2121 FIRST STREET SW WASHINGTON, DC 20024",
+        "url": "https://dccentralkitchen.org/volunteer/"
+      }
+    }
+  },
+  {
+    "title": "UVA Health Prince William & Haymarket — Junior Volunteer Program",
+    "organization": "UVA Health Prince William Medical Center Auxiliary",
+    "description": "Year-round hospital volunteering program in Manassas and Haymarket, VA for high school students ages 16-18 committing one 3-hour weekly shift toward a 100-hour or 1-year minimum in patient-care and retail environments.",
+    "opportunity_type": "volunteering",
+    "interests": [
+      "biology_medicine",
+      "other"
+    ],
+    "source_url": "https://www.uvahealth.com/support/volunteer/prince-william-haymarket/junior-program",
+    "application_url": "https://brand.uvahealth.com/share/GkCHoEj1fFrPtf7LnXF8",
+    "source_id": "uva-health-pw-junior-summer",
+    "min_age": 16,
+    "max_age": 18,
+    "schedule_period": "flexible",
+    "additional_eligibility_notes": "Requires two recommendation forms, immunization records, health assessment form, parent/guardian consent, last report card, and $20 uniform fee at interview.",
+    "location_name": "UVA Health Prince William Medical Center",
+    "location_city": "Manassas",
+    "location_state": "VA",
+    "location_zip": "20110",
+    "work_mode": "in_person",
+    "cost_status": "has_fee",
+    "cost_min": 20,
+    "cost_max": 20,
+    "cost_description": "$20 cash or check for required volunteer uniform brought to interview.",
+    "rolling_admission": true,
+    "evidence": {
+      "current_cycle": {
+        "quote": "This program gives high school students 16-18 years old the opportunity to experience the joy of helping others throughout the year.",
+        "url": "https://www.uvahealth.com/support/volunteer/prince-william-haymarket/junior-program"
+      },
+      "rolling": {
+        "quote": "This program gives high school students 16-18 years old the opportunity to experience the joy of helping others throughout the year.",
+        "url": "https://www.uvahealth.com/support/volunteer/prince-william-haymarket/junior-program"
+      },
+      "schedule": {
+        "quote": "one 3-hour shift per week for a minimum of one year or 100 hours of service.",
+        "url": "https://www.uvahealth.com/support/volunteer/prince-william-haymarket/junior-program"
+      },
+      "age": {
+        "quote": "This program gives high school students 16-18 years old the opportunity to experience the joy of helping others throughout the year.",
+        "url": "https://www.uvahealth.com/support/volunteer/prince-william-haymarket/junior-program"
+      },
+      "location": {
+        "quote": "we will schedule your interview at UVA Health Prince William Medical Center, 8700 Sudley Road, Manassas VA 20110.",
+        "url": "https://www.uvahealth.com/support/volunteer/prince-william-haymarket/junior-program"
+      },
+      "cost": {
+        "quote": "Bring to your interview: $20 cash/check for your uniform",
+        "url": "https://www.uvahealth.com/support/volunteer/prince-william-haymarket/junior-program"
+      }
+    }
+  },
+  {
+    "title": "Holy Cross Health — Gift Shop & Hospital Student Volunteering (16+)",
+    "organization": "Holy Cross Health",
+    "description": "Hospital volunteer service in Silver Spring and Germantown, MD (year-round Gift Shop openings and periodic clinical/support cohorts for high schoolers ages 16+) with mandatory 100-hour minimum commitment and in-person orientation.",
+    "opportunity_type": "volunteering",
+    "interests": [
+      "biology_medicine",
+      "other"
+    ],
+    "source_url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer",
+    "application_url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer/applications",
+    "source_id": "holy-cross-health-volunteer",
+    "min_age": 16,
+    "schedule_period": "flexible",
+    "additional_eligibility_notes": "Must be available to start within one month, pass health screening (MMR, Varicella, influenza, TB), complete 100-hour minimum, and purchase volunteer jacket ($20 used / $30 new).",
+    "location_name": "Holy Cross Hospital / Holy Cross Germantown Hospital",
+    "location_city": "Silver Spring",
+    "location_state": "MD",
+    "location_zip": "20910",
+    "work_mode": "in_person",
+    "cost_status": "has_fee",
+    "cost_min": 20,
+    "cost_max": 30,
+    "cost_description": "Volunteers must purchase a uniform jacket ($20 used or $30 new).",
+    "rolling_admission": true,
+    "evidence": {
+      "current_cycle": {
+        "quote": "Holy Cross Health is currently accepting new volunteers to serve in our Holy Cross Hospital and Holy Cross Germantown Hospital Gift Shops. Apply today.",
+        "url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer/opportunities"
+      },
+      "rolling": {
+        "quote": "Holy Cross Hospital and Holy Cross Germantown Hospital Gift Shops are open year-round.",
+        "url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer/applications"
+      },
+      "schedule": {
+        "quote": "We invite you to explore year-round and summer-only volunteer opportunities.",
+        "url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer"
+      },
+      "age": {
+        "quote": "The minimum age is 16 years old.",
+        "url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer"
+      },
+      "location": {
+        "quote": "Holy Cross Hospital 1500 Forest Glen Rd. Silver Spring, MD 20910",
+        "url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer/opportunities"
+      },
+      "cost": {
+        "quote": "Purchase my own jacket (new -$30, used-$20) and wear it whenever on duty.",
+        "url": "https://www.holycrosshealth.org/about-us/support-our-work/volunteer/applications"
+      }
+    }
+  }
+]
