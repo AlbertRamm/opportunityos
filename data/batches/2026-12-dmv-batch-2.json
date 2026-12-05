@@ -1,0 +1,1002 @@
+[
+  {
+    "title": "GMU Aspiring Scientists Summer Internship Program (ASSIP) 2027",
+    "organization": "George Mason University College of Science",
+    "description": "Eight-week full-time research internship pairing high school and undergraduate students one-on-one with faculty mentors at George Mason University across STEM, computing, health, and policy fields, earning 3 GMU college credits.",
+    "opportunity_type": "internship",
+    "interests": [
+      "biology_medicine",
+      "chemistry",
+      "computer_science",
+      "electrical_engineering"
+    ],
+    "source_url": "https://science.gmu.edu/assip",
+    "application_url": "https://science.gmu.edu/assip/how-apply",
+    "source_id": "gmu-assip",
+    "min_age": 15,
+    "age_reference_date": "2027-06-17",
+    "residency_scope": "confirmed_open",
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "Interns in wet labs (biological/chemical hazards) must be at least 16 by June 17, 2027. Non-U.S. citizens may apply without visa sponsorship (some labs restricted).",
+    "location_name": "George Mason University",
+    "location_city": "Fairfax",
+    "location_state": "VA",
+    "location_zip": "22030",
+    "work_mode": "hybrid",
+    "cost_status": "has_fee",
+    "cost_min": 25,
+    "cost_max": 1369,
+    "cost_description": "$25 nonrefundable application fee plus $1,344 GMU tuition for 3 college credits upon acceptance (both fees waived for students eligible for Free/Reduced Lunch or Pell Grant).",
+    "application_open_date": "2026-12-07",
+    "application_deadline": "2027-02-12",
+    "program_start_date": "2027-06-17",
+    "program_end_date": "2027-08-12",
+    "evidence": {
+      "current_cycle": {
+        "quote": "The 2027 ASSIP Application will open on our website on Monday, December 7th, 2026 and close on Friday, February 12th, 2027.",
+        "url": "https://science.gmu.edu/assip"
+      },
+      "application_open_date": {
+        "quote": "2027 ASSIP Application opens : Monday, December 7th, 2026",
+        "url": "https://science.gmu.edu/assip/how-apply"
+      },
+      "application_deadline": {
+        "quote": "2027 ASSIP Application deadline : Friday, February 12th, 2027",
+        "url": "https://science.gmu.edu/assip/how-apply"
+      },
+      "dates": {
+        "quote": "Mandatory ASSIP Orientation : Thursday, June 17th, 2027 First day in mentor\u2019s research group: Monday, June 21st, 2027 Research Symposium (last day of internship): Tuesday, August 10th, 2027 (in-person and hybrid interns) or Wednesday, August 12th, 2027 (remote/online interns)",
+        "url": "https://science.gmu.edu/assip/how-apply"
+      },
+      "age": {
+        "quote": "Interns for remote internships must be 15 years or older by June 17th, 2027.",
+        "url": "https://science.gmu.edu/assip"
+      },
+      "residency": {
+        "quote": "My student is not a US Citizen nor a permanent resident. May I still apply? Yes, but a few research labs may be unavailable for non-US citizens. We do not serve as sponsors for Visas for international students.",
+        "url": "https://science.gmu.edu/assip/faqs"
+      },
+      "location": {
+        "quote": "Mentors select their internship formats-remote, in-person, or hybrid (some in-person and some remote).",
+        "url": "https://science.gmu.edu/assip/how-apply"
+      },
+      "schedule": {
+        "quote": "As part of your 8-week (June 17th - August 11th, 2027 ), full-time ASSIP internship, you will:",
+        "url": "https://science.gmu.edu/assip"
+      },
+      "cost": {
+        "quote": "The costs associated with ASSIP participation include a $25 nonrefundable application processing fee, and a $1344 tuition fee for accepted interns. Applicants with financial need can request a fee waiver code to waive their application fee and their program tuition.",
+        "url": "https://science.gmu.edu/assip/how-apply"
+      }
+    }
+  },
+  {
+    "title": "Johns Hopkins APL ASPIRE High School Internship 2027",
+    "organization": "Johns Hopkins University Applied Physics Laboratory (APL)",
+    "description": "Unpaid, intensive on-site summer STEM research internship at JHU APL in Laurel, MD for rising high school juniors and seniors working 30-40 hours per week alongside APL scientists and engineers.",
+    "opportunity_type": "internship",
+    "interests": [
+      "computer_science",
+      "electrical_engineering",
+      "mechanical_engineering",
+      "aerospace",
+      "biology_medicine"
+    ],
+    "source_url": "https://www.jhuapl.edu/education/stem-outreach/aspire",
+    "application_url": "https://aplstem.secure-platform.com/site/solicitations/103013/home",
+    "source_id": "jhu-apl-aspire",
+    "min_grade": 10,
+    "max_grade": 11,
+    "min_age": 15,
+    "age_reference_date": "2027-06-01",
+    "citizenship_requirement": "us_citizen",
+    "min_gpa": 2.8,
+    "residency_scope": "restricted",
+    "allowed_states": [
+      "DC",
+      "MD",
+      "VA"
+    ],
+    "allowed_counties": [
+      "District of Columbia",
+      "Anne Arundel County",
+      "Baltimore County",
+      "Baltimore City",
+      "Carroll County",
+      "Frederick County",
+      "Howard County",
+      "Montgomery County",
+      "Prince George's County",
+      "Alexandria",
+      "Arlington County",
+      "Fairfax County"
+    ],
+    "residency_notes": "Permanent residence in DC; Anne Arundel, Baltimore (County or City), Carroll, Frederick, Howard, Montgomery, or Prince George's counties in MD; or Alexandria, Arlington, or Fairfax in VA.",
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "For rising high school juniors and seniors (current grades 10-11 applying for summer before grade 11 or 12); U.S. citizens only (green card holders not eligible); 190+ hours minimum on-site M-F 6am-6pm.",
+    "unstructured_requirements": [
+      "Reliable, committed transportation to APL throughout the program",
+      "No criminal record",
+      "Must commit to 30-40 hours per week on-site (minimum 190 hours)"
+    ],
+    "application_instructions": [
+      "Submit online application by Feb 15, 2027 (do not use school email); parent agreement and STEM teacher readiness assessment due Mar 1, 2027"
+    ],
+    "location_name": "Johns Hopkins University Applied Physics Laboratory",
+    "location_city": "Laurel",
+    "location_state": "MD",
+    "location_zip": "20723",
+    "work_mode": "in_person",
+    "is_paid": false,
+    "cost_status": "not_applicable",
+    "cost_description": "Unpaid educational internship; APL does not provide housing.",
+    "application_open_date": "2027-01-01",
+    "application_deadline": "2027-02-15",
+    "program_start_date": "2027-06-22",
+    "program_end_date": "2027-08-20",
+    "evidence": {
+      "current_cycle": {
+        "quote": "The 2027 ASPIRE application opens Jan. 1, 2027.",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/eligibility-requirements"
+      },
+      "application_open_date": {
+        "quote": "January 1: ASPIRE summer session application period begins at 12 a.m. ET",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/internship-timeline"
+      },
+      "application_deadline": {
+        "quote": "February 15: ASPIRE summer session application period ends at 11:59 p.m. ET",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/internship-timeline"
+      },
+      "dates": {
+        "quote": "June 22\u201325: Mandatory ASPIRE onboarding is held in person at APL. These are the earliest dates a student may begin their internship.",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/internship-timeline"
+      },
+      "program_end_date": {
+        "quote": "August 20: Last day of ASPIRE; final posters are due.",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/internship-timeline"
+      },
+      "grade": {
+        "quote": "High school junior or senior during program participation (applicants can be rising juniors or seniors)",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/eligibility-requirements"
+      },
+      "age": {
+        "quote": "At least 15 years of age by June 1",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/eligibility-requirements"
+      },
+      "citizenship": {
+        "quote": "U.S. citizenship (green card holders are not eligible)",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/eligibility-requirements"
+      },
+      "gpa": {
+        "quote": "Minimum 2.8 GPA",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/eligibility-requirements"
+      },
+      "residency": {
+        "quote": "Permanent residence in one of the following Maryland counties: Anne Arundel, Baltimore (County or City), Carroll, Frederick, Howard, Montgomery, Prince George\u2019s; one of the following Virginia counties/cities: Alexandria, Arlington, or Fairfax; or the District of Columbia",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/eligibility-requirements"
+      },
+      "eligibility": {
+        "quote": "Reliable, committed transportation to APL throughout the program (APL is not accessible by public transit) No criminal record",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/eligibility-requirements"
+      },
+      "location": {
+        "quote": "be on-site 30\u201340 hours per week;",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/internship-timeline"
+      },
+      "schedule": {
+        "quote": "January 1: ASPIRE summer session application period begins at 12 a.m. ET",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/internship-timeline"
+      },
+      "pay": {
+        "quote": "Is this program paid or unpaid? This is an unpaid learning experience.",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/faq"
+      },
+      "cost": {
+        "quote": "Is there housing available for ASPIRE students? APL does not offer any housing or housing information for ASPIRE students.",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/faq"
+      },
+      "application_steps": {
+        "quote": "An application is considered complete when (1) it has been submitted, (2) the parent agreement form has been submitted, and (3) one internship readiness assessment has been submitted.",
+        "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/application-process"
+      }
+    }
+  },
+  {
+    "title": "University of Maryland \u2014 Terp Young Scholars 2027",
+    "organization": "University of Maryland Office of Extended Studies",
+    "description": "Three-week pre-college program at UMD College Park (commuter or 100% online) where rising grades 10-12 and graduating seniors take one 3-credit university course taught by UMD faculty.",
+    "opportunity_type": "pre_college",
+    "interests": [
+      "computer_science",
+      "business",
+      "government_policy",
+      "biology_medicine",
+      "education"
+    ],
+    "source_url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars",
+    "application_url": "https://terpengage.umd.edu/Exst/CustomLoginPage?startURL=%2FExst%2FERx_Forms__Homepage",
+    "source_id": "umd-terp-young-scholars",
+    "min_age": 13,
+    "min_grade": 9,
+    "max_grade": 12,
+    "min_gpa": 3.0,
+    "residency_scope": "confirmed_open",
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "Open to high school students entering grades 10-12 or graduating seniors (current grades 9-12); non-residential (commuter campus option or 100% online). Domestic and international applicants accepted; GPA Exception Appeal available.",
+    "application_instructions": [
+      "Upload unofficial high school transcript, health insurance card, and submit $80 application fee + $280 deposit via TerpEngage (partial scholarships up to 30% open Feb 15-Apr 1 after admission)"
+    ],
+    "location_name": "University of Maryland, College Park",
+    "location_city": "College Park",
+    "location_state": "MD",
+    "location_zip": "20742",
+    "work_mode": "hybrid",
+    "cost_status": "has_fee",
+    "cost_min": 1537,
+    "cost_max": 1860,
+    "cost_description": "2027 Total Package Fee is $1,537.00 (online) or $1,860.00 (campus), plus $80 non-refundable application fee ($280 program deposit credited to bill). Partial scholarships up to 30% available.",
+    "application_open_date": "2027-01-12",
+    "application_deadline": "2027-06-01",
+    "program_start_date": "2027-07-12",
+    "program_end_date": "2027-07-30",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Terp Young Scholars July 12-30, 2027",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars"
+      },
+      "application_open_date": {
+        "quote": "Application Opens January 12",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/program-dates-and-deadlines"
+      },
+      "application_deadline": {
+        "quote": "Application Closes June 1",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/program-dates-and-deadlines"
+      },
+      "dates": {
+        "quote": "Terp Young Scholars July 12-30, 2027",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars"
+      },
+      "age": {
+        "quote": "Applicants must: Be at least 13 years old",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/apply-domestic-applicants"
+      },
+      "grade": {
+        "quote": "Be entering grades 10\u201312 or be a graduating high school senior",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/apply-domestic-applicants"
+      },
+      "gpa": {
+        "quote": "Have an unweighted academic average of 3.0 or better",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/apply-domestic-applicants"
+      },
+      "residency": {
+        "quote": "Apply - Domestic Applicants Application instructions for U.S. citizens. Apply Apply - International Applicants Application instructions for international students.",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars"
+      },
+      "location": {
+        "quote": "Choose to take your course on campus or 100% online.",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/how-program-works"
+      },
+      "schedule": {
+        "quote": "This summer, join Terp Young Scholars for a transformative pre-college experience designed for high school students entering grades 10\u201312 and graduating seniors.",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars"
+      },
+      "cost": {
+        "quote": "Program Package Fees: 2027 Package Type Campus Online Total Package Fee $1,860.00 $1,537.00",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/program-fees-and-scholarships"
+      },
+      "application_steps": {
+        "quote": "To complete the Terp Young Scholars application, prepare the following documents in PDF, JPG, or PNG format: Health insurance card High school transcript/report card",
+        "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars/apply-domestic-applicants"
+      }
+    }
+  },
+  {
+    "title": "Georgetown University \u2014 Hoya Summer High School Academies 2027",
+    "organization": "Georgetown University School of Continuing Studies",
+    "description": "1-, 2-, and 3-week intensive subject academies on Georgetown's campus in Washington, D.C. covering medicine, AI, politics, law, business, design, and science.",
+    "opportunity_type": "pre_college",
+    "interests": [
+      "government_policy",
+      "biology_medicine",
+      "computer_science",
+      "business",
+      "arts_design"
+    ],
+    "source_url": "https://summer.georgetown.edu/pre-college-programs/academies/",
+    "application_url": "https://portal.scs.georgetown.edu/portal/applications/applicationProfile.do?method=loadApplicationIndex&applicationProfileId=67294382",
+    "source_id": "georgetown-summer-hs",
+    "min_grade": 8,
+    "max_grade": 12,
+    "residency_scope": "confirmed_open",
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "Fee waiver deadline Feb 1; Early Decision deadline Mar 1; Final deadline May 1 (rolling admission; need-based scholarships available).",
+    "location_name": "Georgetown University",
+    "location_city": "Washington",
+    "location_state": "DC",
+    "location_zip": "20057",
+    "work_mode": "in_person",
+    "cost_status": "has_fee",
+    "cost_min": 3304,
+    "cost_max": 10250,
+    "cost_description": "2027 Academies range from $3,304 (1-week commuter non-medical) to $10,250 (3-week residential medical, includes housing and 19 meals/week). Need-based scholarships available.",
+    "application_deadline": "2027-05-01",
+    "program_start_date": "2027-06-13",
+    "evidence": {
+      "current_cycle": {
+        "quote": "The application is now open for Hoya Summer High School Sessions",
+        "url": "https://summer.georgetown.edu/"
+      },
+      "application_deadline": {
+        "quote": "Final Deadline\u2014Academies May 1 The final deadline to submit your Academies application.",
+        "url": "https://summer.georgetown.edu/apply/"
+      },
+      "dates": {
+        "quote": "Starting Date All Starting Dates June 13, 2027 June 20, 2027 June 27, 2027 July 05, 2027 July 11, 2027 July 18, 2027 July 25, 2027",
+        "url": "https://summer.georgetown.edu/pre-college-programs/academies/academy-finder/"
+      },
+      "grade": {
+        "quote": "We consider highly motivated applicants who are current 8th graders, Freshmen, Sophomores, Juniors, or Seniors in high school at the time of submitting their application.",
+        "url": "https://summer.georgetown.edu/apply/"
+      },
+      "residency": {
+        "quote": "High school students from across the United States and around the world can experience life on Georgetown University\u2019s historic Hilltop campus in Washington, D.C.",
+        "url": "https://summer.georgetown.edu/pre-college-programs/academies/"
+      },
+      "location": {
+        "quote": "High school students from across the United States and around the world can experience life on Georgetown University\u2019s historic Hilltop campus in Washington, D.C.",
+        "url": "https://summer.georgetown.edu/pre-college-programs/academies/"
+      },
+      "schedule": {
+        "quote": "The application is now open for Hoya Summer High School Sessions",
+        "url": "https://summer.georgetown.edu/"
+      },
+      "cost": {
+        "quote": "Non-Medical Program Tuition: Residential (includes housing and 19 Meals per week): $4,038 Commuter (does not include housing or meals): $ 3,304",
+        "url": "https://summer.georgetown.edu/costs-scholarships/"
+      }
+    }
+  },
+  {
+    "title": "Georgetown University \u2014 College Prep Program 2027",
+    "organization": "Georgetown University School of Continuing Studies",
+    "description": "Five-week on-campus summer residential/commuter program at Georgetown University where rising high school students take 1-2 credit-bearing university courses alongside SAT/ACT prep and college admission seminars.",
+    "opportunity_type": "pre_college",
+    "interests": [
+      "education",
+      "government_policy",
+      "business",
+      "other"
+    ],
+    "source_url": "https://summer.georgetown.edu/programs/SHS05/college-preparatory-program/",
+    "application_url": "https://summer.georgetown.edu/apply/",
+    "source_id": "georgetown-summer-hs",
+    "min_grade": 9,
+    "max_grade": 12,
+    "residency_scope": "confirmed_open",
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "Minimum Grade Level: Current 9th grader. Residential application deadline June 1; Commuter deadline June 15; Fee Waiver deadline Feb 1.",
+    "location_name": "Georgetown University",
+    "location_city": "Washington",
+    "location_state": "DC",
+    "location_zip": "20057",
+    "work_mode": "in_person",
+    "cost_status": "has_fee",
+    "cost_min": 7452,
+    "cost_max": 12637,
+    "cost_description": "Average tuition per class $7,452, plus $2,593 housing (if residential) and $2,592 additional fees ($1,812 College Prep Fee + $780 Pre-College Fee). Scholarships available.",
+    "application_deadline": "2027-06-15",
+    "program_start_date": "2027-07-05",
+    "program_end_date": "2027-08-06",
+    "evidence": {
+      "current_cycle": {
+        "quote": "The application is now open for Hoya Summer High School Sessions",
+        "url": "https://summer.georgetown.edu/"
+      },
+      "application_deadline": {
+        "quote": "College Prep Deadlines Residential: June 1 Commuter: June 15",
+        "url": "https://summer.georgetown.edu/apply/"
+      },
+      "dates": {
+        "quote": "Start Date July 5, 2027 Minimum Grade Level Current 9th grader End Date August 6, 2027",
+        "url": "https://summer.georgetown.edu/programs/SHS05/college-preparatory-program/"
+      },
+      "grade": {
+        "quote": "Start Date July 5, 2027 Minimum Grade Level Current 9th grader End Date August 6, 2027",
+        "url": "https://summer.georgetown.edu/programs/SHS05/college-preparatory-program/"
+      },
+      "residency": {
+        "quote": "Study with students from around the world.",
+        "url": "https://summer.georgetown.edu/programs/SHS05/college-preparatory-program/"
+      },
+      "location": {
+        "quote": "Live on campus and experience college life at Georgetown.",
+        "url": "https://summer.georgetown.edu/programs/SHS05/college-preparatory-program/"
+      },
+      "schedule": {
+        "quote": "Program Dates July 5-August 6, 2027*",
+        "url": "https://summer.georgetown.edu/programs/SHS05/college-preparatory-program/"
+      },
+      "cost": {
+        "quote": "Average Tuition per Class $7,452 Housing $2,593 Additional Fees $2,592",
+        "url": "https://summer.georgetown.edu/programs/SHS05/college-preparatory-program/"
+      }
+    }
+  },
+  {
+    "title": "Georgetown University \u2014 Summer College for High School Students 2027",
+    "organization": "Georgetown University School of Continuing Studies",
+    "description": "Five-week on-campus or eight-week online credit-bearing undergraduate courses at Georgetown University for current 10th-12th grade high school students.",
+    "opportunity_type": "pre_college",
+    "interests": [
+      "education",
+      "business",
+      "government_policy",
+      "computer_science",
+      "other"
+    ],
+    "source_url": "https://summer.georgetown.edu/programs/SHS04/summer-college/",
+    "application_url": "https://summer.georgetown.edu/apply/",
+    "source_id": "georgetown-summer-hs",
+    "min_grade": 10,
+    "max_grade": 12,
+    "residency_scope": "confirmed_open",
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "Minimum Grade Level: Current 10th grader. Session deadlines vary: SC1 Residential Apr 15 / Commuter May 1; SC2 Residential Jun 1 / Commuter Jun 15; Online May 1-Jun 15.",
+    "location_name": "Georgetown University",
+    "location_city": "Washington",
+    "location_state": "DC",
+    "location_zip": "20057",
+    "work_mode": "hybrid",
+    "cost_status": "has_fee",
+    "cost_min": 7452,
+    "cost_max": 10825,
+    "cost_description": "Average tuition per class $7,452, plus $780 pre-college fee and $2,593 housing (optional on-campus residential). Scholarships available.",
+    "application_deadline": "2027-06-15",
+    "program_start_date": "2027-05-30",
+    "program_end_date": "2027-08-06",
+    "evidence": {
+      "current_cycle": {
+        "quote": "The application is now open for Hoya Summer High School Sessions",
+        "url": "https://summer.georgetown.edu/"
+      },
+      "application_deadline": {
+        "quote": "Summer College 2 Deadlines Residential: June 1 Commuter: June 15",
+        "url": "https://summer.georgetown.edu/apply/"
+      },
+      "dates": {
+        "quote": "Start Dates May 30; July 5; May 30, 2027 Minimum Grade Level Current 10th grader End Dates July 2; August 6; July 23, 2027",
+        "url": "https://summer.georgetown.edu/programs/SHS04/summer-college/"
+      },
+      "grade": {
+        "quote": "Start Dates May 30; July 5; May 30, 2027 Minimum Grade Level Current 10th grader End Dates July 2; August 6; July 23, 2027",
+        "url": "https://summer.georgetown.edu/programs/SHS04/summer-college/"
+      },
+      "residency": {
+        "quote": "Come explore your interests, meet classmates from around the world, and earn college credit\u2014all while experiencing the excitement of college life.",
+        "url": "https://summer.georgetown.edu/"
+      },
+      "location": {
+        "quote": "Choose from our approved list of five-week on-campus courses, eight-week online courses, or opt to do a combination of both.",
+        "url": "https://summer.georgetown.edu/programs/SHS04/summer-college/"
+      },
+      "schedule": {
+        "quote": "This summer, get a head start and earn college credit at Georgetown.",
+        "url": "https://summer.georgetown.edu/programs/SHS04/summer-college/"
+      },
+      "cost": {
+        "quote": "Average Tuition per Class $7,452 Housing $2,593 Additional Fees $780",
+        "url": "https://summer.georgetown.edu/programs/SHS04/summer-college/"
+      }
+    }
+  },
+  {
+    "title": "City of Alexandria Summer Youth Employment Program (SYEP) 2027",
+    "organization": "City of Alexandria Workforce Development Center",
+    "description": "Six-week paid summer job and career exploration program for City of Alexandria middle and high school youth ages 14-21 meeting income/benefits or IEP eligibility.",
+    "opportunity_type": "job",
+    "interests": [
+      "business",
+      "government_policy",
+      "education",
+      "other"
+    ],
+    "source_url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep",
+    "application_url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep",
+    "source_id": "alexandria-syep",
+    "min_age": 14,
+    "max_age": 21,
+    "citizenship_requirement": "work_authorization",
+    "residency_scope": "restricted",
+    "allowed_states": [
+      "VA"
+    ],
+    "allowed_counties": [
+      "Alexandria"
+    ],
+    "residency_notes": "Must live in the City of Alexandria, VA.",
+    "schedule_period": "summer",
+    "unstructured_requirements": [
+      "Must be in middle or high school",
+      "Family receives SNAP/Medicaid/TANF/Free-or-Reduced Lunch (household income <=130% FPL) OR student has a school IEP"
+    ],
+    "application_instructions": [
+      "Youth Smartsheet application link activates Dec 16, 2026 at 7 p.m. on the Alexandria SYEP webpage; gather ID, work authorization, Alexandria residency proof, and benefit/IEP proof"
+    ],
+    "location_name": "Alexandria Workforce Development Center / Partner Worksites",
+    "location_city": "Alexandria",
+    "location_state": "VA",
+    "location_zip": "22311",
+    "work_mode": "in_person",
+    "is_paid": true,
+    "compensation_description": "Paid summer youth wages funded directly by the City of Alexandria.",
+    "cost_status": "not_applicable",
+    "application_open_date": "2026-12-16",
+    "application_deadline": "2027-01-31",
+    "program_start_date": "2027-07-05",
+    "program_end_date": "2027-08-13",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Get ready to apply for SYEP 2027!",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "application_open_date": {
+        "quote": "Youth applications open Wednesday, December 16 at 7 p.m.",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "application_deadline": {
+        "quote": "Application Timeframe: Open Wednesday, December 16 at 7 p.m. to Sunday, January 31, 2027",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "dates": {
+        "quote": "Program Timeframe: Monday, July 5 - Friday, August 13, 2027",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "age": {
+        "quote": "Be 14 to 21 years old",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "citizenship": {
+        "quote": "Be allowed to work in the U.S.",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "residency": {
+        "quote": "Live in the City of Alexandria",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "eligibility": {
+        "quote": "Be in middle or high school",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "schedule": {
+        "quote": "Program Timeframe: Monday, July 5 - Friday, August 13, 2027",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "work_mode": {
+        "quote": "Partner With Us, Become a SYEP Worksite",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "pay": {
+        "quote": "Youth wages are paid directly by the City of Alexandria.",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "cost": {
+        "quote": "Youth wages are paid directly by the City of Alexandria.",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      },
+      "application_steps": {
+        "quote": "The application link is not active yet. It will go live on Wednesday, December 16 at 7 p.m.",
+        "url": "https://www.alexandriava.gov/workforce-development/summer-youth-employment-program-syep"
+      }
+    }
+  },
+  {
+    "title": "Scholastic Art & Writing Awards 2027 (Northern Virginia & D.C. Region)",
+    "organization": "Alliance for Young Artists & Writers / National Youth Visionaries Association",
+    "description": "National teen creative arts and writing competition administered for Northern Virginia and Washington, D.C. schools/homeschoolers in grades 7-12, with regional Gold/Silver Keys advancing to national medals and scholarships.",
+    "opportunity_type": "competition",
+    "interests": [
+      "arts_design",
+      "other"
+    ],
+    "source_url": "https://www.artandwriting.org/regions/VADC1A/details/",
+    "application_url": "https://portal.artandwriting.org/",
+    "source_id": "scholastic-art-writing-calendar",
+    "min_age": 13,
+    "min_grade": 7,
+    "max_grade": 12,
+    "residency_scope": "restricted",
+    "allowed_states": [
+      "DC",
+      "VA"
+    ],
+    "residency_notes": "Students must attend school or reside in the Northern Virginia & D.C. affiliate region (use Region Locator with school/home ZIP; Arlington Art Region VADC/VA003A and Writing-at-Large have separate regional deadlines).",
+    "work_mode": "remote",
+    "cost_status": "has_fee",
+    "cost_min": 15,
+    "cost_max": 40,
+    "cost_description": "$15 per individual work and $40 per senior portfolio (fee waivers available directly in the submission portal).",
+    "application_open_date": "2026-10-01",
+    "application_deadline": "2026-12-13",
+    "application_instructions": [
+      "Create an account at portal.artandwriting.org, connect your work to an educator, and pay $15/$40 entry fee or request a portal fee waiver"
+    ],
+    "evidence": {
+      "current_cycle": {
+        "quote": "2027 Regional Art Submission Deadline: December 13, 2026",
+        "url": "https://www.artandwriting.org/regions/VADC1A/details/"
+      },
+      "application_open_date": {
+        "quote": "October 1, 2026: The 2027 Scholastic Art & Writing Awards open for entries.",
+        "url": "https://www.artandwriting.org/awards/how-to-enter/calendar/"
+      },
+      "application_deadline": {
+        "quote": "2027 Regional Art Submission Deadline: December 13, 2026",
+        "url": "https://www.artandwriting.org/regions/VADC1A/details/"
+      },
+      "age": {
+        "quote": "To participate in the Awards, you must be a teen in grades 7\u201312, age 13 years or older as of the date of entry, attending school and residing in the United States, U.S. territories or military bases, or Canada (excluding Quebec).",
+        "url": "https://www.artandwriting.org/participation-terms/"
+      },
+      "grade": {
+        "quote": "To participate in the Awards, you must be a teen in grades 7\u201312, age 13 years or older as of the date of entry, attending school and residing in the United States, U.S. territories or military bases, or Canada (excluding Quebec).",
+        "url": "https://www.artandwriting.org/participation-terms/"
+      },
+      "residency": {
+        "quote": "To participate in the Awards, you must be a teen in grades 7\u201312, age 13 years or older as of the date of entry, attending school and residing in the United States, U.S. territories or military bases, or Canada (excluding Quebec).",
+        "url": "https://www.artandwriting.org/participation-terms/"
+      },
+      "location": {
+        "quote": "You\u2019ll need to create an account at portal.artandwriting.org to enter the Scholastic Awards.",
+        "url": "https://www.artandwriting.org/awards/how-to-enter/"
+      },
+      "cost": {
+        "quote": "Submission fees: $15 per individual work and $40 per portfolio (fee waivers available in the portal).",
+        "url": "https://www.artandwriting.org/regions/VADC1A/details/"
+      },
+      "application_steps": {
+        "quote": "You\u2019ll need to create an account at portal.artandwriting.org to enter the Scholastic Awards.",
+        "url": "https://www.artandwriting.org/awards/how-to-enter/"
+      }
+    }
+  },
+  {
+    "title": "Scholastic Art & Writing Awards 2027 (Maryland Region)",
+    "organization": "Alliance for Young Artists & Writers / Create Baltimore",
+    "description": "Maryland regional division of the 2027 Scholastic Art & Writing Awards for teens in grades 7-12 (age 13+), submitting original artwork and writing online for regional Gold/Silver Keys and national scholarship consideration.",
+    "opportunity_type": "competition",
+    "interests": [
+      "arts_design",
+      "other"
+    ],
+    "source_url": "https://www.artandwriting.org/regions/MD001A/details/",
+    "application_url": "https://portal.artandwriting.org/",
+    "source_id": "scholastic-art-writing-calendar",
+    "min_age": 13,
+    "min_grade": 7,
+    "max_grade": 12,
+    "residency_scope": "restricted",
+    "allowed_states": [
+      "MD"
+    ],
+    "residency_notes": "Students attending school or residing in the Maryland Art & Writing Region (MD001A/MD001W, verified by school or homeschool ZIP code).",
+    "work_mode": "remote",
+    "cost_status": "has_fee",
+    "cost_min": 15,
+    "cost_max": 40,
+    "cost_description": "$15 per individual entry and $40 per senior portfolio (fee waivers available directly in the portal).",
+    "application_open_date": "2026-10-01",
+    "application_deadline": "2026-12-11",
+    "application_instructions": [
+      "Create an account at portal.artandwriting.org, link your educator, and submit by Dec 11, 2026 at 5:00 p.m. (fee waivers available)"
+    ],
+    "evidence": {
+      "current_cycle": {
+        "quote": "The Scholastic Art & Writing Awards portal opens October 1, 2026. The deadline to submit work for the Maryland Region is December 11, 2026, at 5:00 p.m.",
+        "url": "https://www.artandwriting.org/regions/MD001A/details/"
+      },
+      "application_open_date": {
+        "quote": "The Scholastic Art & Writing Awards portal opens October 1, 2026.",
+        "url": "https://www.artandwriting.org/regions/MD001A/details/"
+      },
+      "application_deadline": {
+        "quote": "The deadline to submit work for the Maryland Region is December 11, 2026, at 5:00 p.m.",
+        "url": "https://www.artandwriting.org/regions/MD001A/details/"
+      },
+      "age": {
+        "quote": "To participate in the Awards, you must be a teen in grades 7\u201312, age 13 years or older as of the date of entry, attending school and residing in the United States, U.S. territories or military bases, or Canada (excluding Quebec).",
+        "url": "https://www.artandwriting.org/participation-terms/"
+      },
+      "grade": {
+        "quote": "To participate in the Awards, you must be a teen in grades 7\u201312, age 13 years or older as of the date of entry, attending school and residing in the United States, U.S. territories or military bases, or Canada (excluding Quebec).",
+        "url": "https://www.artandwriting.org/participation-terms/"
+      },
+      "residency": {
+        "quote": "To participate in the Awards, you must be a teen in grades 7\u201312, age 13 years or older as of the date of entry, attending school and residing in the United States, U.S. territories or military bases, or Canada (excluding Quebec).",
+        "url": "https://www.artandwriting.org/participation-terms/"
+      },
+      "location": {
+        "quote": "You\u2019ll need to create an account at portal.artandwriting.org to enter the Scholastic Awards.",
+        "url": "https://www.artandwriting.org/awards/how-to-enter/"
+      },
+      "cost": {
+        "quote": "Entry fees are $15 per individual entry and $40 per portfolio.",
+        "url": "https://www.artandwriting.org/awards/how-to-enter/"
+      },
+      "application_steps": {
+        "quote": "You\u2019ll need to create an account at portal.artandwriting.org to enter the Scholastic Awards.",
+        "url": "https://www.artandwriting.org/awards/how-to-enter/"
+      }
+    }
+  },
+  {
+    "title": "HCPSS Apprenticeship Maryland Program (AMP) 2026-2027",
+    "organization": "Howard County Public School System (HCPSS)",
+    "description": "Paid Career & Technical Education youth apprenticeship for Howard County high school seniors combining 450+ hours of mentored work experience, 4 high school credits, and industry classroom instruction.",
+    "opportunity_type": "apprenticeship",
+    "interests": [
+      "computer_science",
+      "electrical_engineering",
+      "business",
+      "biology_medicine",
+      "other"
+    ],
+    "source_url": "https://www.hcpss.org/apprenticeships/",
+    "application_url": "https://docs.google.com/forms/d/e/1FAIpQLSd7kHd57o0jbvkIY11tdGDfMrDnvhIg9js6VRL8ea540RY4TA/viewform",
+    "source_id": "hcpss-apprenticeship-maryland-amp",
+    "min_grade": 12,
+    "max_grade": 12,
+    "residency_scope": "restricted",
+    "allowed_states": [
+      "MD"
+    ],
+    "allowed_counties": [
+      "Howard County"
+    ],
+    "residency_notes": "Howard County Public School System (HCPSS) high school students; application form requires HCPSS login.",
+    "schedule_period": "school_year",
+    "additional_eligibility_notes": "Requires 450+ hours, 4 schedule credits, reliable transportation, and MD work permit. Left unverified: application Google Form requires HCPSS student login, FAQ March 1st deadline omits explicit year, and program/employer fee details are unconfirmed.",
+    "location_name": "Howard County Employers / HCPSS High Schools",
+    "location_city": "Ellicott City",
+    "location_state": "MD",
+    "work_mode": "in_person",
+    "is_paid": true,
+    "compensation_description": "Students earn a salary from participating local apprenticeship employers.",
+    "application_deadline": "2027-03-01",
+    "evidence": {
+      "current_cycle": {
+        "quote": "The 2026-2027 List of Open Positions and the Apprenticeship Application Form (login required) are now online.",
+        "url": "https://www.hcpss.org/apprenticeships/"
+      },
+      "application_deadline": {
+        "quote": "Students must complete the application form and provide all required documentation by March 1st.",
+        "url": "https://www.hcpss.org/apprenticeships/"
+      },
+      "grade": {
+        "quote": "Apprenticeship Maryland is a Career and Technical Education program for seniors that are interested in beginning their career pathway while still in high school.",
+        "url": "https://www.hcpss.org/apprenticeships/"
+      },
+      "residency": {
+        "quote": "HCPSS will support enrollment costs for evening school if you experience conflicts with scheduling.",
+        "url": "https://www.hcpss.org/apprenticeships/"
+      },
+      "schedule": {
+        "quote": "All currently available open positions for the 2026-2027 school year are available online.",
+        "url": "https://www.hcpss.org/apprenticeships/"
+      },
+      "location": {
+        "quote": "You\u2019ll need to have reliable transportation to get to the worksite.",
+        "url": "https://www.hcpss.org/apprenticeships/"
+      },
+      "pay": {
+        "quote": "By choosing apprenticeship, you\u2019ll gain a head start in your career, earn a salary in your chosen field, and gain hands-on experience.",
+        "url": "https://www.hcpss.org/apprenticeships/"
+      }
+    }
+  },
+  {
+    "title": "The Theatre Lab \u2014 Musical Theatre Institute for Teens (Summer 2027)",
+    "organization": "The Theatre Lab School of the Dramatic Arts",
+    "description": "Intensive four-week teen musical theatre training program in Washington, D.C. for ages 13-19 culminating in a staged musical production at Atlas Performing Arts Center.",
+    "opportunity_type": "summer_program",
+    "interests": [
+      "arts_design",
+      "other"
+    ],
+    "source_url": "https://theatrelab.org/musical-theatre-institute-for-teens/",
+    "application_url": "https://theatrelab.org/musical-theatre-institute-for-teens/",
+    "source_id": "theatre-lab-musical-theatre-teens",
+    "min_age": 13,
+    "max_age": 19,
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "Applications for 2027 open in January 2027 (deadline March 1; written essay + musical theatre audition required). Left unverified: exact Jan 2027 opening date, 2027 session dates/updated 2027 tuition ($1,550 listed on page with 2026 sessions), and residency scope are not yet published.",
+    "location_name": "The Theatre Lab Satellite Location & Atlas Performing Arts Center",
+    "location_city": "Washington",
+    "location_state": "DC",
+    "work_mode": "in_person",
+    "cost_status": "has_fee",
+    "cost_min": 1550,
+    "cost_max": 2790,
+    "cost_description": "Tuition listed as $1,550 per session ($2,790 for both sessions with 15% discount); Work Study aid and Dena Kohn Memorial full scholarships available.",
+    "application_deadline": "2027-03-01",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Applications for this year\u2019s MTIT sessions are now closed. Applications for next year\u2019s sessions will open in January 2027.",
+        "url": "https://theatrelab.org/musical-theatre-institute-for-teens/"
+      },
+      "application_deadline": {
+        "quote": "APPLICATION DEADLINE: March 1",
+        "url": "https://theatrelab.org/musical-theatre-institute-for-teens/"
+      },
+      "age": {
+        "quote": "The Theatre Lab\u2019s renowned four-week training program for ages 13-19, culminating in a full production of a challenging musical at Atlas Performing Arts Center",
+        "url": "https://theatrelab.org/musical-theatre-institute-for-teens/"
+      },
+      "schedule": {
+        "quote": "MTIT is offered in two sessions per summer.",
+        "url": "https://theatrelab.org/musical-theatre-institute-for-teens/"
+      },
+      "location": {
+        "quote": "Classes and rehearsals take place at our new satellite location at 10th and G Streets (First UCC DC). Performances will take place at Atlas Performing Arts Center, 1333 H Street, NE.",
+        "url": "https://theatrelab.org/musical-theatre-institute-for-teens/"
+      },
+      "cost": {
+        "quote": "Tuition for each session of the Musical Theatre Institute is $1,550.",
+        "url": "https://theatrelab.org/musical-theatre-institute-for-teens/"
+      }
+    }
+  },
+  {
+    "title": "Prince George's Parks \u2014 Shakespeare in the Parks Apprenticeship Program 2027",
+    "organization": "M-NCPPC Department of Parks and Recreation, Prince George's County",
+    "description": "Paid summer theatre ensemble apprenticeship for high school students ages 16+ rehearsing and touring a family-friendly Shakespeare production across Prince George's and Montgomery County parks.",
+    "opportunity_type": "apprenticeship",
+    "interests": [
+      "arts_design",
+      "other"
+    ],
+    "source_url": "https://www.pgparks.com/things-to-do/teen_preteen_programs",
+    "application_url": "https://www.pgparks.com/things-to-do/teen_preteen_programs",
+    "source_id": "pg-parks-teen-programs",
+    "min_age": 16,
+    "min_grade": 9,
+    "max_grade": 12,
+    "schedule_period": "summer",
+    "additional_eligibility_notes": "Runs May-July 2027; contact megan.merchant@pgparks.com. Left unverified: residency restrictions (Prince George's County vs Montgomery County/open) and direct online application portal URL are not confirmed on the program page.",
+    "location_name": "Prince George's & Montgomery County Parks",
+    "location_city": "Riverdale",
+    "location_state": "MD",
+    "work_mode": "in_person",
+    "is_paid": true,
+    "cost_status": "not_applicable",
+    "cost_description": "Paid high school summer ensemble apprenticeship.",
+    "application_deadline": "2027-03-01",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Apprenticeship runs May-July, 2027.",
+        "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs"
+      },
+      "application_deadline": {
+        "quote": "Deadline to apply : March 1, 2027.",
+        "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs"
+      },
+      "age": {
+        "quote": "We\u2019re seeking high school students (ages 16+) to join our summer ensemble as paid apprentices.",
+        "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs"
+      },
+      "grade": {
+        "quote": "We\u2019re seeking high school students (ages 16+) to join our summer ensemble as paid apprentices.",
+        "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs"
+      },
+      "schedule": {
+        "quote": "Apprenticeship runs May-July, 2027.",
+        "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs"
+      },
+      "location": {
+        "quote": "Rehearse and p erform in a lively production tour for family-friendly audiences in parks across Prince George\u2019s and Montgomery c ounties.",
+        "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs"
+      },
+      "pay": {
+        "quote": "We\u2019re seeking high school students (ages 16+) to join our summer ensemble as paid apprentices.",
+        "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs"
+      },
+      "cost": {
+        "quote": "We\u2019re seeking high school students (ages 16+) to join our summer ensemble as paid apprentices.",
+        "url": "https://www.pgparks.com/things-to-do/teen_preteen_programs"
+      }
+    }
+  },
+  {
+    "title": "Maryland State Archives \u2014 Volunteer/Academic Credit Internship Program",
+    "organization": "Maryland State Archives",
+    "description": "On-site archival management, historical research, digital imaging, and electronic archives internships in Annapolis or Woodlawn, MD for high school and college students seeking academic credit or service hours.",
+    "opportunity_type": "internship",
+    "interests": [
+      "government_policy",
+      "education",
+      "computer_science",
+      "other"
+    ],
+    "source_url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html",
+    "application_url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html",
+    "source_id": "md-state-archives-academic-volunteer",
+    "min_grade": 9,
+    "max_grade": 12,
+    "schedule_period": "both",
+    "additional_eligibility_notes": "Semester deadlines: Summer = April 1, Fall = July 1, Spring = December 1; submit cover letter, downloadable Volunteer Application Form, and 2 references at least 2 months before start. Left unverified: residency scope, pay status (vs credit), and cost status are not explicitly stated.",
+    "location_name": "Maryland State Archives (Annapolis or Woodlawn)",
+    "location_city": "Annapolis",
+    "location_state": "MD",
+    "work_mode": "in_person",
+    "application_deadline": "2027-04-01",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Deadlines to apply: Fall semester = July 1st Spring semester = December 1st Summer = April 1st",
+        "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html"
+      },
+      "application_deadline": {
+        "quote": "Summer = April 1st",
+        "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html"
+      },
+      "grade": {
+        "quote": "The Maryland State Archives is pleased to host high school, undergraduate or graduate level college students seeking full or part-time field studies, co-ops, academic credit, professional mentoring and/or community service hours.",
+        "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html"
+      },
+      "schedule": {
+        "quote": "Internships may be arranged throughout the academic year and as well as during the summer.",
+        "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html"
+      },
+      "location": {
+        "quote": "Applicants should be prepared for on-site work at either the Archives' Annapolis or Woodlawn facilities.",
+        "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html"
+      }
+    }
+  },
+  {
+    "title": "U.S. Senate Page Program (Sen. Mark Warner \u2014 VA)",
+    "organization": "Office of U.S. Senator Mark R. Warner",
+    "description": "Prestigious U.S. Senate Page opportunity in Washington, D.C. sponsored for Virginia high school students for the Fall or Spring semester (Fall applications due June 1; Spring due Oct 5).",
+    "opportunity_type": "internship",
+    "interests": [
+      "government_policy",
+      "education",
+      "other"
+    ],
+    "source_url": "https://www.warner.senate.gov/services/for-students/senate-page-program/",
+    "application_url": "https://www.warner.senate.gov/services/for-students/senate-page-program/",
+    "source_id": "warner-senate-page",
+    "residency_scope": "restricted",
+    "allowed_states": [
+      "VA"
+    ],
+    "residency_notes": "Sponsored by U.S. Senator Mark Warner (Virginia).",
+    "schedule_period": "school_year",
+    "additional_eligibility_notes": "Summer I and II sessions are not available through Sen. Warner's office. Left unverified: detailed age, grade (junior), GPA, citizenship, pay, and housing/cost details live on linked Senate Page requirements/FAQ subpages.",
+    "location_name": "U.S. Senate / Washington, D.C.",
+    "location_city": "Washington",
+    "location_state": "DC",
+    "work_mode": "in_person",
+    "application_deadline": "2027-06-01",
+    "evidence": {
+      "current_cycle": {
+        "quote": "Application deadlines are as follows: Session Application Due Date Fall June 1 Spring October 5 Summer I not available through this office Summer II not available through this office",
+        "url": "https://www.warner.senate.gov/services/for-students/senate-page-program/"
+      },
+      "application_deadline": {
+        "quote": "Fall June 1",
+        "url": "https://www.warner.senate.gov/services/for-students/senate-page-program/"
+      },
+      "residency": {
+        "quote": "Senator Warner enjoys the privilege to sponsor a Page and welcomes your interest in this exciting opportunity.",
+        "url": "https://www.warner.senate.gov/services/for-students/senate-page-program/"
+      },
+      "schedule": {
+        "quote": "The academic year consists of two semesters which run in the fall from early September through mid-January and, in the spring, from mid-January through mid-June.",
+        "url": "https://www.warner.senate.gov/services/for-students/senate-page-program/"
+      },
+      "location": {
+        "quote": "The Senate Page Program is administrated by the Sergeant at Arms, the Secretary of the Senate and the party secretaries.",
+        "url": "https://www.warner.senate.gov/services/for-students/senate-page-program/"
+      }
+    }
+  }
+]
