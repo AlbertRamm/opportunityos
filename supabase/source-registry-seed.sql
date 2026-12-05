@@ -2145,6 +2145,1368 @@ from jsonb_to_recordset($sources$
     "notes": "Official DC government volunteerism hub referenced by DCPS for one-time service opportunities and regional food/community volunteering.",
     "review_interval_days": 90,
     "status": "watch"
+  },
+  {
+    "id": "md-labor-youth-apprenticeship-amp",
+    "name": "Exploring Youth Apprenticeship (AMP)",
+    "owner": "Maryland Department of Labor — Office of Apprenticeship",
+    "source_url": "https://labor.maryland.gov/employment/appr/youthappr.shtml",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "apprenticeship",
+      "job",
+      "activity"
+    ],
+    "notes": "Highlights 2,000+ high school students and 1,000+ employers participating in AMP since 2016 and links to apprenticeship resources.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "md-labor-youth-apprenticeship-faqs",
+    "name": "Youth Apprenticeship FAQs (MATP)",
+    "owner": "Maryland Department of Labor (DLLR legacy host)",
+    "source_url": "https://www.dllr.state.md.us/employment/appr/youthapprfaqs.shtml",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "apprenticeship"
+    ],
+    "notes": "Covers six eligible career tracks (Environmental/Ag, Business/Finance, Construction, Health/Bio, IT, Manufacturing/Eng) and notes school systems connect candidates to employers.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "md-labor-youth-apprenticeship-videos",
+    "name": "Youth Apprenticeship Videos (County Showcases)",
+    "owner": "Maryland Department of Labor — Office of Apprenticeship",
+    "source_url": "https://labor.maryland.gov/employment/appr/youthapprvideos.shtml",
+    "source_role": "discovery_only",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "apprenticeship",
+      "activity"
+    ],
+    "notes": "Embeds video overviews for Montgomery, Frederick, Howard, Baltimore, and Washington counties plus MSDE overview.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "md-labor-maip-faqs",
+    "name": "Maryland Apprenticeship Incentive Program (MAIP) FAQs",
+    "owner": "Maryland Department of Labor — Office of Apprenticeship",
+    "source_url": "https://labor.maryland.gov/employment/appr/appr-maip-faq.shtml",
+    "source_role": "official_program",
+    "regions": [
+      "MD",
+      "Remote"
+    ],
+    "opportunity_types": [
+      "apprenticeship",
+      "job"
+    ],
+    "notes": "Confirms age 16 minimum, School to Apprenticeship (STA) eligibility, remote work permission (e.g., IT), and no MD residency rule if registered with MD Labor.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "va-doli-youth-registered-apprenticeship",
+    "name": "Youth Registered Apprenticeship (YRA) at a Glance",
+    "owner": "Virginia Department of Labor and Industry (DOLI)",
+    "source_url": "https://doli.virginia.gov/wp-content/uploads/2024/02/Youth-Registered-Apprenticeship.pdf",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "apprenticeship",
+      "activity"
+    ],
+    "notes": "Defines YRA integration of high school CTE Related Technical Instruction (RTI) with continuous On-the-Job Training (OJT) and VA child labor law.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "us-dol-apprenticeship-young-people",
+    "name": "Apprenticeship for Young People & Apprenticeship Finder",
+    "owner": "U.S. Department of Labor (Apprenticeship.gov)",
+    "source_url": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+    "source_role": "official_directory",
+    "regions": [
+      "DC",
+      "MD",
+      "VA",
+      "National"
+    ],
+    "opportunity_types": [
+      "apprenticeship"
+    ],
+    "notes": "Outlines federal Youth Registered Apprenticeship starting at age 16, dual-enrollment alignment, pre-apprenticeships, and links to Apprenticeship Finder.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "hcpss-apprenticeship-maryland-amp",
+    "name": "HCPSS Apprenticeship Maryland Program (AMP)",
+    "owner": "Howard County Public School System",
+    "source_url": "https://www.hcpss.org/apprenticeships/",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "apprenticeship",
+      "job",
+      "activity"
+    ],
+    "notes": "Details 450+ paid OJT hours, 1 year classroom instruction, March 1 deadline, and free Innovative Pathways Evening School for schedule conflicts.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "pwc-ffm-pathways2pro",
+    "name": "PWC Facilities & Fleet Management (FFM) Pathways2Pro",
+    "owner": "Prince William County Government",
+    "source_url": "https://www.pwcva.gov/department/facilities-fleet-management/internship-apprenticeship-program",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "apprenticeship",
+      "internship"
+    ],
+    "notes": "Covers FFM CareerEX 50-hour unpaid local government internship and paid skilled-trades apprenticeship ($19.41/hr starting pay eff. Feb 2026).",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "dc-doee-gzep-grip-summer",
+    "name": "DC DOEE Green Zone Environmental Program (GZEP) & GRIP",
+    "owner": "DC Department of Energy and Environment (DOEE)",
+    "source_url": "https://doee.dc.gov/summer",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "job",
+      "internship",
+      "summer_program"
+    ],
+    "notes": "Official DOEE summer hub for GZEP (youth/young adults ages 14–24) and Green Ready Internship Program (GRIP); 2026 Team Leader role ($18/hr, 35 hrs/wk) closed May 15, 2026.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "nvcc-dual-enrollment-hub",
+    "name": "NOVA Dual Enrollment Hub",
+    "owner": "Northern Virginia Community College (NVCC)",
+    "source_url": "https://www.nvcc.edu/admissions/dual-enrollment/index.html",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college"
+    ],
+    "notes": "NACEP-accredited dual enrollment hub linking Contract DE, Independent DE, CCRV E-Summer Program, and ACCESS Academy.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "nvcc-contract-dual-enrollment",
+    "name": "NOVA Contract Dual Enrollment",
+    "owner": "Northern Virginia Community College (NVCC)",
+    "source_url": "https://www.nvcc.edu/admissions/dual-enrollment/contract.html",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college"
+    ],
+    "notes": "Lists 15 participating NoVA school systems/schools where students take NOVA courses at their high school during the day without paying tuition.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "nvcc-independent-dual-enrollment",
+    "name": "NOVA Independent Dual Enrollment",
+    "owner": "Northern Virginia Community College (NVCC)",
+    "source_url": "https://www.nvcc.edu/admissions/dual-enrollment/independent.html",
+    "source_role": "official_program",
+    "regions": [
+      "VA",
+      "Remote"
+    ],
+    "opportunity_types": [
+      "pre_college"
+    ],
+    "notes": "Details taking campus or NOVA Online classes via Form 125-207 (school) or 125-208 (homeschool); placed in UCGS; student pays tuition/fees.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "nvcc-de-admission-placement",
+    "name": "NOVA Dual Enrollment Admission & Placement Criteria",
+    "owner": "Northern Virginia Community College (NVCC)",
+    "source_url": "https://www.nvcc.edu/admissions/dual-enrollment/admission-placement.html",
+    "source_role": "official_program",
+    "regions": [
+      "VA",
+      "Remote"
+    ],
+    "opportunity_types": [
+      "pre_college"
+    ],
+    "notes": "Specifies GPA (3.0+ transfer, 2.0+ CTE) and PSAT/SAT/ACT/VPT cutoffs, principal/parent permission, and references Underclassmen Guidance.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "nvcc-de-course-list",
+    "name": "NOVA Dual Enrollment Course List",
+    "owner": "Northern Virginia Community College (NVCC)",
+    "source_url": "https://www.nvcc.edu/admissions/dual-enrollment/courses.html",
+    "source_role": "official_directory",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college"
+    ],
+    "notes": "Lists approved CTE and Transferable DE courses (AUT, BIO, BUS, CHD, CHM, etc.) with credit values, placement criteria, and age/CPR rules.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "nvcc-de-form-125-207",
+    "name": "NOVA Independent DE Registration Form (125-207)",
+    "owner": "Northern Virginia Community College (NVCC)",
+    "source_url": "https://www.nvcc.edu/forms/pdf/125-207.pdf",
+    "source_role": "official_application_portal",
+    "regions": [
+      "VA",
+      "Remote"
+    ],
+    "opportunity_types": [
+      "pre_college"
+    ],
+    "notes": "Official semester registration PDF submitted to dualenrollment@nvcc.edu with transcript and scores; notes payment due upon enrollment.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "nvcc-ccrv-broad-run-hs",
+    "name": "NOVA CCRV Pathway — Broad Run HS (LCPS) 2026–2027",
+    "owner": "Northern Virginia Community College (NVCC)",
+    "source_url": "https://www.nvcc.edu/admissions/dual-enrollment/ccrv/pathways/lcps/broad-run-hs.html",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college",
+      "course"
+    ],
+    "notes": "Maps 2026–2027 UCGS blocks and NOVA Online courses for Broad Run HS under College and Career Ready Virginia (CCRV).",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "vsgc-nasa-academies",
+    "name": "VSGC NASA Academies Overview",
+    "owner": "Virginia Space Grant Consortium (ODU)",
+    "source_url": "https://vsgc.odu.edu/nasa-academies/",
+    "source_role": "official_program",
+    "regions": [
+      "MD",
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college"
+    ],
+    "notes": "Compares VSGC's three free NASA-partnered high school academies: VSCS (10th), VASTS (11th–12th), and VESSS (11th–12th).",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "vsgc-virginia-space-coast-scholars",
+    "name": "Virginia Space Coast Scholars (VSCS)",
+    "owner": "Virginia Space Grant Consortium (ODU)",
+    "source_url": "https://vsgc.odu.edu/spacecoast/",
+    "source_role": "official_application_portal",
+    "regions": [
+      "MD",
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college",
+      "course"
+    ],
+    "notes": "FREE 5-module online course on NASA Wallops/MARS missions + competitive week-long residential summer academy at NASA Wallops; open Aug 15–Oct 25.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "vsgc-vasts",
+    "name": "Virginia Aerospace Science & Technology Scholars (VASTS)",
+    "owner": "Virginia Space Grant Consortium (ODU)",
+    "source_url": "https://vsgc.odu.edu/vasts/",
+    "source_role": "official_application_portal",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college",
+      "course"
+    ],
+    "notes": "FREE 6-module online course + 6-day residential academy at NASA Langley (housing at CNU) designing a crewed Mars mission; open Aug 15–Oct 25.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "vsgc-vesss",
+    "name": "Virginia Earth System Science Scholars (VESSS)",
+    "owner": "Virginia Space Grant Consortium (ODU)",
+    "source_url": "https://vsgc.odu.edu/vesss/",
+    "source_role": "official_application_portal",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college",
+      "course"
+    ],
+    "notes": "FREE 7-module + capstone online climate/Earth science course + competitive week-long NASA Langley summer academy; open Aug 15–Oct 25.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "idea-pcs-dual-enrollment-udc-care",
+    "name": "IDEA PCS Dual Enrollment (UDC CARE & OSSE Consortium)",
+    "owner": "IDEA Public Charter School (DC)",
+    "source_url": "https://www.ideapcs.org/apps/pages/dualenrollment",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "pre_college"
+    ],
+    "notes": "Documents UDC-CC's no-cost CARE Dual Enrollment Summer Program for DC high school students (rising 10th–12th) and OSSE Dual Enrollment Consortium.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "bowie-state-summer-camps",
+    "name": "Bowie State University Summer Camps",
+    "owner": "Bowie State University",
+    "source_url": "https://bowiestate.edu/about/administration-and-governance/division-of-administration-and-finance/conference-and-event-services/summer-camps.php",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "summer_program",
+      "activity"
+    ],
+    "notes": "Offers CS camps (Apple App Design, Game Dev, Cybersecurity, AI/AI Agents), CPU Camp (males 12–17), and Bulldog Football Development Camp.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "towson-summer-youth-camps",
+    "name": "Towson University 2026 Summer Youth Camps & Institutes",
+    "owner": "Towson University",
+    "source_url": "https://www.towson.edu/news/articles/2026/summer-camps.html",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "summer_program",
+      "pre_college",
+      "activity"
+    ],
+    "notes": "Profiles 7 summer programs including FREE Teacher Scholars Summer Institute (rising 9–12, 1 TU credit + free lunch) and FREE Camp InSpECT (IEP/504 rising 1–10).",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "howard-county-youth-engagement",
+    "name": "Howard County Youth Engagement Opportunities",
+    "owner": "Howard County Government — Office of the Local Children's Board",
+    "source_url": "https://www.howardcountymd.gov/office-local-childrens-board/youth-engagement-opportunities",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Consolidates free county/nonprofit youth pathways: Workforce Development, Youth Climate Ambassador, Rec & Parks Youth Activities, and HCLS volunteering.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "hcpss-hcasc-leadership-opportunities",
+    "name": "HCASC Leadership & Volunteer Opportunities",
+    "owner": "Howard County Public School System (HCPSS)",
+    "source_url": "https://hcasc.hcpss.org/about/leadership-opportunities",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Official Howard County Association of Student Councils portal hosting student leadership and volunteer opportunity listings.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "aacvc-youth-family-volunteers",
+    "name": "AACVC Youth & Family Volunteers",
+    "owner": "Anne Arundel County Volunteer Center",
+    "source_url": "https://www.aacvc.org/YouthFamilyVolunteers",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "Explains registration, age-filtered opportunity search, and onsite service-hour verification rules for Anne Arundel youth.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "aacvc-student-opportunities",
+    "name": "AACVC Student Opportunities",
+    "owner": "Anne Arundel County Volunteer Center",
+    "source_url": "https://www.aacvc.org/apex/StudOpp6",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Lists Board of Elections student judges (17+, registered MD voter), AACPS AVID tutoring, OBI, and Arts on Stage (Annapolis/Towson).",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "aa-county-rec-parks-volunteers",
+    "name": "Anne Arundel County Recreation & Parks — Volunteers",
+    "owner": "Anne Arundel County Government",
+    "source_url": "https://www.aacounty.org/recreation-parks/volunteers",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "summer_program",
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Unpaid Summer Youth Volunteer Programs for entering 7th graders through age 15 (Summer 2027 opens Feb 2027), plus Trails & Historic Sites volunteering.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "aa-county-volunteer-hub",
+    "name": "Anne Arundel County Government Volunteer Hub",
+    "owner": "Anne Arundel County Government",
+    "source_url": "https://www.aacounty.org/services/volunteer",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "internship",
+      "volunteering"
+    ],
+    "notes": "Aggregates Emergency Management Disaster Recovery (\"all ages\"), CECS, Rec & Parks, and State's Attorney student internships/volunteers.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "fcpl-md-teen-volunteer-app",
+    "name": "FCPL Teen Volunteer Application",
+    "owner": "Frederick County Public Libraries",
+    "source_url": "https://www.fcpl.org/participate/library-volunteer",
+    "source_role": "official_application_portal",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "Online branch volunteer application welcoming teens (11+/6th grade+); excludes court-mandated community service hours.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "fcpl-md-teen-programs",
+    "name": "FCPL Teen Programs & Career Events",
+    "owner": "Frederick County Public Libraries",
+    "source_url": "https://www.fcpl.org/age-group/teen",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "internship",
+      "activity"
+    ],
+    "notes": "Lists free teen programs including RPG Club (grades 6–12), Open Art Space (grades 4–12), and \"How to Find the Perfect Summer Internship\" workshop.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "fcpl-md-teen-library-council",
+    "name": "FCPL Teen Library Council (C. Burr Artz)",
+    "owner": "Frederick County Public Libraries",
+    "source_url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Teen Library Council (ages 14–18) collaborating with teen staff on programs and displays; counts as school volunteer hours (incl. Feb 23, 2027 date).",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "ccpl-md-teen-central",
+    "name": "CCPL Teen Central",
+    "owner": "Charles County Public Library",
+    "source_url": "https://ccplonline.org/teen-central/",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Charles County Public Library teen hub hosting the Teen Volunteer inquiry/application link and teen study/reading resources.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "ccps-md-amp-spotlight",
+    "name": "CCPS Apprenticeship Maryland Program (AMP) Spotlight",
+    "owner": "Charles County Public Schools",
+    "source_url": "https://www.ccboe.com/o/elclp/article/2876556",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "apprenticeship",
+      "job",
+      "activity"
+    ],
+    "notes": "Confirms active CCPS participation in AMP across county high schools (education assistance, meter technician, HR apprentices with CCPS/county gov).",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "takoma-park-youth-resources",
+    "name": "City of Takoma Park — Youth Resources",
+    "owner": "City of Takoma Park (MD)",
+    "source_url": "https://takomaparkmd.gov/2506/YOUTH-RESOURCES",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "job"
+    ],
+    "notes": "Lists seasonal part-time city jobs (Lifeguard, Summer Camp positions), after-school programs (Difference Makers, Community CHEER), and community centers.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "rockville-science-center-volunteer",
+    "name": "Rockville Science Center — Volunteer & Teen Counselors",
+    "owner": "Rockville Science Center",
+    "source_url": "https://www.rockvillesciencecenter.org/volunteer",
+    "source_role": "official_application_portal",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "MCPS SSL partner recruiting teen volunteers and 9-week summer camp counselors (rolling review, notification by April 15; 5-day/week commitment).",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "habitat-metro-md-youth",
+    "name": "Habitat for Humanity Metro Maryland — Youth Partners",
+    "owner": "Habitat for Humanity Metro Maryland",
+    "source_url": "https://habitatmm.org/get-involved/volunteer/youth.html",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Covers high school campus chapters, advocacy/fundraising packets, and Rockville ReStore volunteering for youth 14+ accompanied by a parent/guardian.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "kid-museum-teen-volunteer",
+    "name": "KID Museum — Teen Volunteer Program",
+    "owner": "KID Museum (Bethesda, MD)",
+    "source_url": "https://kid-museum.org/getinvolved/volunteer/",
+    "source_role": "official_application_portal",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "High school students support Sunday Open Explore in downtown Bethesda and Summer Camps via application, group interview, and onsite training.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "arc-montgomery-county-volunteers",
+    "name": "The Arc Montgomery County — Volunteer Opportunities",
+    "owner": "The Arc Montgomery County",
+    "source_url": "https://thearcmontgomerycounty.org/how-to-help/volunteer/overview-volunteers.html",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "internship",
+      "volunteering"
+    ],
+    "notes": "Offers peer engagement in \"After All\" summer/after-school program, internships, advocacy, buddy/pen pal programs, and skill sharing.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "moco-vc-small-things-matter",
+    "name": "Montgomery County Volunteer Center — Small Things Matter",
+    "owner": "Montgomery County Volunteer Center (Galaxy Digital)",
+    "source_url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "Ongoing food-packing shifts in Takoma Park (201 Ethan Allen Ave; 3:30–5:30pm and 7:30–10:30am) with onsite MCPS SSL form signing.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "meals-on-wheels-central-md-tap",
+    "name": "Meals on Wheels of Central MD — Teen Ambassador Program (TAP)",
+    "owner": "Meals on Wheels of Central Maryland",
+    "source_url": "https://mealsonwheelsmd.org/volunteer/teen-opportunities/",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "summer_program",
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Two-week summer Mon–Fri (9am–2:30pm) meal-packing + seminars + advocacy project earning 20+ service hours and solo-volunteer eligibility.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "md-dnr-student-internships",
+    "name": "Maryland DNR — Student Internships",
+    "owner": "Maryland Department of Natural Resources",
+    "source_url": "https://dnr.maryland.gov/Pages/internships.aspx",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "internship",
+      "volunteering"
+    ],
+    "notes": "Full/part-time paid and volunteer internships across Coastal, Fisheries, and Outdoor Rec divisions; requires state app, resume, 2 recs, transcript (2.5+ GPA).",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "md-state-archives-internships",
+    "name": "Maryland State Archives — Internship Program",
+    "owner": "Maryland State Archives",
+    "source_url": "https://msa.maryland.gov/msa/educ/html/interns.html",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "internship"
+    ],
+    "notes": "Lists Year-Round Unpaid Volunteer and Academic Credit Internships alongside Summer Internship Program and records processing tracks.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "md-state-archives-academic-volunteer",
+    "name": "Maryland State Archives — Volunteer/Academic Credit App",
+    "owner": "Maryland State Archives",
+    "source_url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html",
+    "source_role": "official_application_portal",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "internship",
+      "volunteering"
+    ],
+    "notes": "Sets semester deadlines (Fall Jul 1, Spring Dec 1, Summer Apr 1) requiring cover letter, Volunteer Application Form, and 2 references ≥2 months prior.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "md-state-archives-all-interns",
+    "name": "Maryland State Archives — All-Discipline Internships",
+    "owner": "Maryland State Archives",
+    "source_url": "https://msa.maryland.gov/msa/educ/interns/html/allinterns.html",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "internship"
+    ],
+    "notes": "Encourages non-history students including computer science fields to apply with letter of intent, availability, and Volunteer Application Form.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "lcpl-teen-volunteer-application",
+    "name": "LCPL Teen Volunteer Online Application",
+    "owner": "Loudoun County Public Library",
+    "source_url": "https://library.loudoun.gov/Forms/Volunteer/Adult-or-Teen-Application",
+    "source_role": "official_application_portal",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "Direct LCPL Teen Volunteer Online Application on library.loudoun.gov (distinct from loudoun.gov Wave 1 domain).",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "lcpl-teens-hub",
+    "name": "LCPL Teens Hub",
+    "owner": "Loudoun County Public Library",
+    "source_url": "https://library.loudoun.gov/teens",
+    "source_role": "official_directory",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Dedicated LCPL teen resources and programming portal on library.loudoun.gov.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "lcpl-cascades-teen-volunteer-dropin",
+    "name": "LCPL Cascades — Teen Volunteer Drop-In Calendar",
+    "owner": "Loudoun County Public Library",
+    "source_url": "https://loudoun.libnet.info/event/17076158",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Official LibNet listing for recurring Teen Volunteer Drop-In sessions (Dec 3, 2026 & Jan 7, 2027, 6–8pm) plus D&D Club and After Hours Teen Center.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "pwpl-student-volunteers",
+    "name": "Prince William Public Libraries — Student Volunteers (13+)",
+    "owner": "Prince William County Government / PWPL",
+    "source_url": "https://www.pwcva.gov/department/library/volunteer-and-internship-opportunities",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "Directs students aged 13+ to apply at their preferred PWPL branch; clarifies formal internships require enrollment in an ALA-accredited graduate program.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "pwc-kids-teen-pathways",
+    "name": "PWC Kids — Teen Pathways & Youth Advisory Council",
+    "owner": "PWC Kids",
+    "source_url": "https://pwckids.org/pillar/teen-pathways/",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "internship",
+      "scholarship",
+      "activity"
+    ],
+    "notes": "Offers skilled-trades/college navigation, employer internships, training scholarships, and a Youth Advisory Council (grades 9–12; 2026–27 closed Sep 18, 2026).",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "dc-dpr-teens-programs-hub",
+    "name": "DC DPR Teens Programs Hub",
+    "owner": "DC Department of Parks and Recreation (DPR)",
+    "source_url": "https://dpr.dc.gov/page/teens-programs",
+    "source_role": "official_directory",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "activity"
+    ],
+    "notes": "Overview of DPR teen programming across Aquatics (13–18), Environment (gardens/geocaching), Personal Enrichment, and Teen Sports at DC rec centers.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "dc-dpr-teens-personal-enrichment",
+    "name": "DC DPR Teens Personal Enrichment",
+    "owner": "DC Department of Parks and Recreation (DPR)",
+    "source_url": "https://dpr.dc.gov/page/teens-personal-enrichment",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "activity"
+    ],
+    "notes": "Links to DPR Registration Portal for Supreme Teen Club, Roving Leaders, Young Men Future Leaders, and Young Ladies on the Rise.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "dc-dpr-supreme-teen-clubs",
+    "name": "DC DPR Supreme Teen Clubs",
+    "owner": "DC Department of Parks and Recreation (DPR)",
+    "source_url": "https://dpr.dc.gov/service/supreme-teen-clubs",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "activity"
+    ],
+    "notes": "Issue-advocacy and civic dialogue clubs for DC youth across DPR centers with direct phone contact (202-671-0451).",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "nara-dc-metro-volunteering",
+    "name": "National Archives DC Metro Volunteering",
+    "owner": "National Archives and Records Administration (NARA)",
+    "source_url": "https://www.archives.gov/careers/volunteering/dc-metro",
+    "source_role": "official_program",
+    "regions": [
+      "DC",
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Covers volunteer roles at the National Archives Museum (DC) and College Park (MD): Special Events, K–12 Education, Gallery Spotlighting, Program Support.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "nara-museum-dc-volunteering",
+    "name": "National Archives Museum DC Volunteering",
+    "owner": "National Archives and Records Administration (NARA)",
+    "source_url": "https://www.archives.gov/careers/volunteering/dc-metro/dc",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "DC museum volunteer page detailing Discovery Carts, Family Days, K–12 education support, and application launch link.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "nara-dc-metro-volunteer-requirements",
+    "name": "National Archives DC Metro Volunteer Requirements",
+    "owner": "National Archives and Records Administration (NARA)",
+    "source_url": "https://www.archives.gov/careers/volunteering/dc-metro/requirements.html",
+    "source_role": "official_program",
+    "regions": [
+      "DC",
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "Sets age 16+ floor and 100 hrs/year for 2 years commitment, explicitly granting an exception for students volunteering high hours in a shorter term.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "nps-choh-volunteer",
+    "name": "NPS C&O Canal NHP — Volunteer Opportunities",
+    "owner": "U.S. National Park Service",
+    "source_url": "https://www.nps.gov/choh/getinvolved/volunteer.htm",
+    "source_role": "official_program",
+    "regions": [
+      "DC",
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Lists C&O Canal programs from Georgetown to Cumberland: Billy Goat Trail Stewards, Canal Stewards, Bike Patrol, Level Walkers, Visitor Services.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "nps-choh-kids-youth",
+    "name": "NPS C&O Canal NHP — Kids & Youth Hub",
+    "owner": "U.S. National Park Service",
+    "source_url": "https://www.nps.gov/choh/learn/kidsyouth/main.htm",
+    "source_role": "official_directory",
+    "regions": [
+      "DC",
+      "MD"
+    ],
+    "opportunity_types": [
+      "internship"
+    ],
+    "notes": "C&O Canal youth hub linking to Junior Ranger, Park Exploration, Online Discovery, and park Internships.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "co-canal-trust-volunteer",
+    "name": "C&O Canal Trust — Volunteer Programs",
+    "owner": "C&O Canal Trust",
+    "source_url": "https://www.canaltrust.org/philanthropic/volunteer-programs/",
+    "source_role": "official_program",
+    "regions": [
+      "DC",
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Official park partner running Canal Community Days, Canal Stewards (adopted park sections), and Quartermasters, with volunteer request form.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "potomac-conservancy-stewards",
+    "name": "Potomac Conservancy — Potomac Stewards",
+    "owner": "Potomac Conservancy",
+    "source_url": "https://potomac.org/canal-stewards",
+    "source_role": "official_program",
+    "regions": [
+      "DC",
+      "MD",
+      "VA"
+    ],
+    "opportunity_types": [
+      "volunteering",
+      "activity"
+    ],
+    "notes": "Monthly outdoor stewardship events plus four annual National Days of Service (MLK Day Jan, Watershed Cleanup Apr, Trails Day Jun, Public Lands Day Sep).",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "trust-national-mall-youth-ambassador",
+    "name": "Trust for the National Mall — Youth Ambassador Program",
+    "owner": "Trust for the National Mall",
+    "source_url": "https://nationalmall.org/content/youth-ambassador-program",
+    "source_role": "official_program",
+    "regions": [
+      "DC",
+      "National"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "Structured 60-hour / 12-week National Mall service/internship program covering visitor engagement, training materials, and social/newsletter content.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "folger-secondary-shakespeare-festival",
+    "name": "Folger Secondary School Shakespeare Festival",
+    "owner": "Folger Shakespeare Library",
+    "source_url": "https://www.folger.edu/teach/student-programs/secondary-school-shakespeare-festival/",
+    "source_role": "official_program",
+    "regions": [
+      "DC",
+      "MD",
+      "VA"
+    ],
+    "opportunity_types": [
+      "activity"
+    ],
+    "notes": "FREE non-competitive festival where school/drama/homeschool groups (2–60+ students) perform 15-minute Shakespeare scenes on the Folger stage; bus support available.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "stc-youth-teen-classes",
+    "name": "Shakespeare Theatre Company — Youth & Teen Classes 26/27",
+    "owner": "Shakespeare Theatre Company",
+    "source_url": "https://www.shakespearetheatre.org/events/youth-teen-classes-26-27/",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "pre_college",
+      "course",
+      "activity"
+    ],
+    "notes": "Winter 2027 six-week Saturday classes (Jan 23–Mar 6, $259) including Classical Monologues for College Auditions (ages 14–17); need-based scholarships available.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "theatre-lab-musical-theatre-teens",
+    "name": "The Theatre Lab — Musical Theatre Institute for Teens",
+    "owner": "The Theatre Lab School of the Dramatic Arts",
+    "source_url": "https://theatrelab.org/musical-theatre-institute-for-teens/",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "course",
+      "activity"
+    ],
+    "notes": "Selective summer musical theatre production intensive (two 4-week sessions, $1,550/session, dual-session discount); 2027 apps open Jan 2027 (Mar 1 deadline).",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "sitar-arts-afterschool-drama",
+    "name": "Sitar Arts Center — Afterschool Drama & Summer Musical",
+    "owner": "Sitar Arts Center",
+    "source_url": "https://www.sitarartscenter.org/programs/arts-afterschool/drama/",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "course",
+      "activity"
+    ],
+    "notes": "Year-round afterschool classes (Acting, Playwriting w/ YPT, Musical Theater, Recording Engineering/Sound Design) and 6-week summer musical.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "826dc-free-youth-writing-programs",
+    "name": "826DC — Free Youth Writing & Publishing Programs",
+    "owner": "826DC",
+    "source_url": "https://826dc.org/programs/",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "activity"
+    ],
+    "notes": "Free year-round After-School Writing Lab, Writing Workshops, Field Trips, and Young Authors' Book Project at 826DC and partner DC schools.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "826dc-get-involved",
+    "name": "826DC — Get Involved (Volunteer, Internships & Ambassadors)",
+    "owner": "826DC",
+    "source_url": "https://826dc.org/get-involved/",
+    "source_role": "official_program",
+    "regions": [
+      "DC"
+    ],
+    "opportunity_types": [
+      "internship",
+      "volunteering"
+    ],
+    "notes": "Entry point for 826DC tutoring/program volunteers, internships, and low-commitment Ambassador outreach.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "usna-stem-outreach",
+    "name": "U.S. Naval Academy STEM Outreach & Programs",
+    "owner": "U.S. Naval Academy (USNA)",
+    "source_url": "https://www.usna.edu/STEM/outreach.php",
+    "source_role": "official_program",
+    "regions": [
+      "MD",
+      "DC",
+      "VA"
+    ],
+    "opportunity_types": [
+      "summer_program",
+      "activity",
+      "pre_college"
+    ],
+    "notes": "USNA STEM Center outreach portal covering Summer STEM, SeaPerch robotics, and regional student events.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "vt-upwards-k12-outreach",
+    "name": "Virginia Tech UPWARDS High School Summer Camp",
+    "owner": "Virginia Tech (ECE / UPWARDS)",
+    "source_url": "https://upwards.ece.vt.edu/k-12-outreach.html",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "summer_program",
+      "pre_college",
+      "research"
+    ],
+    "notes": "Two-week residential summer camp at Virginia Tech Blacksburg focused on semiconductor fabrication and electronics.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "vt-dc-area-summer-stem",
+    "name": "Virginia Tech DC Area Summer STEM Programs for High School Students",
+    "owner": "Virginia Tech (Greater Washington, D.C. Metro)",
+    "source_url": "https://stem.dcarea.vt.edu/programs-and-services/k-12-stem-pathways/STEM-programs/summer-stem-programs-for-high-school-students.html",
+    "source_role": "official_program",
+    "regions": [
+      "VA",
+      "DC",
+      "MD"
+    ],
+    "opportunity_types": [
+      "summer_program",
+      "course",
+      "activity"
+    ],
+    "notes": "Alexandria Academic Building One hands-on high school STEM summer programs (drones, flight science, sensors, coding, engineering); registration opening soon.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "vt-trio-upward-bound",
+    "name": "Virginia Tech TRIO Upward Bound Programs",
+    "owner": "Virginia Tech TRIO Programs",
+    "source_url": "https://trioprograms.vt.edu/upwardbound.html",
+    "source_role": "official_program",
+    "regions": [
+      "VA"
+    ],
+    "opportunity_types": [
+      "pre_college",
+      "summer_program",
+      "activity"
+    ],
+    "notes": "Free year-round tutoring, college prep workshops, 1-on-1 mentorship, stipend, and summer residential component for eligible high schoolers.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "uva-summer-high-school-students",
+    "name": "UVA Summer Session for High School Students (UVA Advance & Courses)",
+    "owner": "University of Virginia (UVA)",
+    "source_url": "https://summer.virginia.edu/for-high-school-students",
+    "source_role": "official_program",
+    "regions": [
+      "VA",
+      "Remote"
+    ],
+    "opportunity_types": [
+      "pre_college",
+      "summer_program",
+      "course"
+    ],
+    "notes": "Four-week UVA Advance residential program and visiting undergraduate Summer Courses (1000/2000-level) for rising juniors and seniors.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "mcpl-teen-volunteer-info-session",
+    "name": "MCPL Teen Volunteer Information Session (Quince Orchard / LibNet)",
+    "owner": "Montgomery County Public Libraries (MCPL)",
+    "source_url": "https://mcpl.libnet.info/event/17475268",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "volunteering"
+    ],
+    "notes": "MCPL LibNet volunteer info session listing school-year roles, application packet process, and 1 SSL hour for attendance; monitor LibNet for upcoming sessions.",
+    "review_interval_days": 30,
+    "status": "watch"
+  },
+  {
+    "id": "aacpl-teens-hub",
+    "name": "Anne Arundel County Public Library — Teens Hub (Ages 11+)",
+    "owner": "Anne Arundel County Public Library (AACPL)",
+    "source_url": "https://www.aacpl.net/teens",
+    "source_role": "official_directory",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "activity",
+      "volunteering",
+      "course"
+    ],
+    "notes": "Official AACPL Teens portal with Teens (Ages 11+) event calendar, Club 1117 Review Crew, and branch teen programs.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "rockville-teens-adventure-sports",
+    "name": "City of Rockville — Teens and Adventure Sports",
+    "owner": "City of Rockville (MD)",
+    "source_url": "https://www.rockvillemd.gov/services/teens-and-adventure-sports/",
+    "source_role": "official_program",
+    "regions": [
+      "MD"
+    ],
+    "opportunity_types": [
+      "activity",
+      "summer_program"
+    ],
+    "notes": "Year-round municipal teen activities, Teens on the Go (ages 11-16), outdoor adventure sports, and skate programs.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "umd-terp-young-scholars",
+    "name": "UMD Terp Young Scholars (Summer 2027 Pre-College)",
+    "owner": "University of Maryland (UMD Extended Studies)",
+    "source_url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars",
+    "source_role": "official_program",
+    "regions": [
+      "MD",
+      "Remote"
+    ],
+    "opportunity_types": [
+      "pre_college",
+      "summer_program",
+      "course"
+    ],
+    "notes": "Three-week summer pre-college program (July 12-30, 2027) where rising 10th-12th graders earn 3 UMD university credits.",
+    "review_interval_days": 180,
+    "status": "watch"
+  },
+  {
+    "id": "congressional-award-program",
+    "name": "The Congressional Award (Youth Ages 14-24)",
+    "owner": "The Congressional Award Foundation (U.S. Congress)",
+    "source_url": "https://congressionalaward.org/the-program/",
+    "source_role": "official_program",
+    "regions": [
+      "National",
+      "DC",
+      "MD",
+      "VA"
+    ],
+    "opportunity_types": [
+      "activity",
+      "volunteering",
+      "competition"
+    ],
+    "notes": "Official non-competitive U.S. Congress youth award across Voluntary Public Service, Personal Development, Physical Fitness, and Expedition/Exploration.",
+    "review_interval_days": 365,
+    "status": "watch"
+  },
+  {
+    "id": "zooniverse-citizen-science-projects",
+    "name": "Zooniverse Citizen Science Research Projects",
+    "owner": "Zooniverse",
+    "source_url": "https://www.zooniverse.org/projects",
+    "source_role": "official_directory",
+    "regions": [
+      "Remote",
+      "National"
+    ],
+    "opportunity_types": [
+      "research",
+      "volunteering"
+    ],
+    "notes": "Free online people-powered research platform where students contribute to real astronomy, biology, climate, and history datasets.",
+    "review_interval_days": 90,
+    "status": "watch"
+  },
+  {
+    "id": "nsda-student-speech-debate",
+    "name": "National Speech & Debate Association — Student Opportunities",
+    "owner": "National Speech & Debate Association (NSDA)",
+    "source_url": "https://www.speechanddebate.org/students/",
+    "source_role": "official_sponsor",
+    "regions": [
+      "National",
+      "Remote"
+    ],
+    "opportunity_types": [
+      "competition",
+      "scholarship",
+      "activity"
+    ],
+    "notes": "Official hub for high school speech and debate competitions, USA Debate, Honor Society, and student scholarships.",
+    "review_interval_days": 365,
+    "status": "watch"
   }
 ]
 $sources$::jsonb) as x(

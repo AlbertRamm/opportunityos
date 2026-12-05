@@ -71,12 +71,12 @@ describe("parseSourceRegistryJson", () => {
     expect(res.items[3].errors.some((e) => e.includes("canonical URL"))).toBe(true);
   });
 
-  it("validates the committed 121-source data/sources/dmv.json cleanly", () => {
+  it("validates the committed 200-source data/sources/dmv.json cleanly", () => {
     const raw = readFileSync("data/sources/dmv.json", "utf8");
     const res = parseSourceRegistryJson(raw);
     expect(res.ok).toBe(true);
     if (!res.ok) return;
-    expect(res.items).toHaveLength(121);
+    expect(res.items).toHaveLength(200);
     expect(res.items.every((item) => item.errors.length === 0 && item.row !== null)).toBe(true);
   });
 });

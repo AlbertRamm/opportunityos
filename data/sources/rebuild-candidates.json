@@ -3,38 +3,37 @@
   "updated_at": "2026-12-05",
   "report_url": "https://gemini.google.com/app/9f38b1c2d936567d",
   "summary": {
-    "checked_total": 151,
-    "qualified_count": 121,
-    "unresolved_count": 10,
-    "rejected_count": 20,
-    "useful_reject_count": 10,
-    "unique_qualified_sponsors": 94,
+    "checked_total": 248,
+    "qualified_count": 200,
+    "unresolved_count": 43,
+    "rejected_count": 21,
+    "unique_qualified_sponsors": 148,
     "by_region": {
-      "DC": 53,
-      "VA": 49,
-      "MD": 51,
-      "Remote": 22,
-      "National": 23
+      "DC": 76,
+      "VA": 76,
+      "MD": 97,
+      "Remote": 30,
+      "National": 28
     },
     "by_type": {
-      "job": 20,
-      "summer_program": 41,
-      "internship": 36,
-      "volunteering": 56,
-      "course": 14,
-      "competition": 20,
-      "activity": 26,
-      "pre_college": 8,
-      "apprenticeship": 4,
-      "research": 12,
-      "scholarship": 12
+      "job": 26,
+      "summer_program": 53,
+      "internship": 48,
+      "volunteering": 89,
+      "course": 25,
+      "competition": 22,
+      "activity": 65,
+      "pre_college": 27,
+      "apprenticeship": 13,
+      "research": 14,
+      "scholarship": 14
     },
     "by_source_role": {
-      "official_application_portal": 6,
-      "official_program": 76,
-      "official_sponsor": 4,
-      "official_directory": 29,
-      "discovery_only": 6
+      "official_application_portal": 15,
+      "official_program": 129,
+      "official_sponsor": 5,
+      "official_directory": 44,
+      "discovery_only": 7
     }
   },
   "qualified": [
@@ -3025,6 +3024,1921 @@
       "checked_on": "2026-12-05",
       "origin_wave": "Additional (Serve DC)",
       "evidence_note": "HTTP 200 (canonical redirect from serve.dc.gov/). Confirms live Serve DC Volunteer Opportunities routing."
+    },
+    {
+      "verdict": "PASS",
+      "id": "md-labor-youth-apprenticeship-amp",
+      "name": "Exploring Youth Apprenticeship (AMP)",
+      "owner": "Maryland Department of Labor — Office of Apprenticeship",
+      "url": "https://labor.maryland.gov/employment/appr/youthappr.shtml",
+      "canonical_url": "https://labor.maryland.gov/employment/appr/youthappr.shtml",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "apprenticeship",
+        "job",
+        "activity"
+      ],
+      "audience": "High school students (ages 16+ for Registered Apprenticeship)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Highlights 2,000+ high school students and 1,000+ employers participating in AMP since 2016 and links to apprenticeship resources.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States Registered Apprenticeship engages youth as early as age 16 and notes AMP scale since 2016; specific open student roles, grade 9–10 rules, and wages are not listed.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "md-labor-youth-apprenticeship-faqs",
+      "name": "Youth Apprenticeship FAQs (MATP)",
+      "owner": "Maryland Department of Labor (DLLR legacy host)",
+      "url": "https://www.dllr.state.md.us/employment/appr/youthapprfaqs.shtml",
+      "canonical_url": "https://www.labor.maryland.gov/employment/appr/youthapprfaqs.shtml",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "apprenticeship"
+      ],
+      "audience": "High school students in participating MD districts; employers",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Covers six eligible career tracks (Environmental/Ag, Business/Finance, Construction, Health/Bio, IT, Manufacturing/Eng) and notes school systems connect candidates to employers.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists six industry tracks and employer rules; exact grade eligibility, wages, and local openings are not stated (the labor.maryland.gov mirror truncated mid-sentence).",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "md-labor-youth-apprenticeship-videos",
+      "name": "Youth Apprenticeship Videos (County Showcases)",
+      "owner": "Maryland Department of Labor — Office of Apprenticeship",
+      "url": "https://labor.maryland.gov/employment/appr/youthapprvideos.shtml",
+      "canonical_url": "https://labor.maryland.gov/employment/appr/youthapprvideos.shtml",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "apprenticeship",
+        "activity"
+      ],
+      "audience": "Maryland high school students & families",
+      "source_role": "discovery_only",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Embeds video overviews for Montgomery, Frederick, Howard, Baltimore, and Washington counties plus MSDE overview.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Hosts embedded overview videos for MCPS, FCPS, HCPSS, and MSDE; contains no direct application links, dates, grades, or wage figures.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "md-labor-maip-faqs",
+      "name": "Maryland Apprenticeship Incentive Program (MAIP) FAQs",
+      "owner": "Maryland Department of Labor — Office of Apprenticeship",
+      "url": "https://labor.maryland.gov/employment/appr/appr-maip-faq.shtml",
+      "canonical_url": "https://labor.maryland.gov/employment/appr/appr-maip-faq.shtml",
+      "region": [
+        "MD",
+        "Remote"
+      ],
+      "types": [
+        "apprenticeship",
+        "job"
+      ],
+      "audience": "High School Level Registered Apprentices (ages 16+); sponsors",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Confirms age 16 minimum, School to Apprenticeship (STA) eligibility, remote work permission (e.g., IT), and no MD residency rule if registered with MD Labor.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Grant FAQ confirming age 16 minimum, remote work eligibility, and no state residency requirement; does not list open vacancies or student wages.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "va-doli-youth-registered-apprenticeship",
+      "name": "Youth Registered Apprenticeship (YRA) at a Glance",
+      "owner": "Virginia Department of Labor and Industry (DOLI)",
+      "url": "https://doli.virginia.gov/wp-content/uploads/2024/02/Youth-Registered-Apprenticeship.pdf",
+      "canonical_url": "https://doli.virginia.gov/wp-content/uploads/2024/02/Youth-Registered-Apprenticeship.pdf",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "apprenticeship",
+        "activity"
+      ],
+      "audience": "Suggested grades 11–12 (Virginia CTE students)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Defines YRA integration of high school CTE Related Technical Instruction (RTI) with continuous On-the-Job Training (OJT) and VA child labor law.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Feb 2024 PDF specifies suggested grades 11–12 (excluding 9–10) and 280+ continuous OJT hours rule; lacks active NoVA employer openings or pay details.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "us-dol-apprenticeship-young-people",
+      "name": "Apprenticeship for Young People & Apprenticeship Finder",
+      "owner": "U.S. Department of Labor (Apprenticeship.gov)",
+      "url": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+      "canonical_url": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+      "region": [
+        "DC",
+        "MD",
+        "VA",
+        "National"
+      ],
+      "types": [
+        "apprenticeship"
+      ],
+      "audience": "Youth ages 16+ (in-school & out-of-school)",
+      "source_role": "official_directory",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Outlines federal Youth Registered Apprenticeship starting at age 16, dual-enrollment alignment, pre-apprenticeships, and links to Apprenticeship Finder.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States OJT begins at age 16 and links to Apprenticeship Finder; DMV-specific openings, pay, and grade 9–10 pre-apprenticeships require querying the linked finder.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "hcpss-apprenticeship-maryland-amp",
+      "name": "HCPSS Apprenticeship Maryland Program (AMP)",
+      "owner": "Howard County Public School System",
+      "url": "https://www.hcpss.org/apprenticeships/",
+      "canonical_url": "https://www.hcpss.org/apprenticeships/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "apprenticeship",
+        "job",
+        "activity"
+      ],
+      "audience": "HCPSS high school students (4 credits, 450+ hrs)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Details 450+ paid OJT hours, 1 year classroom instruction, March 1 deadline, and free Innovative Pathways Evening School for schedule conflicts.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists March 1 deadline, 450+ hours, 4 credits, and career paths; restricted to HCPSS students with reliable transportation; wages and grade floors not stated.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "pwc-ffm-pathways2pro",
+      "name": "PWC Facilities & Fleet Management (FFM) Pathways2Pro",
+      "owner": "Prince William County Government",
+      "url": "https://www.pwcva.gov/department/facilities-fleet-management/internship-apprenticeship-program",
+      "canonical_url": "https://www.pwcva.gov/department/facilities-fleet-management/internship-apprenticeship-program",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "apprenticeship",
+        "internship"
+      ],
+      "audience": "CareerEX (50-hr unpaid internship, age unstated); paid apprenticeship 18+ w/ diploma/GED",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Covers FFM CareerEX 50-hour unpaid local government internship and paid skilled-trades apprenticeship ($19.41/hr starting pay eff. Feb 2026).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Paid trades apprenticeship strictly requires age 18+ and HS diploma/GED; CareerEX 50-hr unpaid internship lacks explicit grade/age eligibility and deadlines.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "dc-doee-gzep-grip-summer",
+      "name": "DC DOEE Green Zone Environmental Program (GZEP) & GRIP",
+      "owner": "DC Department of Energy and Environment (DOEE)",
+      "url": "https://doee.dc.gov/summer",
+      "canonical_url": "https://doee.dc.gov/summer",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "job",
+        "internship",
+        "summer_program"
+      ],
+      "audience": "DC youth ages 14–24 (GZEP); HS seniors/young adults (Team Leaders)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official DOEE summer hub for GZEP (youth/young adults ages 14–24) and Green Ready Internship Program (GRIP); 2026 Team Leader role ($18/hr, 35 hrs/wk) closed May 15, 2026.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States 2026 applications are closed (Team Leader closed 05-15-2026 supervising ages 14–24); GRIP specifics, residency rules, and 2027 dates require subpage check.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nvcc-dual-enrollment-hub",
+      "name": "NOVA Dual Enrollment Hub",
+      "owner": "Northern Virginia Community College (NVCC)",
+      "url": "https://www.nvcc.edu/admissions/dual-enrollment/index.html",
+      "canonical_url": "https://www.nvcc.edu/admissions/dual-enrollment/index.html",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "pre_college"
+      ],
+      "audience": "High school students in NOVA service area",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "NACEP-accredited dual enrollment hub linking Contract DE, Independent DE, CCRV E-Summer Program, and ACCESS Academy.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Central navigation page linking Contract, Independent, Course List, CCRV, and ACCESS Academy; grade 9–10 rules and tuition vary by pathway.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nvcc-contract-dual-enrollment",
+      "name": "NOVA Contract Dual Enrollment",
+      "owner": "Northern Virginia Community College (NVCC)",
+      "url": "https://www.nvcc.edu/admissions/dual-enrollment/contract.html",
+      "canonical_url": "https://www.nvcc.edu/admissions/dual-enrollment/contract.html",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "pre_college"
+      ],
+      "audience": "High school students at 15 partner public/private districts",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Lists 15 participating NoVA school systems/schools where students take NOVA courses at their high school during the day without paying tuition.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States Contract DE students pay no tuition for district-covered courses and lists 15 partner schools/districts; 9th–10th eligibility depends on counselor.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nvcc-independent-dual-enrollment",
+      "name": "NOVA Independent Dual Enrollment",
+      "owner": "Northern Virginia Community College (NVCC)",
+      "url": "https://www.nvcc.edu/admissions/dual-enrollment/independent.html",
+      "canonical_url": "https://www.nvcc.edu/admissions/dual-enrollment/independent.html",
+      "region": [
+        "VA",
+        "Remote"
+      ],
+      "types": [
+        "pre_college"
+      ],
+      "audience": "Public, private, and homeschool high school students",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Details taking campus or NOVA Online classes via Form 125-207 (school) or 125-208 (homeschool); placed in UCGS; student pays tuition/fees.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Requires semester counselor/parent approval (no self-enrollment) and Windows/Mac for Honorlock exams; exact per-credit tuition requires tuition page.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nvcc-de-admission-placement",
+      "name": "NOVA Dual Enrollment Admission & Placement Criteria",
+      "owner": "Northern Virginia Community College (NVCC)",
+      "url": "https://www.nvcc.edu/admissions/dual-enrollment/admission-placement.html",
+      "canonical_url": "https://www.nvcc.edu/admissions/dual-enrollment/admission-placement.html",
+      "region": [
+        "VA",
+        "Remote"
+      ],
+      "types": [
+        "pre_college"
+      ],
+      "audience": "High school juniors/seniors (links Underclassmen Guidance)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Specifies GPA (3.0+ transfer, 2.0+ CTE) and PSAT/SAT/ACT/VPT cutoffs, principal/parent permission, and references Underclassmen Guidance.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States criteria for juniors and seniors and points to \"NOVA's Underclassmen Guidance\" for 9th–10th graders (underclassmen exceptions require opening sub-link).",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nvcc-de-course-list",
+      "name": "NOVA Dual Enrollment Course List",
+      "owner": "Northern Virginia Community College (NVCC)",
+      "url": "https://www.nvcc.edu/admissions/dual-enrollment/courses.html",
+      "canonical_url": "https://www.nvcc.edu/admissions/dual-enrollment/courses.html",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "pre_college"
+      ],
+      "audience": "Eligible high school dual enrollment students",
+      "source_role": "official_directory",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Lists approved CTE and Transferable DE courses (AUT, BIO, BUS, CHD, CHM, etc.) with credit values, placement criteria, and age/CPR rules.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Shows course-specific prerequisites (certain courses require age 16 and CPR certification); school-by-school availability and schedules are not listed.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nvcc-de-form-125-207",
+      "name": "NOVA Independent DE Registration Form (125-207)",
+      "owner": "Northern Virginia Community College (NVCC)",
+      "url": "https://www.nvcc.edu/forms/pdf/125-207.pdf",
+      "canonical_url": "https://www.nvcc.edu/forms/pdf/125-207.pdf",
+      "region": [
+        "VA",
+        "Remote"
+      ],
+      "types": [
+        "pre_college"
+      ],
+      "audience": "Current high school students",
+      "source_role": "official_application_portal",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Official semester registration PDF submitted to dualenrollment@nvcc.edu with transcript and scores; notes payment due upon enrollment.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly states tuition/fees apply to campus/online courses and high schoolers are ineligible for federal financial aid; exact due dates not printed.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nvcc-ccrv-broad-run-hs",
+      "name": "NOVA CCRV Pathway — Broad Run HS (LCPS) 2026–2027",
+      "owner": "Northern Virginia Community College (NVCC)",
+      "url": "https://www.nvcc.edu/admissions/dual-enrollment/ccrv/pathways/lcps/broad-run-hs.html",
+      "canonical_url": "https://www.nvcc.edu/admissions/dual-enrollment/ccrv/pathways/lcps/broad-run-hs.html",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "pre_college",
+        "course"
+      ],
+      "audience": "Broad Run High School (LCPS) students",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Maps 2026–2027 UCGS blocks and NOVA Online courses for Broad Run HS under College and Career Ready Virginia (CCRV).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified 2026–2027 pathway restricted to Broad Run HS (LCPS) students; serves as template for other NoVA/LCPS CCRV school pages.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "vsgc-nasa-academies",
+      "name": "VSGC NASA Academies Overview",
+      "owner": "Virginia Space Grant Consortium (ODU)",
+      "url": "https://vsgc.odu.edu/nasa-academies/",
+      "canonical_url": "https://vsgc.odu.edu/nasa-academies/",
+      "region": [
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "pre_college"
+      ],
+      "audience": "High school sophomores (VSCS), juniors & seniors (VASTS, VESSS)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Compares VSGC's three free NASA-partnered high school academies: VSCS (10th), VASTS (11th–12th), and VESSS (11th–12th).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Confirms free tuition and grade bands (10th for VSCS; 11th–12th for VASTS/VESSS); note hub lists VASTS as 7 days vs. 6 days on VASTS page.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "vsgc-virginia-space-coast-scholars",
+      "name": "Virginia Space Coast Scholars (VSCS)",
+      "owner": "Virginia Space Grant Consortium (ODU)",
+      "url": "https://vsgc.odu.edu/spacecoast/",
+      "canonical_url": "https://vsgc.odu.edu/spacecoast/",
+      "region": [
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "pre_college",
+        "course"
+      ],
+      "audience": "High school sophomores (Grade 10, min 2.7 GPA)",
+      "source_role": "official_application_portal",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "FREE 5-module online course on NASA Wallops/MARS missions + competitive week-long residential summer academy at NASA Wallops; open Aug 15–Oct 25.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly free and restricted to Grade 10 sophomores (≥2.7 GPA) residing in VA (or MD if parent is NASA Wallops civil servant/contractor); apps Aug 15–Oct 25.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "vsgc-vasts",
+      "name": "Virginia Aerospace Science & Technology Scholars (VASTS)",
+      "owner": "Virginia Space Grant Consortium (ODU)",
+      "url": "https://vsgc.odu.edu/vasts/",
+      "canonical_url": "https://vsgc.odu.edu/vasts/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "pre_college",
+        "course"
+      ],
+      "audience": "High school juniors & seniors (age 16+, min 2.7 GPA, US Citizen/PR)",
+      "source_role": "official_application_portal",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "FREE 6-module online course + 6-day residential academy at NASA Langley (housing at CNU) designing a crewed Mars mission; open Aug 15–Oct 25.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly free; restricted to VA residents in grades 11–12, age 16+, ≥2.7 GPA, US Citizen or Permanent Resident (page lists Oct 25 top / Oct 24, 2026 button); excludes 9–10.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "vsgc-vesss",
+      "name": "Virginia Earth System Science Scholars (VESSS)",
+      "owner": "Virginia Space Grant Consortium (ODU)",
+      "url": "https://vsgc.odu.edu/vesss/",
+      "canonical_url": "https://vsgc.odu.edu/vesss/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "pre_college",
+        "course"
+      ],
+      "audience": "High school juniors & seniors (min 2.7 GPA, US Citizen for summer academy)",
+      "source_role": "official_application_portal",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "FREE 7-module + capstone online climate/Earth science course + competitive week-long NASA Langley summer academy; open Aug 15–Oct 25.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly free; restricted to VA residents in grades 11–12 with ≥2.7 GPA (US citizenship required for summer academy); excludes grades 9–10.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "idea-pcs-dual-enrollment-udc-care",
+      "name": "IDEA PCS Dual Enrollment (UDC CARE & OSSE Consortium)",
+      "owner": "IDEA Public Charter School (DC)",
+      "url": "https://www.ideapcs.org/apps/pages/dualenrollment",
+      "canonical_url": "https://www.ideapcs.org/apps/pages/dualenrollment",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "pre_college"
+      ],
+      "audience": "IDEA PCS rising 10th–12th graders (min 2.5 GPA)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Documents UDC-CC's no-cost CARE Dual Enrollment Summer Program for DC high school students (rising 10th–12th) and OSSE Dual Enrollment Consortium.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists rising 10th–12th grade and ≥2.5 GPA at IDEA PCS and describes UDC CARE as free for DC HS students; non-IDEA students must confirm UDC CARE directly.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "bowie-state-summer-camps",
+      "name": "Bowie State University Summer Camps",
+      "owner": "Bowie State University",
+      "url": "https://bowiestate.edu/about/administration-and-governance/division-of-administration-and-finance/conference-and-event-services/summer-camps.php",
+      "canonical_url": "https://bowiestate.edu/about/administration-and-governance/division-of-administration-and-finance/conference-and-event-services/summer-camps.php",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "summer_program",
+        "activity"
+      ],
+      "audience": "Middle & high school students (CPU Camp males ages 12–17)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Offers CS camps (Apple App Design, Game Dev, Cybersecurity, AI/AI Agents), CPU Camp (males 12–17), and Bulldog Football Development Camp.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists MS/HS computing camps and male-only CPU Camp (ages 12–17); 2027 dates, tuition/scholarship amounts, and registration links require opening sub-links.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "towson-summer-youth-camps",
+      "name": "Towson University 2026 Summer Youth Camps & Institutes",
+      "owner": "Towson University",
+      "url": "https://www.towson.edu/news/articles/2026/summer-camps.html",
+      "canonical_url": "https://www.towson.edu/news/articles/2026/summer-camps.html",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "summer_program",
+        "pre_college",
+        "activity"
+      ],
+      "audience": "Rising 9th–12th (Teacher Scholars, FREE w/ 1 credit); Rising 1st–10th IEP/504 (Camp InSpECT, FREE); Rising 3rd–12th (Writers, $300)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Profiles 7 summer programs including FREE Teacher Scholars Summer Institute (rising 9–12, 1 TU credit + free lunch) and FREE Camp InSpECT (IEP/504 rising 1–10).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States 2026 dates, grade ranges, and costs (free for Teacher Scholars and Camp InSpECT; $300 Writers' Camp with virtual discount); 2027 schedule not yet posted.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "howard-county-youth-engagement",
+      "name": "Howard County Youth Engagement Opportunities",
+      "owner": "Howard County Government — Office of the Local Children's Board",
+      "url": "https://www.howardcountymd.gov/office-local-childrens-board/youth-engagement-opportunities",
+      "canonical_url": "https://www.howardcountymd.gov/office-local-childrens-board/youth-engagement-opportunities",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Howard County youth",
+      "source_role": "official_directory",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Consolidates free county/nonprofit youth pathways: Workforce Development, Youth Climate Ambassador, Rec & Parks Youth Activities, and HCLS volunteering.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Official Howard County hub for free youth opportunities; age ranges, deadlines, and application portals reside on linked partner pages.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "hcpss-hcasc-leadership-opportunities",
+      "name": "HCASC Leadership & Volunteer Opportunities",
+      "owner": "Howard County Public School System (HCPSS)",
+      "url": "https://hcasc.hcpss.org/about/leadership-opportunities",
+      "canonical_url": "https://hcasc.hcpss.org/about/leadership-opportunities",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "HCPSS middle & high school students",
+      "source_role": "official_directory",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Official Howard County Association of Student Councils portal hosting student leadership and volunteer opportunity listings.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HCPSS student leadership portal; specific active listings, eligibility rules, and deadlines were not displayed on the inspected page.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "aacvc-youth-family-volunteers",
+      "name": "AACVC Youth & Family Volunteers",
+      "owner": "Anne Arundel County Volunteer Center",
+      "url": "https://www.aacvc.org/YouthFamilyVolunteers",
+      "canonical_url": "https://www.aacvc.org/YouthFamilyVolunteers",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Youth ages 14+ (direct account); <14 via parent/guardian",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Explains registration, age-filtered opportunity search, and onsite service-hour verification rules for Anne Arundel youth.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States age 14+ minimum to register independently and warns AACVC only verifies hours for AACVC-managed projects.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "aacvc-student-opportunities",
+      "name": "AACVC Student Opportunities",
+      "owner": "Anne Arundel County Volunteer Center",
+      "url": "https://www.aacvc.org/apex/StudOpp6",
+      "canonical_url": "https://www.aacvc.org/apex/StudOpp6",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "High school students (17+ for Board of Elections)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Lists Board of Elections student judges (17+, registered MD voter), AACPS AVID tutoring, OBI, and Arts on Stage (Annapolis/Towson).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly requires age 17+ and MD voter registration for Board of Elections; AVID and Arts on Stage age minimums and dates require contacting listed coordinators.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "aa-county-rec-parks-volunteers",
+      "name": "Anne Arundel County Recreation & Parks — Volunteers",
+      "owner": "Anne Arundel County Government",
+      "url": "https://www.aacounty.org/recreation-parks/volunteers",
+      "canonical_url": "https://www.aacounty.org/recreation-parks/volunteers",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "summer_program",
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Rising 7th grade through age 15 (Youth Volunteer Programs)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Unpaid Summer Youth Volunteer Programs for entering 7th graders through age 15 (Summer 2027 opens Feb 2027), plus Trails & Historic Sites volunteering.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States Summer 2026 closed and Summer 2027 opens Feb 2027 for rising 7th grade through age 15; park/historic options for ages 16–18 require coordinator inquiry.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "aa-county-volunteer-hub",
+      "name": "Anne Arundel County Government Volunteer Hub",
+      "owner": "Anne Arundel County Government",
+      "url": "https://www.aacounty.org/services/volunteer",
+      "canonical_url": "https://www.aacounty.org/services/volunteer",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "volunteering"
+      ],
+      "audience": "All ages (Disaster Recovery) & students (State's Attorney)",
+      "source_role": "official_directory",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Aggregates Emergency Management Disaster Recovery (\"all ages\"), CECS, Rec & Parks, and State's Attorney student internships/volunteers.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Notes all-ages disaster recovery and State's Attorney student internships; exact HS vs. college eligibility for State's Attorney is unspecified.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "fcpl-md-teen-volunteer-app",
+      "name": "FCPL Teen Volunteer Application",
+      "owner": "Frederick County Public Libraries",
+      "url": "https://www.fcpl.org/participate/library-volunteer",
+      "canonical_url": "https://www.fcpl.org/participate/library-volunteer",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Youth ages 11+ (6th grade+, incl. teens)",
+      "source_role": "official_application_portal",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Online branch volunteer application welcoming teens (11+/6th grade+); excludes court-mandated community service hours.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly requires age 11+/6th grade+ and bars court-mandated service; available teen roles and shifts vary by branch.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "fcpl-md-teen-programs",
+      "name": "FCPL Teen Programs & Career Events",
+      "owner": "Frederick County Public Libraries",
+      "url": "https://www.fcpl.org/age-group/teen",
+      "canonical_url": "https://www.fcpl.org/age-group/teen",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "activity"
+      ],
+      "audience": "Teens (grades 6–12, ages 11–18; some events 9–18)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Lists free teen programs including RPG Club (grades 6–12), Open Art Space (grades 4–12), and \"How to Find the Perfect Summer Internship\" workshop.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Confirms free teen clubs and internship-search workshops; specific upcoming dates and seat limits update dynamically.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "fcpl-md-teen-library-council",
+      "name": "FCPL Teen Library Council (C. Burr Artz)",
+      "owner": "Frederick County Public Libraries",
+      "url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library",
+      "canonical_url": "https://www.fcpl.org/events/civic-engagement-education-enjoyment/teen-library-council-50588-c-burr-artz-public-library",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Teens ages 14–18",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Teen Library Council (ages 14–18) collaborating with teen staff on programs and displays; counts as school volunteer hours (incl. Feb 23, 2027 date).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly states ages 14–18, school volunteer hours credit, and Feb 23, 2027 5:30–6:30pm session; capacity/RSVP rules require checking linked calendar.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "ccpl-md-teen-central",
+      "name": "CCPL Teen Central",
+      "owner": "Charles County Public Library",
+      "url": "https://ccplonline.org/teen-central/",
+      "canonical_url": "https://ccplonline.org/teen-central/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Teens",
+      "source_role": "official_directory",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Charles County Public Library teen hub hosting the Teen Volunteer inquiry/application link and teen study/reading resources.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Confirms CCPL teen volunteer portal exists on Teen Central; exact age floors, duties, and branch hours require opening the linked form.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "ccps-md-amp-spotlight",
+      "name": "CCPS Apprenticeship Maryland Program (AMP) Spotlight",
+      "owner": "Charles County Public Schools",
+      "url": "https://www.ccboe.com/o/elclp/article/2876556",
+      "canonical_url": "https://www.ccboe.com/o/elclp/article/2876556",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "apprenticeship",
+        "job",
+        "activity"
+      ],
+      "audience": "Charles County Public Schools high school students",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Confirms active CCPS participation in AMP across county high schools (education assistance, meter technician, HR apprentices with CCPS/county gov).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verifies active CCPS AMP placements; does not state student application deadlines, grade eligibility, or apprentice pay rates.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "takoma-park-youth-resources",
+      "name": "City of Takoma Park — Youth Resources",
+      "owner": "City of Takoma Park (MD)",
+      "url": "https://takomaparkmd.gov/2506/YOUTH-RESOURCES",
+      "canonical_url": "https://takomaparkmd.gov/2506/YOUTH-RESOURCES",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "job"
+      ],
+      "audience": "Takoma Park youth & teens",
+      "source_role": "official_directory",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Lists seasonal part-time city jobs (Lifeguard, Summer Camp positions), after-school programs (Difference Makers, Community CHEER), and community centers.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Identifies municipal seasonal jobs and youth development programs; exact hiring age minimums, wages, residency rules, and deadlines are not listed.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "rockville-science-center-volunteer",
+      "name": "Rockville Science Center — Volunteer & Teen Counselors",
+      "owner": "Rockville Science Center",
+      "url": "https://www.rockvillesciencecenter.org/volunteer",
+      "canonical_url": "https://www.rockvillesciencecenter.org/volunteer",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Teens interested in STEM (MCPS SSL eligible)",
+      "source_role": "official_application_portal",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "MCPS SSL partner recruiting teen volunteers and 9-week summer camp counselors (rolling review, notification by April 15; 5-day/week commitment).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Confirms MCPS SSL eligibility, 2026 camp site (130 Rollins Ave, Rockville), rolling review w/ April 15 notification; exact minimum age/grade not stated.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "habitat-metro-md-youth",
+      "name": "Habitat for Humanity Metro Maryland — Youth Partners",
+      "owner": "Habitat for Humanity Metro Maryland",
+      "url": "https://habitatmm.org/get-involved/volunteer/youth.html",
+      "canonical_url": "https://habitatmm.org/get-involved/volunteer/youth.html",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Youth ages 14+ (Rockville ReStore w/ chaperone); 18+ construction",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Covers high school campus chapters, advocacy/fundraising packets, and Rockville ReStore volunteering for youth 14+ accompanied by a parent/guardian.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly restricts construction to 18+ and permits ReStore volunteering at age 14+ with parent/guardian chaperone; SSL approval details not stated.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "kid-museum-teen-volunteer",
+      "name": "KID Museum — Teen Volunteer Program",
+      "owner": "KID Museum (Bethesda, MD)",
+      "url": "https://kid-museum.org/getinvolved/volunteer/",
+      "canonical_url": "https://kid-museum.org/getinvolved/volunteer/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "High school students (Teen Volunteer track; 18+ general)",
+      "source_role": "official_application_portal",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "High school students support Sunday Open Explore in downtown Bethesda and Summer Camps via application, group interview, and onsite training.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Separates 18+ Program Volunteers from High School Teen Volunteers; shows Aug 20 application / Sept training fall cycle; exact grade/age minimum and SSL not stated.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "arc-montgomery-county-volunteers",
+      "name": "The Arc Montgomery County — Volunteer Opportunities",
+      "owner": "The Arc Montgomery County",
+      "url": "https://thearcmontgomerycounty.org/how-to-help/volunteer/overview-volunteers.html",
+      "canonical_url": "https://thearcmontgomerycounty.org/how-to-help/volunteer/overview-volunteers.html",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "volunteering"
+      ],
+      "audience": "Youth & students (14 & under need adult group leader)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Offers peer engagement in \"After All\" summer/after-school program, internships, advocacy, buddy/pen pal programs, and skill sharing.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States volunteers age 14 and under require an adult group leader; specific internship age/grade rules, schedules, and SSL verification require interest form.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "moco-vc-small-things-matter",
+      "name": "Montgomery County Volunteer Center — Small Things Matter",
+      "owner": "Montgomery County Volunteer Center (Galaxy Digital)",
+      "url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330",
+      "canonical_url": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=854330",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Teens & adults (MCPS SSL approved)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Ongoing food-packing shifts in Takoma Park (201 Ethan Allen Ave; 3:30–5:30pm and 7:30–10:30am) with onsite MCPS SSL form signing.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly confirms MCPS SSL approval and onsite form signing; first-time volunteers must email organizer; minimum unaccompanied teen age not stated.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "meals-on-wheels-central-md-tap",
+      "name": "Meals on Wheels of Central MD — Teen Ambassador Program (TAP)",
+      "owner": "Meals on Wheels of Central Maryland",
+      "url": "https://mealsonwheelsmd.org/volunteer/teen-opportunities/",
+      "canonical_url": "https://mealsonwheelsmd.org/volunteer/teen-opportunities/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "summer_program",
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Rising 9th–12th graders (paid YouthWorks limited to Baltimore City 14–21)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Two-week summer Mon–Fri (9am–2:30pm) meal-packing + seminars + advocacy project earning 20+ service hours and solo-volunteer eligibility.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly open to rising 9th–12th graders (Summer 2026 included Howard/Anne Arundel/homeschool students); unpaid TAP vs. Baltimore-only YouthWorks; 2027 dates pending.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "md-dnr-student-internships",
+      "name": "Maryland DNR — Student Internships",
+      "owner": "Maryland Department of Natural Resources",
+      "url": "https://dnr.maryland.gov/Pages/internships.aspx",
+      "canonical_url": "https://dnr.maryland.gov/Pages/internships.aspx",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "volunteering"
+      ],
+      "audience": "Enrolled high school or college students (min 2.5 GPA)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Full/part-time paid and volunteer internships across Coastal, Fisheries, and Outdoor Rec divisions; requires state app, resume, 2 recs, transcript (2.5+ GPA).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly states internships may be open to high school and/or college students with ≥2.5 GPA via jobapscloud.com/MD and Interest Form; active HS slots vary.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "md-state-archives-internships",
+      "name": "Maryland State Archives — Internship Program",
+      "owner": "Maryland State Archives",
+      "url": "https://msa.maryland.gov/msa/educ/html/interns.html",
+      "canonical_url": "https://msa.maryland.gov/msa/educ/html/interns.html",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship"
+      ],
+      "audience": "Students (Year-Round Unpaid; Summer paid is college/grad per JobAps)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Lists Year-Round Unpaid Volunteer and Academic Credit Internships alongside Summer Internship Program and records processing tracks.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Shows Year-Round Unpaid Volunteer/Academic Credit track; cross-check with JobAps shows paid summer archival intern requires college enrollment, not high school.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "md-state-archives-academic-volunteer",
+      "name": "Maryland State Archives — Volunteer/Academic Credit App",
+      "owner": "Maryland State Archives",
+      "url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html",
+      "canonical_url": "https://msa.maryland.gov/msa/main/html/academicvolunteer.html",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship",
+        "volunteering"
+      ],
+      "audience": "Students (via email w/ cover letter, form & 2 refs)",
+      "source_role": "official_application_portal",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Sets semester deadlines (Fall Jul 1, Spring Dec 1, Summer Apr 1) requiring cover letter, Volunteer Application Form, and 2 references ≥2 months prior.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States Jul 1 / Dec 1 / Apr 1 deadlines and non-guaranteed placement; exact minimum high school age or grade is not stated on this page.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "md-state-archives-all-interns",
+      "name": "Maryland State Archives — All-Discipline Internships",
+      "owner": "Maryland State Archives",
+      "url": "https://msa.maryland.gov/msa/educ/interns/html/allinterns.html",
+      "canonical_url": "https://msa.maryland.gov/msa/educ/interns/html/allinterns.html",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "internship"
+      ],
+      "audience": "Students of all disciplines (no history background required)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Encourages non-history students including computer science fields to apply with letter of intent, availability, and Volunteer Application Form.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly welcomes non-history disciplines including computer science; lacks specific grade minimums, pay details, or open project counts.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "lcpl-teen-volunteer-application",
+      "name": "LCPL Teen Volunteer Online Application",
+      "owner": "Loudoun County Public Library",
+      "url": "https://library.loudoun.gov/Forms/Volunteer/Adult-or-Teen-Application",
+      "canonical_url": "https://library.loudoun.gov/Forms/Volunteer/Adult-or-Teen-Application",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Loudoun County teens",
+      "source_role": "official_application_portal",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Direct LCPL Teen Volunteer Online Application on library.loudoun.gov (distinct from loudoun.gov Wave 1 domain).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Official LCPL portal linking to Teen Volunteer Online Application; exact minimum age, branch slots, and commitment hours were not visible on the inspected page.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "lcpl-teens-hub",
+      "name": "LCPL Teens Hub",
+      "owner": "Loudoun County Public Library",
+      "url": "https://library.loudoun.gov/teens",
+      "canonical_url": "https://library.loudoun.gov/teens",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Loudoun County teens",
+      "source_role": "official_directory",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Dedicated LCPL teen resources and programming portal on library.loudoun.gov.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Confirms LCPL teen-specific resources and programs; specific event calendars and age cutoffs require navigating sub-links.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "lcpl-cascades-teen-volunteer-dropin",
+      "name": "LCPL Cascades — Teen Volunteer Drop-In Calendar",
+      "owner": "Loudoun County Public Library",
+      "url": "https://loudoun.libnet.info/event/17076158",
+      "canonical_url": "https://loudoun.libnet.info/event/17076158",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Teens",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official LibNet listing for recurring Teen Volunteer Drop-In sessions (Dec 3, 2026 & Jan 7, 2027, 6–8pm) plus D&D Club and After Hours Teen Center.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Confirms active Dec 2026–Jan 2027 Teen Volunteer Drop-In at Cascades Library; exact age/grade limits and registration rules are not stated.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "pwpl-student-volunteers",
+      "name": "Prince William Public Libraries — Student Volunteers (13+)",
+      "owner": "Prince William County Government / PWPL",
+      "url": "https://www.pwcva.gov/department/library/volunteer-and-internship-opportunities",
+      "canonical_url": "https://www.pwcva.gov/department/library/volunteer-and-internship-opportunities",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Students ages 13+ (note: formal PWPL Internship is MLIS grad-only)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Directs students aged 13+ to apply at their preferred PWPL branch; clarifies formal internships require enrollment in an ALA-accredited graduate program.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly confirms Student Volunteers age 13+ apply at local branches, while the formal PWPL Internship Program is restricted to MLIS grad students.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "pwc-kids-teen-pathways",
+      "name": "PWC Kids — Teen Pathways & Youth Advisory Council",
+      "owner": "PWC Kids",
+      "url": "https://pwckids.org/pillar/teen-pathways/",
+      "canonical_url": "https://pwckids.org/pillar/teen-pathways/",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "internship",
+        "scholarship",
+        "activity"
+      ],
+      "audience": "Grades 9–12 (public, private, or homeschool in PWC/Manassas)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Offers skilled-trades/college navigation, employer internships, training scholarships, and a Youth Advisory Council (grades 9–12; 2026–27 closed Sep 18, 2026).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly serves grades 9–12 in PWC/Manassas; 2026–27 Youth Advisory Council deadline passed (Sep 18, 2026); 2027–28 dates and scholarship amounts not yet posted.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "dc-dpr-teens-programs-hub",
+      "name": "DC DPR Teens Programs Hub",
+      "owner": "DC Department of Parks and Recreation (DPR)",
+      "url": "https://dpr.dc.gov/page/teens-programs",
+      "canonical_url": "https://dpr.dc.gov/page/teens-programs",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "activity"
+      ],
+      "audience": "Teenagers (Aquatics ages 13–18)",
+      "source_role": "official_directory",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Overview of DPR teen programming across Aquatics (13–18), Environment (gardens/geocaching), Personal Enrichment, and Teen Sports at DC rec centers.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists four teen pillars and facility contact workflow; exact program fees, DC residency verification, and registration windows vary by site.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "dc-dpr-teens-personal-enrichment",
+      "name": "DC DPR Teens Personal Enrichment",
+      "owner": "DC Department of Parks and Recreation (DPR)",
+      "url": "https://dpr.dc.gov/page/teens-personal-enrichment",
+      "canonical_url": "https://dpr.dc.gov/page/teens-personal-enrichment",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "activity"
+      ],
+      "audience": "DC Teens (Supreme Teen Club 13–18 per DPR SplashThat)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Links to DPR Registration Portal for Supreme Teen Club, Roving Leaders, Young Men Future Leaders, and Young Ladies on the Rise.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Directs to Registration Portal; DPR SplashThat clarifies YL/YM serve ages 6–13 while Supreme Teens serves ages 13–18.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "dc-dpr-supreme-teen-clubs",
+      "name": "DC DPR Supreme Teen Clubs",
+      "owner": "DC Department of Parks and Recreation (DPR)",
+      "url": "https://dpr.dc.gov/service/supreme-teen-clubs",
+      "canonical_url": "https://dpr.dc.gov/service/supreme-teen-clubs",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "activity"
+      ],
+      "audience": "DC youth / teens (ages 13–18 per DPR SplashThat)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Issue-advocacy and civic dialogue clubs for DC youth across DPR centers with direct phone contact (202-671-0451).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Describes youth dialogue clubs; exact meeting locations and schedules require calling listed office (age 13–18 stated on DPR SplashThat).",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nara-dc-metro-volunteering",
+      "name": "National Archives DC Metro Volunteering",
+      "owner": "National Archives and Records Administration (NARA)",
+      "url": "https://www.archives.gov/careers/volunteering/dc-metro",
+      "canonical_url": "https://www.archives.gov/careers/volunteering/dc-metro",
+      "region": [
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Ages 16+ (US residents, fluent English, federal background check)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Covers volunteer roles at the National Archives Museum (DC) and College Park (MD): Special Events, K–12 Education, Gallery Spotlighting, Program Support.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly requires age 16+, US residency, federal background check, ~16-hr training, and 100 hrs/year commitment; excludes youth under 16.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nara-museum-dc-volunteering",
+      "name": "National Archives Museum DC Volunteering",
+      "owner": "National Archives and Records Administration (NARA)",
+      "url": "https://www.archives.gov/careers/volunteering/dc-metro/dc",
+      "canonical_url": "https://www.archives.gov/careers/volunteering/dc-metro/dc",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Ages 16+ (per DC Metro policy)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "DC museum volunteer page detailing Discovery Carts, Family Days, K–12 education support, and application launch link.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Details DC museum roles and links to application; age 16+ and 100-hr/year rules are governed by sister DC Metro requirements pages.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nara-dc-metro-volunteer-requirements",
+      "name": "National Archives DC Metro Volunteer Requirements",
+      "owner": "National Archives and Records Administration (NARA)",
+      "url": "https://www.archives.gov/careers/volunteering/dc-metro/requirements.html",
+      "canonical_url": "https://www.archives.gov/careers/volunteering/dc-metro/requirements.html",
+      "region": [
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Ages 16+ (student intensive-hour exception noted)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Sets age 16+ floor and 100 hrs/year for 2 years commitment, explicitly granting an exception for students volunteering high hours in a shorter term.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Confirms student scheduling exception for the 2-year/100-hr rule while maintaining strict age 16+ minimum.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nps-choh-volunteer",
+      "name": "NPS C&O Canal NHP — Volunteer Opportunities",
+      "owner": "U.S. National Park Service",
+      "url": "https://www.nps.gov/choh/getinvolved/volunteer.htm",
+      "canonical_url": "https://www.nps.gov/choh/getinvolved/volunteer.htm",
+      "region": [
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Youth & adults (links to nps.gov/volunteer & volunteer.gov)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Lists C&O Canal programs from Georgetown to Cumberland: Billy Goat Trail Stewards, Canal Stewards, Bike Patrol, Level Walkers, Visitor Services.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Shows 2026–2027 postings (Williamsport, Antietam) and ongoing steward tracks; minimum teen age and parental consent rules are not stated here.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "nps-choh-kids-youth",
+      "name": "NPS C&O Canal NHP — Kids & Youth Hub",
+      "owner": "U.S. National Park Service",
+      "url": "https://www.nps.gov/choh/learn/kidsyouth/main.htm",
+      "canonical_url": "https://www.nps.gov/choh/learn/kidsyouth/main.htm",
+      "region": [
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "internship"
+      ],
+      "audience": "Kids & youth of all ages",
+      "source_role": "official_directory",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "C&O Canal youth hub linking to Junior Ranger, Park Exploration, Online Discovery, and park Internships.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Updated Nov 19, 2025; explicitly includes an \"Internships\" section for resource-protection careers, though grade/age and pay details require opening sub-link.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "co-canal-trust-volunteer",
+      "name": "C&O Canal Trust — Volunteer Programs",
+      "owner": "C&O Canal Trust",
+      "url": "https://www.canaltrust.org/philanthropic/volunteer-programs/",
+      "canonical_url": "https://www.canaltrust.org/philanthropic/volunteer-programs/",
+      "region": [
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Community & group volunteers (Canal Community Days, Canal Stewards)",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official park partner running Canal Community Days, Canal Stewards (adopted park sections), and Quartermasters, with volunteer request form.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists ongoing stewardship and event days; minimum age for solo vs. chaperoned teen volunteers and SSL verification are not specified.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "potomac-conservancy-stewards",
+      "name": "Potomac Conservancy — Potomac Stewards",
+      "owner": "Potomac Conservancy",
+      "url": "https://potomac.org/canal-stewards",
+      "canonical_url": "https://potomac.org/canal-stewards",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "volunteering",
+        "activity"
+      ],
+      "audience": "Groups (5+), families, community volunteers",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Monthly outdoor stewardship events plus four annual National Days of Service (MLK Day Jan, Watershed Cleanup Apr, Trails Day Jun, Public Lands Day Sep).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists annual calendar of 4 signature service days and monthly Potomac Stewards; teen age minimums and SSL sign-off policies are not stated.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "trust-national-mall-youth-ambassador",
+      "name": "Trust for the National Mall — Youth Ambassador Program",
+      "owner": "Trust for the National Mall",
+      "url": "https://nationalmall.org/content/youth-ambassador-program",
+      "canonical_url": "https://nationalmall.org/content/youth-ambassador-program",
+      "region": [
+        "DC",
+        "National"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "High school juniors & seniors (60+ hrs over 12 weeks)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Structured 60-hour / 12-week National Mall service/internship program covering visitor engagement, training materials, and social/newsletter content.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly restricted to current high school juniors and seniors able to commute weekly to the National Mall for 60+ hrs over 12 weeks; excludes grades 9–10.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "folger-secondary-shakespeare-festival",
+      "name": "Folger Secondary School Shakespeare Festival",
+      "owner": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/teach/student-programs/secondary-school-shakespeare-festival/",
+      "canonical_url": "https://www.folger.edu/teach/student-programs/secondary-school-shakespeare-festival/",
+      "region": [
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "activity"
+      ],
+      "audience": "Middle & high school groups (incl. homeschool)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "FREE non-competitive festival where school/drama/homeschool groups (2–60+ students) perform 15-minute Shakespeare scenes on the Folger stage; bus support available.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly free and open to middle/high school & homeschool groups via rolling teacher application; solo students cannot apply without a group/educator.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "stc-youth-teen-classes",
+      "name": "Shakespeare Theatre Company — Youth & Teen Classes 26/27",
+      "owner": "Shakespeare Theatre Company",
+      "url": "https://www.shakespearetheatre.org/events/youth-teen-classes-26-27/",
+      "canonical_url": "https://www.shakespearetheatre.org/events/youth-teen-classes-26-27/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "pre_college",
+        "course",
+        "activity"
+      ],
+      "audience": "Ages 14–17 (Classical Monologues for College Auditions) & ages 6–11",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Winter 2027 six-week Saturday classes (Jan 23–Mar 6, $259) including Classical Monologues for College Auditions (ages 14–17); need-based scholarships available.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists Winter 2027 dates, $259 tuition, age 14–17 track, and need-based scholarship form (≥1 week prior).",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "theatre-lab-musical-theatre-teens",
+      "name": "The Theatre Lab — Musical Theatre Institute for Teens",
+      "owner": "The Theatre Lab School of the Dramatic Arts",
+      "url": "https://theatrelab.org/musical-theatre-institute-for-teens/",
+      "canonical_url": "https://theatrelab.org/musical-theatre-institute-for-teens/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "course",
+        "activity"
+      ],
+      "audience": "Teens (exact age/grade range unstated on this page; audition required)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Selective summer musical theatre production intensive (two 4-week sessions, $1,550/session, dual-session discount); 2027 apps open Jan 2027 (Mar 1 deadline).",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "States 2026 sessions closed, 2027 apps open Jan 2027 (Mar 1 deadline), and $1,550/session ($2,790 stated for both); exact age limits and financial aid not listed.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "sitar-arts-afterschool-drama",
+      "name": "Sitar Arts Center — Afterschool Drama & Summer Musical",
+      "owner": "Sitar Arts Center",
+      "url": "https://www.sitarartscenter.org/programs/arts-afterschool/drama/",
+      "canonical_url": "https://www.sitarartscenter.org/programs/arts-afterschool/drama/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "course",
+        "activity"
+      ],
+      "audience": "DC youth (80% from households ≤60% AMI per org overview)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Year-round afterschool classes (Acting, Playwriting w/ YPT, Musical Theater, Recording Engineering/Sound Design) and 6-week summer musical.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Lists drama/sound design tracks and 6-week summer musical; exact teen age bands, sliding-scale fees, and DC residency rules require checking semester schedule.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "826dc-free-youth-writing-programs",
+      "name": "826DC — Free Youth Writing & Publishing Programs",
+      "owner": "826DC",
+      "url": "https://826dc.org/programs/",
+      "canonical_url": "https://826dc.org/programs/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "activity"
+      ],
+      "audience": "DC students ages 6–18",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Free year-round After-School Writing Lab, Writing Workshops, Field Trips, and Young Authors' Book Project at 826DC and partner DC schools.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Explicitly states \"Absolutely free\" for DC students ages 6–18; specific high school workshop schedules and sign-up windows are not listed on this overview.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "826dc-get-involved",
+      "name": "826DC — Get Involved (Volunteer, Internships & Ambassadors)",
+      "owner": "826DC",
+      "url": "https://826dc.org/get-involved/",
+      "canonical_url": "https://826dc.org/get-involved/",
+      "region": [
+        "DC"
+      ],
+      "types": [
+        "internship",
+        "volunteering"
+      ],
+      "audience": "Community volunteers & interns",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Entry point for 826DC tutoring/program volunteers, internships, and low-commitment Ambassador outreach.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Links to Volunteer, Internships, and Ambassador tracks; minimum age/grade eligibility for high school volunteers vs. college interns is not specified here.",
+      "wave": 2
+    },
+    {
+      "verdict": "PASS",
+      "id": "usna-stem-outreach",
+      "name": "U.S. Naval Academy STEM Outreach & Programs",
+      "owner": "U.S. Naval Academy (USNA)",
+      "url": "https://www.usna.edu/STEM/outreach.php",
+      "canonical_url": "https://www.usna.edu/STEM/outreach.php",
+      "region": [
+        "MD",
+        "DC",
+        "VA"
+      ],
+      "types": [
+        "summer_program",
+        "activity",
+        "pre_college"
+      ],
+      "audience": "Middle and high school students (Summer STEM rising 9th-11th; regional outreach)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "USNA STEM Center outreach portal covering Summer STEM, SeaPerch robotics, and regional student events.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official USNA STEM Outreach page on 2026-12-05; exact Summer STEM session dates and fees live on linked application pages.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "vt-upwards-k12-outreach",
+      "name": "Virginia Tech UPWARDS High School Summer Camp",
+      "owner": "Virginia Tech (ECE / UPWARDS)",
+      "url": "https://upwards.ece.vt.edu/k-12-outreach.html",
+      "canonical_url": "https://upwards.ece.vt.edu/k-12-outreach.html",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "summer_program",
+        "pre_college",
+        "research"
+      ],
+      "audience": "High school students interested in microelectronics and semiconductor fabrication",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Two-week residential summer camp at Virginia Tech Blacksburg focused on semiconductor fabrication and electronics.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official Virginia Tech UPWARDS K-12 outreach page on 2026-12-05; upcoming summer cycle dates and costs require seasonal check.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "vt-dc-area-summer-stem",
+      "name": "Virginia Tech DC Area Summer STEM Programs for High School Students",
+      "owner": "Virginia Tech (Greater Washington, D.C. Metro)",
+      "url": "https://stem.dcarea.vt.edu/programs-and-services/k-12-stem-pathways/STEM-programs/summer-stem-programs-for-high-school-students.html",
+      "canonical_url": "https://stem.dcarea.vt.edu/programs-and-services/k-12-stem-pathways/STEM-programs/summer-stem-programs-for-high-school-students.html",
+      "region": [
+        "VA",
+        "DC",
+        "MD"
+      ],
+      "types": [
+        "summer_program",
+        "course",
+        "activity"
+      ],
+      "audience": "High school students in Alexandria / Greater Washington D.C. metro",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Alexandria Academic Building One hands-on high school STEM summer programs (drones, flight science, sensors, coding, engineering); registration opening soon.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official VT DC Area STEM page on 2026-12-05 stating 'REGISTRATION OPENING SOON' and Alexandria Academic Building One location.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "vt-trio-upward-bound",
+      "name": "Virginia Tech TRIO Upward Bound Programs",
+      "owner": "Virginia Tech TRIO Programs",
+      "url": "https://trioprograms.vt.edu/upwardbound.html",
+      "canonical_url": "https://trioprograms.vt.edu/upwardbound.html",
+      "region": [
+        "VA"
+      ],
+      "types": [
+        "pre_college",
+        "summer_program",
+        "activity"
+      ],
+      "audience": "Eligible high school students (free tutoring, mentorship, stipend, summer program)",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Free year-round tutoring, college prep workshops, 1-on-1 mentorship, stipend, and summer residential component for eligible high schoolers.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official VT TRIO Upward Bound page on 2026-12-05; target high-school eligibility and income/first-gen TRIO criteria require subpage check.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "uva-summer-high-school-students",
+      "name": "UVA Summer Session for High School Students (UVA Advance & Courses)",
+      "owner": "University of Virginia (UVA)",
+      "url": "https://summer.virginia.edu/for-high-school-students",
+      "canonical_url": "https://summer.virginia.edu/for-high-school-students",
+      "region": [
+        "VA",
+        "Remote"
+      ],
+      "types": [
+        "pre_college",
+        "summer_program",
+        "course"
+      ],
+      "audience": "Rising high school juniors and seniors with strong academic records",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Four-week UVA Advance residential program and visiting undergraduate Summer Courses (1000/2000-level) for rising juniors and seniors.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official UVA Summer Session page on 2026-12-05 confirming rising 11th-12th restriction; tuition and 2027 dates live on linked pages.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "mcpl-teen-volunteer-info-session",
+      "name": "MCPL Teen Volunteer Information Session (Quince Orchard / LibNet)",
+      "owner": "Montgomery County Public Libraries (MCPL)",
+      "url": "https://mcpl.libnet.info/event/17475268",
+      "canonical_url": "https://mcpl.libnet.info/event/17475268",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "volunteering"
+      ],
+      "audience": "Montgomery County teens seeking MCPL school-year volunteer roles and SSL hours",
+      "source_role": "official_program",
+      "review_cadence": "monthly",
+      "review_interval_days": 30,
+      "notes": "MCPL LibNet volunteer info session listing school-year roles, application packet process, and 1 SSL hour for attendance; monitor LibNet for upcoming sessions.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official MCPL LibNet page on 2026-12-05; Oct 3, 2026 session closed, useful anchor to monitor upcoming MCPL volunteer info sessions.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "aacpl-teens-hub",
+      "name": "Anne Arundel County Public Library — Teens Hub (Ages 11+)",
+      "owner": "Anne Arundel County Public Library (AACPL)",
+      "url": "https://www.aacpl.net/teens",
+      "canonical_url": "https://www.aacpl.net/teens",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "activity",
+        "volunteering",
+        "course"
+      ],
+      "audience": "Teens ages 11+ (including high school students)",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Official AACPL Teens portal with Teens (Ages 11+) event calendar, Club 1117 Review Crew, and branch teen programs.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official AACPL Teens page on 2026-12-05 showing active Teens (Ages 11+) event listings and Club 1117 Review Crew.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "rockville-teens-adventure-sports",
+      "name": "City of Rockville — Teens and Adventure Sports",
+      "owner": "City of Rockville (MD)",
+      "url": "https://www.rockvillemd.gov/services/teens-and-adventure-sports/",
+      "canonical_url": "https://www.rockvillemd.gov/services/teens-and-adventure-sports/",
+      "region": [
+        "MD"
+      ],
+      "types": [
+        "activity",
+        "summer_program"
+      ],
+      "audience": "Teens ages 11-16 (Teens on the Go) and local youth",
+      "source_role": "official_program",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Year-round municipal teen activities, Teens on the Go (ages 11-16), outdoor adventure sports, and skate programs.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official City of Rockville page on 2026-12-05 listing Teens on the Go (Ages 11-16) and outdoor adventure tracks.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "umd-terp-young-scholars",
+      "name": "UMD Terp Young Scholars (Summer 2027 Pre-College)",
+      "owner": "University of Maryland (UMD Extended Studies)",
+      "url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars",
+      "canonical_url": "https://exst.umd.edu/current-incoming-and-former-umd-students/terp-young-scholars",
+      "region": [
+        "MD",
+        "Remote"
+      ],
+      "types": [
+        "pre_college",
+        "summer_program",
+        "course"
+      ],
+      "audience": "High school students entering grades 10-12 and graduating seniors",
+      "source_role": "official_program",
+      "review_cadence": "semiannual",
+      "review_interval_days": 180,
+      "notes": "Three-week summer pre-college program (July 12-30, 2027) where rising 10th-12th graders earn 3 UMD university credits.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official UMD Terp Young Scholars page on 2026-12-05 explicitly posting July 12-30, 2027 dates and rising grades 10-12 eligibility.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "congressional-award-program",
+      "name": "The Congressional Award (Youth Ages 14-24)",
+      "owner": "The Congressional Award Foundation (U.S. Congress)",
+      "url": "https://congressionalaward.org/the-program/",
+      "canonical_url": "https://congressionalaward.org/the-program/",
+      "region": [
+        "National",
+        "DC",
+        "MD",
+        "VA"
+      ],
+      "types": [
+        "activity",
+        "volunteering",
+        "competition"
+      ],
+      "audience": "Young Americans ages 14-24 (may register at 13.5; ideal for grades 9-10)",
+      "source_role": "official_program",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Official non-competitive U.S. Congress youth award across Voluntary Public Service, Personal Development, Physical Fitness, and Expedition/Exploration.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official Congressional Award program page on 2026-12-05; registration fee and award hour tiers reside on linked participant pages.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "zooniverse-citizen-science-projects",
+      "name": "Zooniverse Citizen Science Research Projects",
+      "owner": "Zooniverse",
+      "url": "https://www.zooniverse.org/projects",
+      "canonical_url": "https://www.zooniverse.org/projects",
+      "region": [
+        "Remote",
+        "National"
+      ],
+      "types": [
+        "research",
+        "volunteering"
+      ],
+      "audience": "Open to high school students (including grades 9-10) worldwide online",
+      "source_role": "official_directory",
+      "review_cadence": "quarterly",
+      "review_interval_days": 90,
+      "notes": "Free online people-powered research platform where students contribute to real astronomy, biology, climate, and history datasets.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official Zooniverse projects directory on 2026-12-05 showing active free online research projects; school service-hour approval depends on student's school.",
+      "wave": "2b"
+    },
+    {
+      "verdict": "PASS",
+      "id": "nsda-student-speech-debate",
+      "name": "National Speech & Debate Association — Student Opportunities",
+      "owner": "National Speech & Debate Association (NSDA)",
+      "url": "https://www.speechanddebate.org/students/",
+      "canonical_url": "https://www.speechanddebate.org/students/",
+      "region": [
+        "National",
+        "Remote"
+      ],
+      "types": [
+        "competition",
+        "scholarship",
+        "activity"
+      ],
+      "audience": "High school students (grades 9-12, incl. novice/JV) via school chapters",
+      "source_role": "official_sponsor",
+      "review_cadence": "annual",
+      "review_interval_days": 365,
+      "notes": "Official hub for high school speech and debate competitions, USA Debate, Honor Society, and student scholarships.",
+      "status": "watch",
+      "checked_on": "2026-12-05",
+      "evidence_note": "Verified HTTP 200 official NSDA Students portal on 2026-12-05 covering USA Debate, scholarships, and national student opportunities.",
+      "wave": "2b"
     }
   ],
   "unresolved": [
@@ -3225,6 +5139,171 @@
       "reason": "Deferred queue leads lacking verified high-school/teen official subpages (FCPA seasonal news, GW Jumpstart, PG Winter 2026 PDF, FDA OCE, UMD/NIST IBBR, AWLA/McLean Trees/Doorways/Food for Others/VHC, Bread for the City/DC Diaper Bank/Bright Beginnings/PAL, Suburban/MedStar/Homework Hotline Live).",
       "next_action": "Audit remaining official nonprofit/hospital URLs in next discovery wave.",
       "evidence_note": "Tracked from report Deferred Queue items #3, #7, #8, #19, #20, #22 (partial), #24, #32."
+    },
+    {
+      "Category": "Truncated / Unverified / Ambiguous",
+      "Reason Excluded from Primary Registry / Next Action": "Newer-host mirror of W2-002, but page text truncated mid-sentence; re-fetch full page to retire legacy dllr.state.md.us dependency.",
+      "URL": "https://www.labor.maryland.gov/employment/appr/youthapprfaqs.shtml"
+    },
+    {
+      "Category": "Truncated / Unverified / Ambiguous",
+      "Reason Excluded from Primary Registry / Next Action": "Only two sentences surfaced (\"Diversity in our faculty and trainees...\"); ambiguous whether applicable to high schoolers or clinical/graduate trainees.",
+      "URL": "https://www.dccourts.gov/sites/default/files/matters-docs/Internship-Admissions-Support-Ini-Placement.pdf"
+    },
+    {
+      "Category": "Truncated / Unverified / Ambiguous",
+      "Reason Excluded from Primary Registry / Next Action": "AACPL Summer Volunteens FAQ starts \"Under 14?\" and truncates mid-sentence; requires full text to confirm whether high schoolers (ages 14–18) qualify.",
+      "URL": "https://askus.aacpl.net/faq/160192"
+    },
+    {
+      "Category": "Truncated / Unverified / Ambiguous",
+      "Reason Excluded from Primary Registry / Next Action": "Targets HCPSS high schoolers seeking hours, but page title (\"My Store\") and text do not identify the legal organization, mission, or volunteer duties.",
+      "URL": "https://psecdp.org/pages/hcpss-high-school-student-volunteer"
+    },
+    {
+      "Category": "Truncated / Unverified / Ambiguous",
+      "Reason Excluded from Primary Registry / Next Action": "Parent/community school volunteer training page; unclear whether HCPSS high school student volunteers use this workflow.",
+      "URL": "https://www.hcpss.org/parents/volunteer-information/"
+    },
+    {
+      "Category": "Stale Vintage / Historical",
+      "Reason Excluded from Primary Registry / Next Action": "High-school-friendly Anne Arundel listings (B.I.G., Red Cross 15+, HOPE for All, Centro de Ayuda 16+, DSS 14+), but stamped \"Last Updated: August 23, 2016.\"",
+      "URL": "https://www.aacvc.org/SpecificStudentOpportunities"
+    },
+    {
+      "Category": "Stale Vintage / Historical",
+      "Reason Excluded from Primary Registry / Next Action": "Expired Spring/Summer 2023 grant-funded MSA Eastern Shore internship; retain only as historical precedent.",
+      "URL": "https://msa.maryland.gov/msa/educ/html/indigenous_project_intern.html"
+    },
+    {
+      "Category": "Stale Vintage / Historical",
+      "Reason Excluded from Primary Registry / Next Action": "Dated press releases (e.g., June 2021 AMP expansion listing Anne Arundel & PG contacts); contacts and pre-apprenticeship cohorts require live verification.",
+      "URL": "https://labor.maryland.gov/whatsnews/apprstem.shtml; https://labor.maryland.gov/whatsnews/apprgradpath.shtml; https://labor.maryland.gov/whatsnews/apprfifteen.shtml; https://labor.maryland.gov/whatsnews/appryouthpilot.shtml"
+    },
+    {
+      "Category": "Stale Vintage / Historical",
+      "Reason Excluded from Primary Registry / Next Action": "Superseded 2019–2021 marketing PDFs and blog archives (though the MD Labor presentation corroborates School-to-Apprenticeship ages 16–17).",
+      "URL": "https://content.govdelivery.com/attachments/VADOE/2021/09/01/file_attachments/1922578/VSGC-NASA%20Education%20Program%20Marketing%20Information%202021.pdf; https://paxpartnership.org/wp-content/uploads/2024/02/Youth-Apprenticeships-Presentation_MD-Dept-of-Labor_TPP-Annual-Mtg-OCt-21.pdf; https://vsgc.odu.edu/blog/category/k-12-education/"
+    },
+    {
+      "Category": "Non-DMV / Local-District Restricted",
+      "Reason Excluded from Primary Registry / Next Action": "Official Maryland AMP pages restricted to students enrolled in Cecil, Somerset, Talbot, and Wicomico County public schools (outside core DMV).",
+      "URL": "https://www.ccps.org/instruction/career-and-technical-education-cte/youth-apprenticeship-maryland; https://www.somerset.k12.md.us/page/apprenticeship-program/; https://www.tcps.k12.md.us/page/youth-apprenticeship-program/; https://cte.wicomicoschools.org/o/cte/page/openings/"
+    },
+    {
+      "Category": "Non-DMV / Local-District Restricted",
+      "Reason Excluded from Primary Registry / Next Action": "Official AMP/CTE pages restricted to Baltimore City, Henrico County, Charlottesville-Albemarle, and Central Virginia (outside DMV).",
+      "URL": "https://careerbound.baltimorespromise.org/elements/in-school-youth-apprenticeships/; https://cte.henricoschools.us/youth-registered-apprenticeship; https://catec.org/community-partnerships; https://www.vedp.org/news/central-virginia-community-colleges-cte-academy-brings-30-trade-programs-under-1-umbrella"
+    },
+    {
+      "Category": "Adult (18+) / College / Employer Only",
+      "Reason Excluded from Primary Registry / Next Action": "Paid MSA Summer Archival Intern ($17.15–$20.05/hr) requires current undergraduate/graduate enrollment or recent college degree (not high school).",
+      "URL": "https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=005302&R3=0002"
+    },
+    {
+      "Category": "Adult (18+) / College / Employer Only",
+      "Reason Excluded from Primary Registry / Next Action": "AACPS ($65 fingerprinting) and Frederick County Public Schools MD volunteer portals both enforce a minimum age of 18+.",
+      "URL": "https://www.aacps.org/page/volunteering-for-aacps; https://www.fcps.org/families_students/family_community_involvement/volunteer_in_fcps; https://www.fcps.org/families_students/family_community_involvement/volunteer_in_fcps/volunteer_faq"
+    },
+    {
+      "Category": "Adult (18+) / College / Employer Only",
+      "Reason Excluded from Primary Registry / Next Action": "HCLS Project Literacy (learners 18+, tutors bachelor's+); employer AMP onboarding portals; MSEA teacher workforce/policy articles.",
+      "URL": "https://www.hclibrary.org/centers/literacy/; https://www.labor.maryland.gov/employment/appr/apprstartyouthapprenticeship.shtml; https://macworkforce.org/employers/apprenticeship-basics/youth-apprenticeship/; https://marylandeducators.org/apprenticeship-program-built-to-expand-educator-workforce/; https://marylandeducators.org/career-and-technical-education/"
+    },
+    {
+      "Category": "Secondary / Homepages / Superseded",
+      "Reason Excluded from Primary Registry / Next Action": "Generic homepages, duplicate FAQs, or secondary profiles superseded by the specific program URLs in the primary table.",
+      "URL": "https://www.shakespearetheatre.org/ (mentions Camp Shakespeare ages 12–18); https://www.sitarartscenter.org/; https://www.arenastage.org/; https://826dc.org/; https://826dc.org/summer-songwriting/; https://826national.org/; https://www.levinemusic.org/; https://www.levinemusic.org/camp-levine/camp-levine-programs/; https://maa.org/; https://www.fcpl.org/frequently-asked-questions/general/are-you-accepting-volunteers; https://www.fcpl.org/frequently-asked-questions/general; https://msa.maryland.gov/msa/main/html/interns.html; https://montgomerycollege.galaxydigital.com/agency/detail/?agency_id=76466; https://www.friendshcls.org/; https://www.nps.gov/choh/getinvolved/index.htm; https://labor.maryland.gov/employment/appr/"
+    },
+    {
+      "Category": "Referenced Portals Not Directly Inspected",
+      "Reason Excluded from Primary Registry / Next Action": "Official application portals referenced inside verified pages that were not directly opened in Wave 2; high-yield candidates for Wave 2b verification.",
+      "URL": "EarnWithDPR.com; https://spacegrant.net/apps/?pk=vsgcmt; https://apply.vccs.edu/; https://jobapscloud.com/MD; https://www.nps.gov/volunteer & https://www.volunteer.gov; NOVA Underclassmen Guidance, CCRV E-Summer & ACCESS Academy subpages; https://frederick.librarycalendar.com/event/teen-library-council-room-hold-213534"
+    },
+    {
+      "Category": "TLS Certificate Error",
+      "URL": "https://goextra.org/students-parents/",
+      "Reason": "SSL certificate chain error on scripted fetch; needs manual/browser TLS inspection."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.pwcs.edu/learning_activities/academics/career_technical_education/index",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.pwcs.edu/learning_activities/academics/career_technical_education/high_school",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.pwcs.edu/learning_activities/academics/career_technical_education/work_based_learning/index",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.pwcs.edu/support_services/college_career_readiness/post_high_school_planning/trade_school_apprenticeship",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.hclibrary.org/volunteer/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.hclibrary.org/volunteer-application/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.hclibrary.org/blog/need-service-hours-volunteer-at-the-library/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.hclibrary.org/blog/teen-action-board-where-teen-voices-shape-the-library/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.hclibrary.org/teens/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.gaithersburgmd.gov/recreation/youth-teen-activities",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://dprteenspage.splashthat.com/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "JS Session Redirect",
+      "URL": "https://www.arenastage.org/community-learning/youthfamily-programs/",
+      "Reason": "Redirects to tickets.arenastage.org session cookie check; needs direct browser verification."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://www.levinemusic.org/camp-levine/teen/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://maa.org/student-programs/youth-program-awards-winners/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://maa.org/news/maa-introduces-official-competition-sites-for-the-2026-usamo-and-usajmo/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
+    },
+    {
+      "Category": "HTTP 403 Scripted Fetch Blocked",
+      "URL": "https://usaco.org/",
+      "Reason": "Returned HTTP 403 to scripted fetch; check in browser without bypassing anti-bot gates."
     }
   ],
   "rejected": [
@@ -3447,6 +5526,16 @@
       "useful_reject": false,
       "reason": "HTTP 404 on legacy /rec/thingstodo/teens/ path; replaced by live /montgomery-county-recreation/activities-programs/teen-hub.",
       "evidence_note": "HTTP 404 on legacy path."
+    },
+    {
+      "id": "W2-044",
+      "name": "CCPL Student Volunteer Opportunities Guide",
+      "url": "https://ccplonline.org/adult/how-to-find-volunteer-opportunities/",
+      "reason": "HTTP 404 Not Found on verification check (2026-12-05)."
     }
+  ],
+  "report_urls": [
+    "https://gemini.google.com/app/9f38b1c2d936567d",
+    "https://gemini.google.com/app/6d239e45fa743a05"
   ]
 }
