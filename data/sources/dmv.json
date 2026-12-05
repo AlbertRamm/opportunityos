@@ -23,7 +23,7 @@
       "checked_on": "2026-12-05"
     },
     {
-      "id": "dc-does-mbsyep-service",
+      "id": "dc-does-mbsyep",
       "name": "Mayor Marion S. Barry Summer Youth Employment Program (DOES)",
       "owner": "DC Department of Employment Services (DOES)",
       "url": "https://does.dc.gov/service/mayor-marion-s-barry-summer-youth-employment-program",
@@ -143,7 +143,7 @@
       "checked_on": "2026-12-05"
     },
     {
-      "id": "dcpl-volunteer",
+      "id": "dcpl-volunteering",
       "name": "Volunteer at DC Public Library",
       "owner": "DC Public Library (DCPL)",
       "url": "https://www.dclibrary.org/get-involved/volunteer-library",
@@ -162,7 +162,7 @@
       "checked_on": "2026-12-05"
     },
     {
-      "id": "smithsonian-youth-programs",
+      "id": "smithsonian-youth",
       "name": "Smithsonian Youth Programs Directory",
       "owner": "Smithsonian Institution",
       "url": "https://www.si.edu/learn/youth-programs",
@@ -2362,7 +2362,7 @@
       "checked_on": "2026-12-05"
     },
     {
-      "id": "fairfax-youth-leadership-fcylp",
+      "id": "fairfax-youth-leadership",
       "name": "Fairfax County Youth Leadership Program (FCYLP)",
       "owner": "Fairfax County Government",
       "url": "https://www.fairfaxcounty.gov/budget/youth-leadership",

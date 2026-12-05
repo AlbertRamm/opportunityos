@@ -23,7 +23,7 @@ from jsonb_to_recordset($sources$
     "status": "watch"
   },
   {
-    "id": "dc-does-mbsyep-service",
+    "id": "dc-does-mbsyep",
     "name": "Mayor Marion S. Barry Summer Youth Employment Program (DOES)",
     "owner": "DC Department of Employment Services (DOES)",
     "source_url": "https://does.dc.gov/service/mayor-marion-s-barry-summer-youth-employment-program",
@@ -125,7 +125,7 @@ from jsonb_to_recordset($sources$
     "status": "watch"
   },
   {
-    "id": "dcpl-volunteer",
+    "id": "dcpl-volunteering",
     "name": "Volunteer at DC Public Library",
     "owner": "DC Public Library (DCPL)",
     "source_url": "https://www.dclibrary.org/get-involved/volunteer-library",
@@ -141,7 +141,7 @@ from jsonb_to_recordset($sources$
     "status": "watch"
   },
   {
-    "id": "smithsonian-youth-programs",
+    "id": "smithsonian-youth",
     "name": "Smithsonian Youth Programs Directory",
     "owner": "Smithsonian Institution",
     "source_url": "https://www.si.edu/learn/youth-programs",
@@ -2023,7 +2023,7 @@ from jsonb_to_recordset($sources$
     "status": "watch"
   },
   {
-    "id": "fairfax-youth-leadership-fcylp",
+    "id": "fairfax-youth-leadership",
     "name": "Fairfax County Youth Leadership Program (FCYLP)",
     "owner": "Fairfax County Government",
     "source_url": "https://www.fairfaxcounty.gov/budget/youth-leadership",
