@@ -2,6 +2,7 @@ import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 import { fetchAllPages, requireAdmin } from "@/lib/data";
 import { card } from "@/components/ui";
+import { SourceRegistrySyncForm } from "@/components/SourceRegistrySyncForm";
 import { recordSourceCheck } from "./actions";
 
 export const metadata = { title: "Source registry · Admin" };
@@ -32,6 +33,9 @@ export default async function SourceRegistryPage() {
     .select("id,name,owner,source_url,source_role,regions,opportunity_types,notes,review_interval_days,last_checked_at,next_review_at,status")
     .order("next_review_at", { ascending: true, nullsFirst: true }).order("id").range(from, to), "sources");
 
+  const pausedCount = sources.filter((s) => s.status === "paused").length;
+  const activeOrWatchCount = sources.length - pausedCount;
+
   return (
     <>
       <div className="flex flex-wrap items-end justify-between gap-3">
@@ -41,13 +45,17 @@ export default async function SourceRegistryPage() {
         </div>
         <Link href="/admin" className="min-h-11 rounded-full border border-line px-4 py-2 text-sm">Back to opportunities</Link>
       </div>
-      <p className="mt-4 text-sm text-muted">{sources.length} sources · Next-cycle dates and eligibility must be checked before publication.</p>
+      <SourceRegistrySyncForm />
+      <p className="mt-6 text-sm text-muted">{sources.length} sources ({activeOrWatchCount} active/watch, {pausedCount} paused) · Next-cycle dates and eligibility must be checked before publication.</p>
       <div className="mt-5 space-y-4">
         {sources.map((source) => (
           <section key={source.id} className={`${card} p-4 sm:p-5`}>
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div className="min-w-0">
-                <h2 className="text-lg font-semibold">{source.name}</h2>
+                <div className="flex flex-wrap items-center gap-2">
+                  <h2 className="text-lg font-semibold">{source.name}</h2>
+                  <span className={`rounded px-2 py-0.5 text-xs font-semibold uppercase ${source.status === "paused" ? "bg-amber-100 text-amber-900" : "bg-black/5 text-ink"}`}>{source.status}</span>
+                </div>
                 <p className="text-sm text-muted">{source.owner} · {friendlyRole(source.source_role)} · {source.regions.join(", ") || "National"}</p>
                 <p className="mt-2 max-w-3xl text-sm">{source.notes}</p>
                 <p className="mt-2 text-xs text-muted">Next review: {source.next_review_at ?? "Not checked yet"} · Interval: {source.review_interval_days} days</p>
