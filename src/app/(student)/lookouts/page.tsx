@@ -1,11 +1,11 @@
 import { Header } from "@/components/Header";
 import { NextYearLookouts, LOOKOUTS_TITLE } from "@/components/NextYearLookouts";
-import { requireStudent } from "@/lib/data";
+import { requireUser } from "@/lib/data";
 
 export const metadata = { title: LOOKOUTS_TITLE };
 
 export default async function StudentLookoutsPage() {
-  await requireStudent();
+  await requireUser();
 
   return (
     <>
