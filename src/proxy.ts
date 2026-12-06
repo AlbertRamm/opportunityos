@@ -4,7 +4,7 @@ import { buildCsp, cspHeaderName, cspMode } from "@/lib/csp";
 
 // Refreshes the Supabase session cookie and does an *optimistic* redirect for signed-out visitors.
 // Real authorization happens in server code (requireUser/requireAdmin) and in Postgres RLS.
-const PROTECTED = ["/dashboard", "/onboarding", "/saved", "/profile", "/opportunities", "/go", "/admin"];
+const PROTECTED = ["/dashboard", "/lookouts", "/onboarding", "/saved", "/profile", "/opportunities", "/go", "/admin"];
 
 export async function proxy(request: NextRequest) {
   // Per-request nonce → CSP. Next reads the request-side header to nonce its own scripts/styles.
