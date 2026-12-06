@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { OpportunityCycleLinks } from "@/components/OpportunityCycleLinks";
 import { Header } from "@/components/Header";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { button, card, input, label } from "@/components/ui";
 import { getInterests, listFeedbackIds, listOpenOpportunities, listRecentlyClosedOpportunities, listStudentOpportunities, matchAll, requireStudent, type Matched } from "@/lib/data";
 import { compareMatches, TYPE_LABELS } from "@/lib/matching/engine";
 import { APPLY_SOON_DAYS } from "@/lib/config";
-import type { MatchStatus } from "@/lib/matching/types";
+import { NON_DISCOVERY_TYPES, type MatchStatus } from "@/lib/matching/types";
 import { ageOn, todayET } from "@/lib/dates";
 import { hasMatchDetails } from "@/lib/match-details";
 
@@ -162,7 +163,7 @@ export default async function Dashboard({ searchParams }: PageProps<"/dashboard"
   ];
   const profilePreferences = [
     interestSummary ? `${interestSummary}${additionalInterests > 0 ? ` +${additionalInterests}` : ""}` : "Any interest",
-    profile.opportunity_types.map((type) => TYPE_LABELS[type]).join(" and ") || "Any type",
+    profile.opportunity_types.filter((type) => !NON_DISCOVERY_TYPES.includes(type)).map((type) => TYPE_LABELS[type]).join(" and ") || "Any type",
     { paid_only: "Paid only", prefer_paid: "Prefer paid", either: "Any pay" }[profile.pay_preference],
     { remote: "Prefer remote", in_person: "Prefer in person", either: "Any format" }[profile.work_mode_preference],
     profile.work_mode_preference !== "remote" && profile.max_travel_miles < 50 ? `Within ${profile.max_travel_miles} mi preferred` : null,
@@ -179,6 +180,7 @@ export default async function Dashboard({ searchParams }: PageProps<"/dashboard"
           </p>
         )}
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Your matches</h1>
+        <OpportunityCycleLinks current="matches" />
         <section aria-labelledby="profile-filters" className="mt-4 rounded-2xl border border-line bg-accent-soft p-4">
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
             <h2 id="profile-filters" className="font-semibold">Matching with your profile</h2>

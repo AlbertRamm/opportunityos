@@ -1,4 +1,5 @@
 import "server-only";
+import { NON_DISCOVERY_TYPES } from "@/lib/matching/types";
 import { createAnonClient } from "@/lib/supabase/anon";
 
 export interface PublicCatalogListing {
@@ -59,6 +60,7 @@ function assertCatalogAvailable(error: { message: string } | null) {
 /** Public directory data is served from the freshness-gated database view. */
 export async function listPublicCatalog(): Promise<PublicCatalogListing[]> {
   const { data, error } = await publicCatalogQuery()
+    .not("opportunity_type", "in", `(${NON_DISCOVERY_TYPES.join(",")})`)
     .order("application_deadline", { ascending: true, nullsFirst: false });
   assertCatalogAvailable(error);
   return (data ?? []) as PublicCatalogListing[];

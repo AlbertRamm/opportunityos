@@ -12,7 +12,6 @@ export default async function Landing({ searchParams }: PageProps<"/">) {
   const picks = [
     ["Sports Journalism Summer Camp", "Report on sports with working journalists"],
     ["Aspiring Scientists Summer Internship Program (ASSIP)", "Work one-on-one with a researcher"],
-    ["YouthWorks Summer Jobs", "Earn a paycheck with a Baltimore employer"],
     ["StudentCam Documentary Competition", "Make a documentary about a civic issue"],
     ["Bernard/Ebb Young Songwriter Awards", "Enter an original song"],
     ["National Investment Challenge", "Build and defend an investment strategy"],
@@ -35,7 +34,7 @@ export default async function Landing({ searchParams }: PageProps<"/">) {
       <section className="grid items-center gap-7 py-8 sm:py-12 md:grid-cols-2 md:gap-10">
         <div>
           <h1 className="text-balance font-serif text-5xl leading-[1.03] tracking-tight sm:text-6xl">What would you like to try?</h1>
-          <p className="mt-4 max-w-md text-lg leading-relaxed text-stone-700">Find hands-on programs, paid work, and online opportunities for high school students in DC, Maryland, and Virginia.</p>
+          <p className="mt-4 max-w-md text-lg leading-relaxed text-stone-700">Find hands-on programs, internships, and competitions for high school students in DC, Maryland, and Virginia.</p>
           <Link href="/start?next=/dashboard" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-[#861d38] px-6 font-semibold text-white hover:bg-[#641426]">Sign in to find my matches <span aria-hidden="true" className="ml-3">→</span></Link>
           <p className="mt-3 text-sm text-stone-600">Your grade, interests, and schedule shape your list.</p>
         </div>

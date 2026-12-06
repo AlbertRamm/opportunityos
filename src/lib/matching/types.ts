@@ -19,6 +19,8 @@ export const OPPORTUNITY_TYPES = [
   "course",
   "other",
 ] as const;
+export const NON_DISCOVERY_TYPES: readonly string[] = ["scholarship", "job"];
+
 export type OpportunityType = (typeof OPPORTUNITY_TYPES)[number];
 
 export type WorkMode = "in_person" | "remote" | "hybrid";

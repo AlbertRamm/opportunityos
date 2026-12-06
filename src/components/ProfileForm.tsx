@@ -15,10 +15,8 @@ export interface ProfileFormProps {
 
 const TYPE_OPTIONS: [string, string][] = [
   ["internship", "Internships"],
-  ["job", "Jobs (paid work)"],
   ["summer_program", "Summer programs"],
   ["research", "Research"],
-  ["scholarship", "Scholarships"],
   ["apprenticeship", "Apprenticeships"],
   ["competition", "Competitions"],
   ["volunteering", "Volunteering / service"],
@@ -194,14 +192,14 @@ function MatchDetails({ s, e }: { s: (k: string) => string; e: Record<string, st
       <div className="mt-4 space-y-8">
         <p className={hint}>
           Skip this whole section if you like. These answers only help us tell you more precisely whether you meet a rule, such as a GPA minimum, so fewer
-          opportunities say &ldquo;check requirement.&rdquo; They stay in your account, are <strong>never shared with the programs or scholarship providers</strong>,
+          opportunities say &ldquo;check requirement.&rdquo; They stay in your account, are <strong>never shared with program organizers</strong>,
           and leaving them blank or choosing &ldquo;prefer not to say&rdquo; never hides an opportunity or lowers a match. You can change or clear them any time.
         </p>
 
         <fieldset className="space-y-3">
           <legend className={label}>Your GPA</legend>
           <p id="gpa-help" className={hint}>
-            As shown on your report card or transcript. Many scholarships set a minimum. We never assume whether it&apos;s weighted, so tell us which kind it is. To remove it, clear the GPA box.
+            As shown on your report card or transcript. Some programs set a minimum. We never assume whether it&apos;s weighted, so tell us which kind it is. To remove it, clear the GPA box.
           </p>
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
@@ -225,15 +223,15 @@ function MatchDetails({ s, e }: { s: (k: string) => string; e: Record<string, st
             options={[["unweighted", "Unweighted"], ["weighted", "Weighted (honors/AP boost)"], ["not_sure", "Not sure"]]} />
         </fieldset>
 
-        <OptionalRadios name="attest_financial_need" legend="Do you think you'd qualify for need-based scholarships?" value={s("attest_financial_need")} options={YES_NO}
-          help="Just your own view. We never ask about family income, taxes, or financial forms. Each sponsor decides what counts as need, so this only helps us show which scholarships ask for it." />
+        <OptionalRadios name="attest_financial_need" legend="Do you think you’d qualify for need-based program aid?" value={s("attest_financial_need")} options={YES_NO}
+          help="Just your own view. We never ask about family income, taxes, or financial forms. Each sponsor decides what counts as need, so this only helps us show which programs ask for it." />
 
-        <OptionalRadios name="attest_citizenship" legend="I meet U.S. citizenship or permanent-residency requirements commonly used by scholarships." value={s("attest_citizenship")} options={YES_NO}
-          help="We don't ask for, and never store, your citizenship or immigration status. This one answer is only used to check scholarships that require it. You still need to confirm each sponsor's exact rule, and some accept other statuses." />
+        <OptionalRadios name="attest_citizenship" legend="I meet U.S. citizenship or permanent-residency requirements used by some programs." value={s("attest_citizenship")} options={YES_NO}
+          help="We don't ask for, and never store, your citizenship or immigration status. This one answer is used to check programs that require it. You still need to confirm each sponsor's exact rule, and some accept other statuses." />
 
         <OptionalRadios name="college_plan" legend="After high school, I plan to attend…" value={s("college_plan")}
           options={[["four_year", "A four-year college or university"], ["two_year_or_vocational", "A two-year, community, or vocational program"], ["undecided", "Undecided"], ["prefer_not", "Prefer not to say"]]}
-          help="Many scholarships are for students headed to college. Plans can change, and this never rules anything out." />
+          help="Some programs ask about your plans after high school. Plans can change, and this never rules anything out." />
       </div>
     </details>
   );

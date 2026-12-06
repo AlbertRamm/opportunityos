@@ -2,7 +2,7 @@ import Link from "next/link";
 import { formatDate, todayET } from "@/lib/dates";
 import type { PublicCatalogListing } from "@/lib/public-catalog";
 import { formatPublicCost } from "@/lib/public-catalog";
-import { OPPORTUNITY_TYPES } from "@/lib/matching/types";
+import { NON_DISCOVERY_TYPES, OPPORTUNITY_TYPES } from "@/lib/matching/types";
 import { TYPE_LABELS } from "@/lib/matching/engine";
 import { windowLabel } from "@/lib/opportunities";
 
@@ -12,7 +12,7 @@ const timing = [
   { value: "summer", label: "Summer" },
   { value: "school_year", label: "School year" },
 ];
-const types = OPPORTUNITY_TYPES.map((value) => ({ value, label: TYPE_LABELS[value] }));
+const types = OPPORTUNITY_TYPES.filter((type) => !NON_DISCOVERY_TYPES.includes(type)).map((value) => ({ value, label: TYPE_LABELS[value] }));
 
 function season(listing: PublicCatalogListing) {
   return listing.schedule_period ?? (listing.opportunity_type === "summer_program" ? "summer" : undefined);

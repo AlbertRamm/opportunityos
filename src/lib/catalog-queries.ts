@@ -2,7 +2,7 @@
 // and in scripts/launch/validate-queries.mts against a local PostgREST. No Next.js imports here.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { closedWindowFilter, openWindowFilter, rowToOpportunity, type OpportunityRow } from "@/lib/opportunities";
-import type { Opportunity } from "@/lib/matching/types";
+import { NON_DISCOVERY_TYPES, type Opportunity } from "@/lib/matching/types";
 
 /** Columns the student pages and the matching engine read (keep in sync with OpportunityRow). */
 export const OPPORTUNITY_COLUMNS = [
@@ -43,6 +43,7 @@ export async function fetchAllPages<T>(page: (from: number, to: number) => Promi
 export async function listOpenOpportunities(supabase: SupabaseClient, today: string): Promise<Opportunity[]> {
   const rows = await fetchAllPages<OpportunityRow>((from, to) => supabase.from("opportunities").select(OPPORTUNITY_COLUMNS)
     .eq("is_sample", false).eq("verification_status", "verified").is("archived_at", null)
+    .not("opportunity_type", "in", `(${NON_DISCOVERY_TYPES.join(",")})`)
     .or(openWindowFilter(today))
     .order("application_deadline", { ascending: true, nullsFirst: false }).order("id")
     .range(from, to), "opportunities");
@@ -53,6 +54,7 @@ export async function listOpenOpportunities(supabase: SupabaseClient, today: str
 export async function listRecentlyClosedOpportunities(supabase: SupabaseClient, today: string, limit = 200): Promise<Opportunity[]> {
   const { data, error } = await supabase.from("opportunities").select(OPPORTUNITY_COLUMNS)
     .eq("is_sample", false).eq("verification_status", "verified").is("archived_at", null)
+    .not("opportunity_type", "in", `(${NON_DISCOVERY_TYPES.join(",")})`)
     .or(closedWindowFilter(today))
     .order("application_deadline", { ascending: false, nullsFirst: false }).order("id")
     .limit(limit);
